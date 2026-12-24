@@ -69,7 +69,7 @@ export default async function TranslatedGuide({ locale, slug, namespace, related
     <>
       <JsonLd data={jsonLd} />
       <div className="relative flex min-h-screen w-full flex-col">
-        <SiteHeader path={slug} locale={locale} localePath={localePath} labels={{ tools: tNav('tools'), guides: tNav('guides'), about: tNav('about'), language: tCommon('language') }} />
+        <SiteHeader path={slug} locale={locale} localePath={localePath} labels={{ tools: tNav('tools'), guides: tNav('guides'), articles: tNav('articles'), about: tNav('about'), language: tCommon('language') }} />
 
         <main className="relative z-10 flex w-full flex-col items-center px-4 py-12">
           <div className="mb-8 w-full max-w-2xl">

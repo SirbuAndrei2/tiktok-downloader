@@ -95,6 +95,8 @@ export function buildFooterColumns(localePath: string, tNav: T, tFooter: T, tToo
       heading: tFooter('guidesHeading'),
       links: [
         { href: `${localePath}/guide`, label: tNav('allGuides') },
+        // English-only blog, linked without locale prefix from every locale.
+        { href: '/blog', label: tNav('articles') },
         { href: `${localePath}/guide/download-tiktok-without-watermark`, label: tNav('downloadGuide') },
         { href: `${localePath}/guide/tiktok-to-mp3`, label: tNav('mp3Guide') },
         { href: `${localePath}/guide/download-tiktok-on-iphone`, label: tTools('items.iphone.title') },

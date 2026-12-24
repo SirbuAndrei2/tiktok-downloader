@@ -108,6 +108,37 @@ export function article({ locale, path, headline, description, datePublished, da
   }
 }
 
+/** Article JSON-LD for a blog post (English only, written by "The TokDown team"). */
+export function blogArticle({ path, headline, description, datePublished, dateModified, section, tags, image }: {
+  path: string
+  headline: string
+  description: string
+  datePublished: string
+  dateModified: string
+  section: string
+  tags: string[]
+  image?: string
+}): Json {
+  const url = localeUrl('en', path)
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    description,
+    url,
+    inLanguage: 'en',
+    image: image ?? OG_IMAGE.url,
+    datePublished,
+    dateModified,
+    articleSection: section,
+    ...(tags.length ? { keywords: tags.join(', ') } : {}),
+    author: { '@type': 'Organization', name: 'The TokDown team', url: `${BASE}/about` },
+    publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'TokDown', url: `${BASE}/`, logo: { '@type': 'ImageObject', url: `${BASE}/icon.png` } },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    isPartOf: { '@id': WEBSITE_ID },
+  }
+}
+
 /** FAQPage: only for Q&As that are rendered visibly on the same page. */
 export function faqPage(faq: { q: string; a: string }[]): Json {
   return {

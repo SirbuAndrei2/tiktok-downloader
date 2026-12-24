@@ -34,7 +34,7 @@ export default async function LegalLayout({ children }: { children: React.ReactN
       <body className="min-h-screen antialiased">
         <NextIntlClientProvider locale="en" messages={messages}>
         <div className="relative flex min-h-screen w-full flex-col">
-          <SiteHeader locale="en" localePath="" labels={{ tools: tNav('tools'), guides: tNav('guides'), about: tNav('about'), language: tCommon('language') }} />
+          <SiteHeader locale="en" localePath="" labels={{ tools: tNav('tools'), guides: tNav('guides'), articles: tNav('articles'), about: tNav('about'), language: tCommon('language') }} />
           <main className="relative z-10 flex w-full flex-1 flex-col items-center">{children}</main>
           <SiteFooter
             sponsored={false}

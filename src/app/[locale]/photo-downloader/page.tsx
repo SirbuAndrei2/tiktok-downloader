@@ -77,7 +77,7 @@ export default async function PhotoDownloaderPage({ params }: Props) {
           path="/photo-downloader"
           locale={locale}
           localePath={localePath}
-          labels={{ tools: tNav('tools'), guides: tNav('guides'), about: tNav('about'), language: tCommon('language') }}
+          labels={{ tools: tNav('tools'), guides: tNav('guides'), articles: tNav('articles'), about: tNav('about'), language: tCommon('language') }}
         />
 
         <main className="relative z-10 flex w-full flex-col items-center">

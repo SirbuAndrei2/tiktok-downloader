@@ -32,6 +32,9 @@ Site: https://tokdown.org · Contact: support@tokdown.org · Not affiliated with
 - [SnapTik alternative](https://tokdown.org/guide/snaptik-alternative): what to check in any TikTok downloader, and what TokDown does and does not do.
 - [Is it legal to download TikTok videos?](https://tokdown.org/guide/is-it-legal-to-download-tiktok-videos): copyright law (US, EU, Germany, UK) and TikTok's terms, with sources.
 
+## Articles
+- [Articles](https://tokdown.org/blog): the TokDown blog, longer English articles on saving and using TikTok videos, sounds and photos.
+
 ## Languages
 - German: https://tokdown.org/de · Arabic: https://tokdown.org/ar · Spanish: https://tokdown.org/es · Portuguese (Brazil): https://tokdown.org/pt · Indonesian: https://tokdown.org/id
 - All tools, /tools, /guide, /about and eight guides (watermark, MP3, iPhone, Android, PC and Mac, slideshow, missing Save video option, drafts) exist in every language at the same path under the language prefix (e.g. https://tokdown.org/es/guide/download-tiktok-on-pc). The other guides are English only.

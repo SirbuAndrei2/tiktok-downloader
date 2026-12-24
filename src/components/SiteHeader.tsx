@@ -14,15 +14,17 @@ const LOCALES = [
 interface Props {
   locale: string
   localePath: string
-  labels: { tools: string; guides: string; about: string; language: string }
+  labels: { tools: string; guides: string; articles: string; about: string; language: string }
   /** Current route without the locale prefix (e.g. "/tools"); the language switcher keeps the visitor on it. */
   path?: string
 }
 
 export default function SiteHeader({ locale, localePath, labels, path = '/' }: Props) {
-  const nav = [
+  const nav: { href: string; label: string; hrefLang?: string }[] = [
     { href: `${localePath}/tools`, label: labels.tools },
     { href: `${localePath}/guide`, label: labels.guides },
+    // The blog is English only: every locale links the unprefixed /blog.
+    { href: '/blog', label: labels.articles, hrefLang: locale === 'en' ? undefined : 'en' },
     { href: `${localePath}/about`, label: labels.about },
   ]
   return (
@@ -35,7 +37,7 @@ export default function SiteHeader({ locale, localePath, labels, path = '/' }: P
 
         <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
           {nav.map((n) => (
-            <Link key={n.href} href={n.href} className="rounded-full px-3.5 py-2 text-sm font-medium transition-colors hover:bg-white/5 hover:text-white" style={{ color: 'var(--t3)' }}>
+            <Link key={n.href} href={n.href} hrefLang={n.hrefLang} className="rounded-full px-3.5 py-2 text-sm font-medium transition-colors hover:bg-white/5 hover:text-white" style={{ color: 'var(--t3)' }}>
               {n.label}
             </Link>
           ))}

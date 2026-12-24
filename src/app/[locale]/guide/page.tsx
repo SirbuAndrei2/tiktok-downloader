@@ -77,7 +77,7 @@ export default async function GuideHub({ params }: Props) {
     <>
       <JsonLd data={schema} />
       <div className="relative flex min-h-screen w-full flex-col">
-        <SiteHeader path={SLUG} locale={locale} localePath={localePath} labels={{ tools: tNav('tools'), guides: tNav('guides'), about: tNav('about'), language: tCommon('language') }} />
+        <SiteHeader path={SLUG} locale={locale} localePath={localePath} labels={{ tools: tNav('tools'), guides: tNav('guides'), articles: tNav('articles'), about: tNav('about'), language: tCommon('language') }} />
 
         <main className="relative z-10 flex w-full flex-col items-center overflow-x-clip">
           <section className="relative w-full max-w-6xl px-5 pb-12 pt-14 sm:pt-20">

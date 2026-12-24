@@ -323,6 +323,34 @@ a, button, summary, [role="button"] { cursor: pointer; }
 @property --beam-angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
 @keyframes beam-spin { to { --beam-angle: 360deg; } }
 
+/* ─── Blog article body (Markdown → HTML from src/lib/blog.ts) ─── */
+.article-body { color: var(--t2); font-size: 1.0625rem; line-height: 1.75; overflow-wrap: break-word; }
+.article-body > * + * { margin-top: 1.25em; }
+.article-body > :first-child { margin-top: 0; }
+.article-body h2 { margin-top: 2.2em; font-size: 1.6rem; line-height: 1.2; scroll-margin-top: 88px; }
+.article-body h3 { margin-top: 1.8em; font-size: 1.25rem; line-height: 1.3; scroll-margin-top: 88px; }
+.article-body h4, .article-body h5, .article-body h6 { margin-top: 1.6em; font-size: 1.05rem; font-weight: 600; color: var(--t1); }
+.article-body h2 + *, .article-body h3 + * { margin-top: 0.75em; }
+.article-body a { color: var(--t1); font-weight: 500; text-decoration: underline; text-decoration-color: rgba(200,255,77,0.6); text-underline-offset: 4px; }
+.article-body a:hover { color: var(--lime); }
+.article-body strong { color: var(--t1); font-weight: 600; }
+.article-body ul, .article-body ol { padding-inline-start: 1.4em; }
+.article-body ul { list-style: disc; }
+.article-body ol { list-style: decimal; }
+.article-body li + li { margin-top: 0.5em; }
+.article-body li::marker { color: var(--t4); }
+.article-body ol > li::marker { font-family: var(--font-geist-mono, monospace); font-size: 0.9em; }
+.article-body blockquote { margin-inline: 0; padding: 4px 0 4px 20px; border-inline-start: 2px solid var(--lime); color: var(--t3); font-style: italic; }
+.article-body blockquote > * + * { margin-top: 0.75em; }
+.article-body code { font-family: var(--font-geist-mono, monospace); font-size: 0.88em; padding: 0.15em 0.4em; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--line); }
+.article-body pre { padding: 16px 18px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); overflow-x: auto; font-size: 0.9rem; line-height: 1.6; }
+.article-body pre code { padding: 0; border: 0; background: none; font-size: inherit; }
+.article-body hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
+.article-body img { display: block; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.article-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; display: block; overflow-x: auto; }
+.article-body th, .article-body td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; }
+.article-body th { color: var(--t1); font-weight: 600; background: var(--surface); }
+
 /* ─── Ad slots: always reserve space (CLS) ───────────────────── */
 .ad-slot { position: relative; border: 1px dashed var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
 .ad-slot-label { display: block; padding: 6px 12px 0; font-family: var(--font-geist-mono, monospace); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--t4); }

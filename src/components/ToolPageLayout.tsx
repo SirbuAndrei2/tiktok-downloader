@@ -81,7 +81,7 @@ export default async function ToolPageLayout({ locale, namespace, slug, tool, an
     <>
       <JsonLd data={schemas} />
       <div className="relative flex min-h-screen w-full flex-col overflow-x-clip">
-        <SiteHeader path={slug} locale={locale} localePath={localePath} labels={{ tools: tNav('tools'), guides: tNav('guides'), about: tNav('about'), language: tCommon('language') }} />
+        <SiteHeader path={slug} locale={locale} localePath={localePath} labels={{ tools: tNav('tools'), guides: tNav('guides'), articles: tNav('articles'), about: tNav('about'), language: tCommon('language') }} />
 
         <main className="relative z-10 flex w-full flex-col items-center">
           {/* ── Hero ───────────────────────────────────────────── */}

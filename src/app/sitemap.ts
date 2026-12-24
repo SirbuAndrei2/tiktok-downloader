@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { BASE, LOCALES, hreflang, localeUrl } from '@/lib/seo'
 import { pageDates } from '@/lib/content-dates'
+import { BLOG_PATH, getAllPosts, postModified, postPath } from '@/lib/blog'
 
 // Translated pages: emitted for every locale (/, /de, /ar, /es, /pt, /id) with hreflang alternates that
 // mirror the <link rel="alternate"> tags on each page.
@@ -52,5 +53,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE}${path}`,
     lastModified: new Date(pageDates(path).modified),
   }))
-  return [...translated, ...english]
+  // English-only blog (content/blog/*.md, drafts excluded). The index is listed only once
+  // there is an article (an empty index is noindex); its lastmod is the newest article's.
+  const posts = getAllPosts()
+  const blog = posts.length
+    ? [
+        { url: `${BASE}${BLOG_PATH}`, lastModified: new Date(Math.max(...posts.map((p) => Date.parse(postModified(p))))) },
+        ...posts.map((p) => ({ url: `${BASE}${postPath(p.slug)}`, lastModified: new Date(postModified(p)) })),
+      ]
+    : []
+  return [...translated, ...english, ...blog]
 }

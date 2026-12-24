@@ -5,6 +5,15 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts')
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // The blog (/blog, /blog/<slug>) is English only: send the prefixed locale URLs to it
+  // instead of serving untranslated duplicates. Keep the list in sync with routing.locales.
+  async redirects() {
+    const other = 'de|ar|es|pt|id'
+    return [
+      { source: `/:locale(${other})/blog`, destination: '/blog', permanent: true },
+      { source: `/:locale(${other})/blog/:slug`, destination: '/blog/:slug', permanent: true },
+    ]
+  },
   async headers() {
     return [
       {
