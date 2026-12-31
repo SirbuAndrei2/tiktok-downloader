@@ -50,12 +50,12 @@ const ALL_LINKS: { key: LinkKey; path: string; en?: true }[] = [
 
 /** Contextual "related" links per page (tool pages and the photo downloader). */
 const RELATED: Record<string, LinkKey[]> = {
-  '/photo-downloader': ['video', 'slideshow', 'audio', 'hd', 'mp4ToGif'],
+  '/photo-downloader': ['slideshow', 'video', 'audio', 'draft', 'noSave', 'mp4ToGif'],
   '/facebook-video-downloader': ['compressor', 'mp4ToGif', 'twitter', 'legal'],
   '/twitter-video-downloader': ['mp4ToGif', 'compressor', 'facebook', 'youtubeThumbnail'],
   '/youtube-thumbnail-downloader': ['twitter', 'compressor', 'video'],
-  '/video-compressor': ['mp4ToGif', 'twitter', 'video', 'iphone'],
-  '/mp4-to-gif': ['compressor', 'gif', 'twitter', 'video'],
+  '/video-compressor': ['mp4ToGif', 'gif', 'video', 'iphone'],
+  '/mp4-to-gif': ['gif', 'compressor', 'video', 'twitter'],
 }
 
 /**
@@ -102,6 +102,16 @@ export function buildFooterColumns(localePath: string, tNav: T, tFooter: T, tToo
         { href: `${localePath}/guide/download-tiktok-on-iphone`, label: tTools('items.iphone.title') },
         { href: `${localePath}/guide/download-tiktok-on-android`, label: tTools('items.android.title') },
         { href: `${localePath}/guide/download-tiktok-on-pc`, label: tTools('items.pc.title') },
+        { href: `${localePath}/guide/download-tiktok-slideshow`, label: tTools('items.slideshow.title') },
+        { href: `${localePath}/guide/tiktok-no-save-video-option`, label: tTools('items.noSave.title') },
+        { href: `${localePath}/guide/save-tiktok-draft`, label: tTools('items.draft.title') },
+        // English-only guides: shown only in the English footer (they 404 under a locale prefix).
+        ...(localePath === ''
+          ? [
+              { href: '/guide/download-tiktok-playlist', label: tTools('items.playlist.title') },
+              { href: '/guide/snaptik-alternative', label: tTools('items.snaptik.title') },
+            ]
+          : []),
         { href: `${localePath}/about`, label: tNav('about') },
       ],
     },

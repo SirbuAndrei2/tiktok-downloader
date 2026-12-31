@@ -69,7 +69,7 @@ export default async function ToolPageLayout({ locale, namespace, slug, tool, an
   const details = (t.has('details') ? (t.raw('details') as string[]) : [])
 
   // App name = the head term from the meta title ("Video Compressor Online – …" → "Video Compressor Online").
-  const appName = t('metaTitle').split(/ [–—|] /)[0]
+  const appName = t('metaTitle').split(/ [–—|] |: /)[0]
   const schemas = [
     webApplication({ locale, path: slug, name: appName, description: t('metaDescription'), category, features: trust }),
     faqPage(faq),

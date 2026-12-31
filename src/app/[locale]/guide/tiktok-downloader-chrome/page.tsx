@@ -13,45 +13,48 @@ import { Separator } from '@/components/ui/separator'
 // English-only guide: no /de or /ar translation exists, so those URLs must 404.
 type Props = { params: Promise<{ locale: string }> }
 const SLUG = '/guide/tiktok-downloader-chrome'
+const H1 = 'TikTok Downloader for Chrome, No Extension Needed'
+const DESCRIPTION = 'Download TikTok videos in Chrome or on a Chromebook without installing an extension: paste the link, save the MP4, and why extensions are a risk.'
 
 export const metadata: Metadata = pageMetadata({
   locale: 'en',
   path: SLUG,
-  title: 'TikTok Downloader for Chrome – No Extension',
-  description: 'Download TikTok videos in Google Chrome without installing an extension: paste the link, save the MP4, and see why web tools beat risky Chrome add-ons.',
+  title: H1,
+  description: DESCRIPTION,
   translated: false,
   ogType: 'article',
 })
 
 // Rendered visibly by <GuideFaq> and mirrored in FAQPage JSON-LD.
 const FAQ = [
-  { q: 'Do I need a Chrome extension to download TikTok?', a: 'No. TokDown is a web app that works directly in Chrome without any extension or plugin. Just open tokdown.org, paste the link, and download.' },
-  { q: 'Where does Chrome save downloaded TikTok videos?', a: 'Chrome saves downloads to your default Downloads folder (C:\\Users\\YourName\\Downloads on Windows, ~/Downloads on Mac). You can change this in Chrome Settings → Downloads.' },
-  { q: 'Is a TikTok downloader Chrome extension safe?', a: 'Some are, but an extension can usually read and change the pages you visit, so a badly made one, or one that is later sold to a new owner, can inject ads or track you. A website needs no permissions at all: paste the link in a normal tab and Chrome saves the MP4 like any other download.' },
-  { q: 'Does TokDown work on Chrome for Android?', a: 'Yes. Open tokdown.org in Chrome on Android, paste the TikTok link, and tap Download. The video saves to your Downloads folder and is accessible from your Gallery app.' },
-  { q: 'Is there a TikTok Chrome extension?', a: 'There are third-party TikTok downloader extensions, but most require broad browser permissions and pose privacy risks. TokDown requires no extension — it is a website, so it cannot access your browser data or other tabs.' },
+  { q: 'Do I need a Chrome extension to download TikTok videos?', a: 'No. Open tokdown.org in a normal Chrome tab, paste the TikTok link and click Download Video. Chrome saves the MP4 like any other download, and nothing gets installed.' },
+  { q: 'Is a TikTok downloader Chrome extension safe?', a: 'Some are fine, but you are trusting more than a website. A downloader extension usually needs permission to read and change the pages you visit, so a badly made one, or one that is later sold to a new owner, can inject ads or track your browsing. A website gets none of that access.' },
+  { q: 'Where does Chrome save downloaded TikTok videos?', a: 'In your Downloads folder: C:\\Users\\YourName\\Downloads on Windows, Downloads in Finder on a Mac, and My files → Downloads on a Chromebook. Press Ctrl+J (Cmd+Shift+J on a Mac) to see the list in Chrome.' },
+  { q: 'Can I download TikTok videos on a Chromebook?', a: 'Yes. TokDown runs in Chrome on ChromeOS like on any other computer. The MP4 lands in My files → Downloads and opens in the Gallery app.' },
+  { q: 'Does it work in Chrome for Android?', a: 'Yes. Chrome on Android does not support extensions at all, so a website is the only option there anyway. Paste the link, tap Download Video, and the file goes to Downloads, where your Gallery or Google Photos picks it up.' },
+  { q: 'What about Firefox, Edge or Safari?', a: 'The same steps work in every current browser. The advice on extensions applies to Firefox and Edge add-ons too: you do not need one to save a TikTok.' },
 ]
 
 const dates = pageDates(SLUG)
 const jsonLd = [
-  article({ locale: 'en', path: SLUG, headline: 'How to Download TikTok Videos in Google Chrome (2026)', description: 'Step-by-step guide to downloading TikTok videos in Chrome — no extension required, HD quality, no watermark.', datePublished: dates.published, dateModified: dates.modified }),
+  article({ locale: 'en', path: SLUG, headline: H1, description: DESCRIPTION, datePublished: dates.published, dateModified: dates.modified }),
   faqPage(FAQ),
   breadcrumbs('en', [{ name: 'Guides', path: '/guide' }, { name: 'TikTok Downloader for Chrome', path: SLUG }]),
 ]
 
 const STEPS = [
-  { n: 1, title: 'Copy the TikTok video link', body: 'Open TikTok in the app or at tiktok.com. Tap the Share icon (the arrow) on the right side of the video, then tap "Copy link". On desktop, you can also copy the URL directly from the address bar.' },
-  { n: 2, title: 'Open a new Chrome tab and go to TokDown', body: 'Press Ctrl+T (Windows) or Cmd+T (Mac) to open a new tab in Chrome. Type tokdown.org in the address bar and press Enter.' },
-  { n: 3, title: 'Paste the TikTok link', body: 'Click the input field on TokDown and paste your TikTok URL (Ctrl+V or Cmd+V). Then click the Download button.' },
-  { n: 4, title: 'Select HD quality and save', body: 'When the download options appear, click "HD · No Watermark". Chrome will start downloading immediately. A download indicator appears in the toolbar — click it to see progress.' },
-  { n: 5, title: 'Find your file in Downloads', body: 'The MP4 file appears in Chrome\'s downloads bar at the bottom (or top-right on newer Chrome). Click the file name to open it, or press Ctrl+J (Cmd+J on Mac) to see all downloads.' },
+  { n: 1, title: 'Copy the TikTok link', body: 'On tiktok.com, open the video and copy the address from the bar at the top (Ctrl+C, or Cmd+C on a Mac). In the phone app, tap Share and then Copy link.' },
+  { n: 2, title: 'Open TokDown in a new tab', body: 'Press Ctrl+T (Cmd+T on a Mac), type tokdown.org and press Enter.' },
+  { n: 3, title: 'Paste and press Download Video', body: 'Click the box, paste with Ctrl+V or Cmd+V (or click Paste), then click Download Video.' },
+  { n: 4, title: 'Click the HD button', body: '“HD · No Watermark” saves the clean file. If it reads “HD · With watermark”, the no-watermark service is at capacity and you would get TikTok’s own file with the logo; try again in a few minutes if you want it clean.' },
+  { n: 5, title: 'Open the file', body: 'Chrome shows the finished download under the download icon at the top right. Click it to open the MP4, or press Ctrl+J (Cmd+Shift+J on a Mac) for the full list.' },
 ]
 
 const TIPS = [
-  { title: 'No extension needed — ever', body: 'TokDown is a website, not a browser extension. Extensions require broad permissions ("read and change all your data on websites you visit"). TokDown has no such access — it only runs on its own page.' },
-  { title: 'Change Chrome\'s default download folder', body: 'Go to Chrome Settings → Downloads → Change the location. Set it to your Desktop or a dedicated Videos folder so downloaded TikToks are easy to find.' },
-  { title: 'Chrome on Android saves to Downloads', body: 'On Android Chrome, files save to the device\'s Downloads folder. Open the Files app or your Gallery app to find and play the video after downloading.' },
-  { title: 'Choose where Chrome saves files', body: 'Chrome → Settings → Downloads → turn on "Ask where to save each file before downloading" if you want to file TikToks straight into a folder instead of Downloads.' },
+  { title: 'Video opens in a tab instead of saving?', body: 'Right-click the download button and choose “Save link as…”. Chrome then asks where to put the MP4.' },
+  { title: 'Pick a folder for your TikToks', body: 'Chrome → Settings → Downloads → Location → Change. Or turn on “Ask where to save each file before downloading” to file each clip as you go.' },
+  { title: 'Allow several downloads for photo posts', body: 'Slideshows save as separate images. The first time, Chrome asks whether tokdown.org may download multiple files: click Allow.' },
+  { title: 'Keep the TikTok tab and TokDown side by side', body: 'Copy in one tab, switch with Ctrl+Tab, paste in the other. It is the fastest way to save several videos, since there is no bulk download.' },
 ]
 
 export default async function TikTokDownloaderChrome({ params }: Props) {
@@ -72,17 +75,17 @@ export default async function TikTokDownloaderChrome({ params }: Props) {
           </div>
 
           <header className="w-full max-w-2xl mb-10 text-center">
-            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Chrome Guide · Updated June 2026</p>
+            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Chrome guide · Updated December 2026</p>
             <h1 className="text-3xl sm:text-4xl font-black mb-4 leading-tight" style={{ color: 'var(--t1)' }}>
-              TikTok Downloader for Chrome
+              {H1}
             </h1>
             <p className="text-sm leading-relaxed max-w-lg mx-auto" style={{ color: 'var(--t3)' }}>
-              Download any TikTok video directly in Google Chrome — no extension, no plugin, no account. Just a website that works.
+              Most people searching for a TikTok downloader Chrome extension only need a website. Here is how to save TikToks in Chrome on Windows, Mac or a Chromebook, and why an extension is the riskier choice.
             </p>
           </header>
 
           <section className="w-full max-w-2xl mb-12" aria-labelledby="steps-h">
-            <h2 id="steps-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>How to download TikTok in Chrome</h2>
+            <h2 id="steps-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>How to download TikTok videos in Chrome</h2>
             <ol className="flex flex-col gap-4 list-none p-0 m-0">
               {STEPS.map(({ n, title, body }) => (
                 <li key={n} className="faq-item flex gap-4">
@@ -104,16 +107,44 @@ export default async function TikTokDownloaderChrome({ params }: Props) {
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-12 text-center">
-            <p className="text-sm mb-4" style={{ color: 'var(--t3)' }}>Try it now — paste any TikTok link and download in Chrome.</p>
+            <p className="text-sm mb-4" style={{ color: 'var(--t3)' }}>Link copied? Paste it on the home page.</p>
             <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm text-white transition-opacity hover:opacity-90" style={{ background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%)' }}>
-              Download a TikTok video →
+              Open the TikTok downloader →
             </Link>
           </section>
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
+          <section className="w-full max-w-2xl mb-12" aria-labelledby="ext-h">
+            <h2 id="ext-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>Why skip the Chrome extension</h2>
+            <div className="faq-item text-sm leading-relaxed flex flex-col gap-3" style={{ color: 'var(--t3)' }}>
+              <p>
+                A downloader extension has to see the TikTok page to add its button, so it usually asks for permission to read and change your data on the sites you visit, often on every site. Chrome shows that warning when you install it. The extension then updates itself in the background, and if the developer sells it or gets careless, the next update can start injecting ads or collecting your browsing history without asking again.
+              </p>
+              <p>
+                A website only runs on its own page, and only while the tab is open. TokDown cannot see your other tabs, your TikTok account or your browser data. If you already installed a downloader extension you no longer use, remove it at chrome://extensions.
+              </p>
+            </div>
+          </section>
+
+          <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
+
+          <section className="w-full max-w-2xl mb-12" aria-labelledby="cb-h">
+            <h2 id="cb-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>TikTok downloader on a Chromebook</h2>
+            <div className="faq-item text-sm leading-relaxed flex flex-col gap-3" style={{ color: 'var(--t3)' }}>
+              <p>
+                A Chromebook works exactly like Chrome on any other computer. Open the video on tiktok.com, copy the address, paste it into TokDown and click the HD button. The MP4 goes to My files → Downloads, and the Gallery app plays it.
+              </p>
+              <p>
+                School and work Chromebooks are the exception: an administrator can block downloads or certain sites. If the download never starts and Chrome shows a “blocked by your administrator” message, that is a device policy, and only whoever manages the Chromebook can change it.
+              </p>
+            </div>
+          </section>
+
+          <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
+
           <section className="w-full max-w-2xl mb-12" aria-labelledby="tips-h">
-            <h2 id="tips-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Chrome-specific tips</h2>
+            <h2 id="tips-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Chrome tips</h2>
             <div className="flex flex-col gap-3">
               {TIPS.map(({ title, body }) => (
                 <div key={title} className="faq-item">
@@ -126,7 +157,7 @@ export default async function TikTokDownloaderChrome({ params }: Props) {
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
-          <GuideFaq title="Frequently asked questions" faq={FAQ} />
+          <GuideFaq title="Chrome FAQ" faq={FAQ} />
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
@@ -134,10 +165,10 @@ export default async function TikTokDownloaderChrome({ params }: Props) {
             <h2 id="related-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Related guides</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
-                { href: '/guide/download-tiktok-on-iphone', icon: '📱', title: 'Download TikTok on iPhone', desc: 'Save TikTok videos to your iPhone Camera Roll via Safari.' },
-                { href: '/guide/download-tiktok-on-android', icon: '🤖', title: 'Download TikTok on Android', desc: 'Save TikTok videos to your Android gallery.' },
-                { href: '/guide/tiktok-to-mp4', icon: '🎬', title: 'TikTok to MP4', desc: 'Download any TikTok as an MP4 for editing or sharing.' },
-                { href: '/guide/download-tiktok-without-watermark', icon: '🚫', title: 'No Watermark Guide', desc: 'Full walkthrough for all devices and browsers.' },
+                { href: '/guide/download-tiktok-on-pc', icon: '💻', title: 'Download TikTok on PC and Mac', desc: 'Where files go on Windows and macOS, and what to do when they do not.' },
+                { href: '/guide/snaptik-alternative', icon: '🛡️', title: 'Is SnapTik safe?', desc: 'A checklist for judging any TikTok downloader.' },
+                { href: '/guide/tiktok-to-mp4', icon: '🎬', title: 'TikTok to MP4', desc: 'What resolution and format the file really has.' },
+                { href: '/guide/download-tiktok-without-watermark', icon: '🚫', title: 'Download without watermark', desc: 'Full walkthrough for every device.' },
               ].map(({ href, icon, title, desc }) => (
                 <Link key={href} href={href} className="feature-card no-underline" style={{ display: 'block' }}>
                   <span className="text-2xl mb-3 block" aria-hidden>{icon}</span>

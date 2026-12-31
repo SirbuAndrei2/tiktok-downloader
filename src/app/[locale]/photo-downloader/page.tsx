@@ -61,7 +61,7 @@ export default async function PhotoDownloaderPage({ params }: Props) {
   ]
   const trust = [t('trust1'), t('trust2'), t('trust3'), t('trust4')]
 
-  const appName = t('metaTitle').split(/ [–—|] /)[0]
+  const appName = t('metaTitle').split(/ [–—|] |: /)[0]
   const schemas = [
     webApplication({ locale, path: SLUG, name: appName, description: t('metaDescription'), features: trust }),
     faqPage(faq),

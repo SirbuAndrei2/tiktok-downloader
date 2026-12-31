@@ -13,43 +13,52 @@ import { Separator } from '@/components/ui/separator'
 // English-only guide: no /de or /ar translation exists, so those URLs must 404.
 type Props = { params: Promise<{ locale: string }> }
 const SLUG = '/guide/download-tiktok-private-video'
+const H1 = 'Can You Download Private TikTok Videos?'
+const DESCRIPTION = 'Can you download private TikTok videos? What is possible, what is not, and how to save your own private TikTok videos from the app, the legitimate way.'
 
 export const metadata: Metadata = pageMetadata({
   locale: 'en',
   path: SLUG,
-  title: 'Can You Download Private TikTok Videos?',
-  description: 'Can you download private TikTok videos? An honest explanation of what is possible, what is not, and the only legitimate ways to save private TikTok clips.',
+  title: H1,
+  description: DESCRIPTION,
   translated: false,
   ogType: 'article',
 })
 
 // Rendered visibly by <GuideFaq> and mirrored in FAQPage JSON-LD.
 const FAQ = [
-  { q: 'Can you download a private TikTok video?', a: 'No. Private TikTok videos require login authentication that only the account owner can provide. No third-party downloader, including TokDown, can access private videos. Any tool claiming to do so is either lying or attempting to steal your TikTok credentials.' },
-  { q: 'Why can\'t I download a private TikTok?', a: 'TikTok enforces privacy settings server-side. A private video\'s URL returns an authentication error to anyone who is not the account owner or an approved follower. There is no technical workaround.' },
-  { q: 'Can I download my own private TikTok video?', a: 'Yes — from within the TikTok app itself. Open TikTok, go to the private video, tap the three dots (⋯), and tap "Save video". TikTok will save it to your Camera Roll with its standard watermark.' },
-  { q: 'Can I download a friends-only TikTok?', a: 'Not with TokDown or any other web downloader: friends-only videos are not public, so they can only be fetched while logged in as an approved friend. If the creator allows downloads, use the Save video option inside the TikTok app; otherwise ask the creator for the file.' },
-  { q: 'What types of TikTok videos can be downloaded?', a: 'Only public TikTok videos where the creator has not disabled the download option can be downloaded with TokDown. If a video is public but still fails, the creator has turned off downloads in their TikTok privacy settings.' },
+  { q: 'Can you download someone else’s private TikTok video?', a: 'No. A private video only plays for the owner and the followers they approved, and only while those people are logged in. No web downloader, TokDown included, can fetch it. A site that claims it can is either not telling the truth or wants your TikTok login.' },
+  { q: 'How do I download my own private TikTok videos?', a: 'From the TikTok app. Open the video on your profile, tap Share (or the ⋯ menu) and choose Save video. TikTok keeps download options for your own content even when other people cannot download it. The saved copy usually carries the TikTok logo and your username.' },
+  { q: 'Can I download all my private TikTok videos at once?', a: 'Not as video files. TikTok’s Download your data request gives you an archive of your account data, not your videos. Save each private video from the app, one at a time.' },
+  { q: 'Can I download a friends-only TikTok?', a: 'Not with a web downloader. Friends-only posts are not public, so they only play for approved friends inside the app. If the creator allows saving, the Save video option there works; otherwise ask the creator for the file.' },
+  { q: 'Why does a public video have no Save button?', a: 'That is a different setting. The creator turned video downloads off, or is under 16, and TikTok then hides Save video for everyone else. Our guide to the missing Save video option explains each case.' },
+  { q: 'Do “private TikTok downloader” sites work?', a: 'They cannot do what the name says without logging in as someone who is allowed to watch. The ones that ask for your username and password put your account at risk. Never give a website your TikTok password.' },
 ]
 
 const dates = pageDates(SLUG)
 const jsonLd = [
-  article({ locale: 'en', path: SLUG, headline: 'Can You Download a Private TikTok Video? — Full Explanation (2026)', description: 'An honest guide explaining whether private TikTok videos can be downloaded and what alternatives exist.', datePublished: dates.published, dateModified: dates.modified }),
+  article({ locale: 'en', path: SLUG, headline: H1, description: DESCRIPTION, datePublished: dates.published, dateModified: dates.modified }),
   faqPage(FAQ),
   breadcrumbs('en', [{ name: 'Guides', path: '/guide' }, { name: 'Private TikTok Videos', path: SLUG }]),
 ]
 
 const PRIVACY_LEVELS = [
-  { level: 'Public', downloadable: true, note: 'Web downloaders such as TokDown can fetch it from the public link' },
-  { level: 'Friends Only', downloadable: null, note: 'Only inside the TikTok app, as an approved friend, if the creator allows saving' },
-  { level: 'Private', downloadable: false, note: 'Cannot be downloaded by any third-party tool' },
+  { level: 'Public', downloadable: true, note: 'Anyone can watch it, so a web downloader can fetch it from its link' },
+  { level: 'Friends', downloadable: null, note: 'Only inside the TikTok app, as an approved friend, if the creator allows saving' },
+  { level: 'Private account or Only me', downloadable: false, note: 'No outside tool can fetch it. The owner can still save it from the app' },
+]
+
+const OWN_STEPS = [
+  { n: 1, title: 'Open the video on your profile', body: 'Tap Profile at the bottom of the app, then tap the private video in your grid.' },
+  { n: 2, title: 'Open the share menu', body: 'Tap Share (the arrow), or the ⋯ button on some app versions.' },
+  { n: 3, title: 'Tap Save video', body: 'TikTok saves the video to your camera roll or gallery. Menu names can differ slightly between app versions.' },
 ]
 
 const ALTERNATIVES = [
-  { icon: '📥', title: 'Save your own private videos', body: 'Inside the TikTok app: tap the three dots (⋯) on your private video → "Save video". The video saves to your Camera Roll with TikTok\'s watermark.' },
-  { icon: '🔓', title: 'Make the video public temporarily', body: 'Change the video\'s privacy from Private to Public in TikTok settings, download it with TokDown (no watermark, HD), then switch it back to Private.' },
-  { icon: '💬', title: 'Ask the creator directly', body: 'If you want someone else\'s private video, the only legitimate path is to ask the creator to send it to you directly via DM or to make it public.' },
-  { icon: '🖥️', title: 'Screen record as a last resort', body: 'Screen recording captures any video regardless of privacy settings — but the quality is limited to your screen resolution and the result includes UI elements unless you go full-screen.' },
+  { icon: '📥', title: 'Save your own from the app', body: 'Use Save video on your own posts, as above. It works for private and Only me posts, with TikTok’s watermark on the copy.' },
+  { icon: '💬', title: 'Ask the creator', body: 'For someone else’s private video, ask them to send you the file or to share it publicly. It is the only route that respects their choice.' },
+  { icon: '🔖', title: 'Keep it in Favorites', body: 'If you follow a private account, tap the bookmark icon. The video stays in your Favorites tab for as long as the creator keeps it up.' },
+  { icon: '🖥️', title: 'Screen recording', body: 'It captures whatever plays on your screen, buttons and captions included, at your screen’s resolution. The creator’s privacy choice and copyright still apply to the recording.' },
 ]
 
 export default async function DownloadPrivateTikTok({ params }: Props) {
@@ -70,22 +79,22 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
           </div>
 
           <header className="w-full max-w-2xl mb-10 text-center">
-            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Guide · Updated June 2026</p>
+            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Guide · Updated December 2026</p>
             <h1 className="text-3xl sm:text-4xl font-black mb-4 leading-tight" style={{ color: 'var(--t1)' }}>
-              Can You Download a Private TikTok Video?
+              {H1}
             </h1>
             <p className="text-sm leading-relaxed max-w-lg mx-auto" style={{ color: 'var(--t3)' }}>
-              The honest answer, the technical reason, and the legitimate alternatives — no false promises.
+              Your own, yes, from the TikTok app. Someone else’s, no. Here is why, how to save your own private videos, and what to do about the rest.
             </p>
           </header>
 
           <section className="w-full max-w-2xl mb-10 faq-item" aria-labelledby="answer-h">
             <h2 id="answer-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>The short answer</h2>
             <p className="text-sm leading-relaxed mb-3" style={{ color: 'var(--t3)' }}>
-              <strong style={{ color: 'var(--brand)' }}>No — private TikTok videos cannot be downloaded</strong> by any third-party tool, including TokDown. TikTok enforces privacy settings server-side: a request for a private video returns an authentication error to anyone who is not the account owner.
+              Another person’s private TikTok cannot be downloaded by TokDown or any other outside tool. TikTok only plays a private video for its owner and the followers they approved, and only while they are logged in, so there is no public file for a downloader to fetch.
             </p>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--t3)' }}>
-              Any website or app claiming to download private TikTok videos is either not delivering what it promises, or — more dangerously — asking for your TikTok username and password to &quot;log in on your behalf&quot;. Never give your TikTok credentials to a third-party tool.
+              A site or app that says it downloads private TikToks is either not delivering what it promises or asking for a TikTok username and password to log in for you. Never hand those over.
             </p>
           </section>
 
@@ -96,14 +105,37 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
+          <section className="w-full max-w-2xl mb-12" aria-labelledby="own-h">
+            <h2 id="own-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>How to download your own private TikTok videos</h2>
+            <p className="text-sm leading-relaxed mb-6" style={{ color: 'var(--t3)' }}>
+              TikTok keeps download options for your own posts, even when your account is private and nobody else can save them. The copy usually has the TikTok logo and your username on it.
+            </p>
+            <ol className="flex flex-col gap-4 list-none p-0 m-0">
+              {OWN_STEPS.map(({ n, title, body }) => (
+                <li key={n} className="faq-item flex gap-4">
+                  <span className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-sm font-black" style={{ background: 'rgba(139,108,255,0.15)', color: 'var(--brand)', border: '1px solid rgba(139,108,255,0.3)' }}>{n}</span>
+                  <div>
+                    <h3 className="text-sm font-bold mb-1" style={{ color: 'var(--t1)' }}>{title}</h3>
+                    <p className="text-sm leading-relaxed" style={{ color: 'var(--t3)' }}>{body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--t3)' }}>
+              There is no way to save all your private videos at once. TikTok’s Download your data request is an archive of account data, not a folder of videos, so plan on saving them one by one.
+            </p>
+          </section>
+
+          <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
+
           <section className="w-full max-w-2xl mb-12" aria-labelledby="levels-h">
-            <h2 id="levels-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>TikTok privacy levels — what can be downloaded</h2>
+            <h2 id="levels-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Which TikTok videos can be downloaded</h2>
             <div className="rounded-xl overflow-hidden" style={{ border: '1px solid var(--line)' }}>
               <table className="w-full text-sm" style={{ borderCollapse: 'collapse' }}>
                 <thead>
                   <tr style={{ background: 'rgba(139,108,255,0.08)' }}>
-                    <th className="text-left px-4 py-3 font-semibold" style={{ color: 'var(--t2)' }}>Privacy Level</th>
-                    <th className="text-center px-4 py-3 font-semibold" style={{ color: 'var(--t2)' }}>Downloadable?</th>
+                    <th className="text-left px-4 py-3 font-semibold" style={{ color: 'var(--t2)' }}>Who can watch</th>
+                    <th className="text-center px-4 py-3 font-semibold" style={{ color: 'var(--t2)' }}>Web downloader?</th>
                     <th className="text-left px-4 py-3 font-semibold" style={{ color: 'var(--t2)' }}>Notes</th>
                   </tr>
                 </thead>
@@ -112,7 +144,7 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
                     <tr key={level} style={{ background: i % 2 === 0 ? 'var(--line)' : 'transparent', borderTop: '1px solid var(--line)' }}>
                       <td className="px-4 py-3 font-medium" style={{ color: 'var(--t2)' }}>{level}</td>
                       <td className="px-4 py-3 text-center">
-                        {downloadable === true ? <span style={{ color: 'var(--success)' }}>✓ Yes</span> : downloadable === false ? <span style={{ color: 'var(--brand)' }}>✗ No</span> : <span style={{ color: 'var(--brand-2)' }}>⚠ Maybe</span>}
+                        {downloadable === true ? <span style={{ color: 'var(--success)' }}>✓ Yes</span> : downloadable === false ? <span style={{ color: 'var(--brand)' }}>✗ No</span> : <span style={{ color: 'var(--brand-2)' }}>⚠ App only</span>}
                       </td>
                       <td className="px-4 py-3 text-xs" style={{ color: 'var(--t3)' }}>{note}</td>
                     </tr>
@@ -120,12 +152,16 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
                 </tbody>
               </table>
             </div>
+            <p className="text-xs mt-3" style={{ color: 'var(--t4)' }}>
+              A public video with no Save button is a different case: the creator turned downloads off, or is under 16. See{' '}
+              <Link href="/guide/tiktok-no-save-video-option" className="underline">no Save video option on TikTok</Link>.
+            </p>
           </section>
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-12" aria-labelledby="alternatives-h">
-            <h2 id="alternatives-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Legitimate alternatives</h2>
+            <h2 id="alternatives-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>What you can do instead</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {ALTERNATIVES.map(({ icon, title, body }) => (
                 <div key={title} className="feature-card">
@@ -140,7 +176,7 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-12 text-center">
-            <p className="text-sm mb-4" style={{ color: 'var(--t3)' }}>Want to download a public TikTok video instead? Free, HD, no watermark.</p>
+            <p className="text-sm mb-4" style={{ color: 'var(--t3)' }}>Saving a public TikTok instead? Paste its link on the home page.</p>
             <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm text-white transition-opacity hover:opacity-90" style={{ background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%)' }}>
               Download a public TikTok video →
             </Link>
@@ -148,7 +184,7 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
-          <GuideFaq title="Frequently asked questions" faq={FAQ} />
+          <GuideFaq title="Private TikTok FAQ" faq={FAQ} />
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
@@ -156,10 +192,10 @@ export default async function DownloadPrivateTikTok({ params }: Props) {
             <h2 id="related-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Related guides</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
-                { href: '/guide/download-tiktok-without-watermark', icon: '🚫', title: 'No Watermark Guide', desc: 'Full guide for downloading public TikTok videos on any device.' },
-                { href: '/guide/tiktok-to-mp4', icon: '🎬', title: 'TikTok to MP4', desc: 'Download public TikTok videos as MP4 files in HD.' },
-                { href: '/guide/download-tiktok-on-iphone', icon: '📱', title: 'Download on iPhone', desc: 'Save TikTok videos to your iPhone Camera Roll.' },
-                { href: '/guide/download-tiktok-on-android', icon: '🤖', title: 'Download on Android', desc: 'Save TikTok videos to your Android gallery.' },
+                { href: '/guide/tiktok-no-save-video-option', icon: '⛔', title: 'No Save video option', desc: 'Why the button disappears on public videos.' },
+                { href: '/guide/save-tiktok-draft', icon: '📝', title: 'Save TikTok drafts', desc: 'Get a draft into your camera roll without posting it publicly.' },
+                { href: '/guide/is-it-legal-to-download-tiktok-videos', icon: '⚖️', title: 'Is it legal?', desc: 'What copyright law and TikTok’s terms say.' },
+                { href: '/guide/download-tiktok-without-watermark', icon: '🚫', title: 'Download without watermark', desc: 'For public videos, on any device.' },
               ].map(({ href, icon, title, desc }) => (
                 <Link key={href} href={href} className="feature-card no-underline" style={{ display: 'block' }}>
                   <span className="text-2xl mb-3 block" aria-hidden>{icon}</span>

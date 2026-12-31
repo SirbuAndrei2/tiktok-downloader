@@ -13,44 +13,47 @@ import { Separator } from '@/components/ui/separator'
 // English-only guide: no /de or /ar translation exists, so those URLs must 404.
 type Props = { params: Promise<{ locale: string }> }
 const SLUG = '/guide/download-tiktok-playlist'
+const H1 = 'Download TikTok Playlists and Favorites, One by One'
+const DESCRIPTION = 'Can you download a whole TikTok playlist or your Favorites? What works (one by one, your data export), what bulk downloaders risk, how to stay organized.'
 
 export const metadata: Metadata = pageMetadata({
   locale: 'en',
   path: SLUG,
-  title: 'Download TikTok Playlists & Multiple Videos',
-  description: 'Can you download a TikTok playlist in bulk? How to save several TikTok videos one after another, what bulk tools risk, and how to keep files organised.',
+  title: 'Download TikTok Playlists & Favorites, One by One',
+  description: DESCRIPTION,
   translated: false,
   ogType: 'article',
 })
 
 // Rendered visibly by <GuideFaq> and mirrored in FAQPage JSON-LD.
 const FAQ = [
-  { q: 'Can you download a full TikTok playlist at once?', a: 'TikTok does not expose playlist links that third-party tools can bulk-process. Each video in a playlist has its own individual URL. TokDown downloads one video per URL — there is no playlist URL you can paste to get all videos at once. The most efficient method is to open each video, copy its link, and paste it into TokDown one at a time.' },
-  { q: 'Is there a TikTok bulk downloader?', a: 'No fully reliable bulk downloader exists because TikTok\'s API does not expose playlist video lists to third parties. Browser automation tools exist but are against TikTok\'s terms of service and frequently break as TikTok updates its platform.' },
-  { q: 'How do I download all videos from a TikTok account?', a: 'There is no safe one-click way. TikTok\'s "Download your data" export is an archive of account data (JSON or TXT) that lists your activity; it is not a folder of ready-to-watch videos. Save your own videos from the app, and download another creator\'s public videos one link at a time.' },
-  { q: 'Is there a limit on how many videos I can download?', a: 'TokDown sets no quota and needs no account, but the TikTok service it relies on limits busy periods. If you get a "try again later" message after many downloads in a row, wait a few minutes and continue.' },
+  { q: 'Can you download a whole TikTok playlist at once?', a: 'Not with TokDown. It takes one video link at a time, and a playlist link is not a video link. Open each video in the playlist, copy its link and paste it in turn. With the TikTok tab and TokDown side by side, that takes a few seconds per video.' },
+  { q: 'Can I download all my TikTok Favorites?', a: 'Not in one go. Favorites is a list inside the app, with no single link a downloader can read. Open the Favorites tab on your profile, play each video, copy its link and download it the same way as a playlist video.' },
+  { q: 'Is there a TikTok bulk downloader?', a: 'Some tools promise one. They either ask you to paste every link anyway, run a script in your browser, or want your TikTok login so they can scroll your account for you. Scripts break whenever TikTok changes its site, TikTok’s terms forbid automated extraction, and handing over your password risks the account. One by one is slower but safe.' },
+  { q: 'How do I download all my own TikTok videos?', a: 'TikTok’s Download your data request gives you an archive of your account data, not a folder of video files. For the videos themselves, save each one from the app (Share, then Save video) or paste the link of each public post into TokDown, which gets the copy without the logo when its no-watermark service has capacity.' },
+  { q: 'Is there a limit on how many videos I can download?', a: 'TokDown sets no quota and needs no account. The service that fetches clean TikTok files gets busy at peak times, so after many downloads in a row you may see a “try again” message or a watermarked file. Wait a few minutes and carry on.' },
 ]
 
 const dates = pageDates(SLUG)
 const jsonLd = [
-  article({ locale: 'en', path: SLUG, headline: 'How to Download TikTok Playlists and Multiple Videos (2026)', description: 'A practical guide to downloading multiple TikTok videos or full playlists — including current limitations and the most efficient workflow.', datePublished: dates.published, dateModified: dates.modified }),
+  article({ locale: 'en', path: SLUG, headline: H1, description: DESCRIPTION, datePublished: dates.published, dateModified: dates.modified }),
   faqPage(FAQ),
   breadcrumbs('en', [{ name: 'Guides', path: '/guide' }, { name: 'TikTok Playlists', path: SLUG }]),
 ]
 
 const STEPS = [
-  { n: 1, title: 'Open the TikTok playlist you want to download', body: 'Go to the creator\'s profile on TikTok and tap the "Playlists" tab (or scroll to the playlist section). Playlists are collections of videos grouped by the creator.' },
-  { n: 2, title: 'Open the first video in the playlist', body: 'Tap the first video you want to download. It plays in the standard TikTok video view.' },
-  { n: 3, title: 'Share → Copy Link for that video', body: 'Tap the Share icon (arrow) on the right side. Tap "Copy link". You now have the individual video URL in your clipboard.' },
-  { n: 4, title: 'Paste into TokDown and download', body: 'Open tokdown.org in your browser, paste the link, tap Download, then choose "HD · No Watermark". The video saves to your device.' },
-  { n: 5, title: 'Repeat for each video in the playlist', body: 'Go back to the playlist, open the next video, and repeat the Copy Link → TokDown process. There is no quota, so work through the playlist at your own pace; if you see a "try again later" message, pause for a few minutes.' },
+  { n: 1, title: 'Open the playlist or your Favorites', body: 'A creator’s playlists sit on their profile, above the video grid. Your saved videos are in the Favorites tab on your own profile (the bookmark icon).' },
+  { n: 2, title: 'Play the first video', body: 'Tap the first video you want to keep. It opens in the normal full-screen view.' },
+  { n: 3, title: 'Copy its link', body: 'Tap Share (the arrow) and then Copy link. On a computer, copy the address from the browser bar.' },
+  { n: 4, title: 'Download it with TokDown', body: 'Paste the link into tokdown.org, click Download Video, then the HD button. “HD · No Watermark” is the clean file; “HD · With watermark” means the no-watermark service is busy and you are getting TikTok’s own copy.' },
+  { n: 5, title: 'Go back and repeat', body: 'Return to the playlist, open the next video and do the same. If a “try again” message appears after a long run, pause for a few minutes.' },
 ]
 
 const TIPS = [
-  { title: 'Use multiple browser tabs', body: 'Open several TikTok videos in different tabs, copy all the links first, then paste them into TokDown one at a time. This reduces context-switching.' },
-  { title: 'Download your own videos without watermark', body: 'If you want to archive your own TikTok content without the watermark, use TokDown: copy the link to each of your public videos and download via TokDown for the clean version.' },
-  { title: 'TikTok\'s official data export', body: 'Settings and privacy → Account → Download your data. You get an archive of your account data (JSON or TXT) that lists your posts and activity. It is useful as a record, but it is not a bundle of video files.' },
-  { title: 'Organise downloads by playlist name', body: 'Create a folder on your device named after the playlist before you start downloading. Move each downloaded video into that folder as you go — otherwise 20 files named "video" get confusing fast.' },
+  { title: 'Make a folder first', body: 'Create a folder named after the playlist before you start and move each file in as it lands. Files are named after the video caption, and twenty of them in Downloads get confusing fast.' },
+  { title: 'Copy links in a batch on a computer', body: 'Open the videos in separate tabs, then work through them: copy a link, switch to TokDown, paste, download, close the tab. It is quicker than going back and forth on a phone.' },
+  { title: 'Number the files if order matters', body: 'Rename files as 01, 02, 03 and so on while you download. A playlist keeps its order on TikTok, but your Downloads folder sorts by name or date.' },
+  { title: 'Request your data for a record', body: 'In Settings and privacy, look for Download your data (under Account on most app versions). The archive lists your posts and activity, which is a useful record, but it is not a bundle of video files.' },
 ]
 
 export default async function DownloadTikTokPlaylist({ params }: Props) {
@@ -71,22 +74,22 @@ export default async function DownloadTikTokPlaylist({ params }: Props) {
           </div>
 
           <header className="w-full max-w-2xl mb-10 text-center">
-            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Guide · Updated June 2026</p>
+            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Guide · Updated December 2026</p>
             <h1 className="text-3xl sm:text-4xl font-black mb-4 leading-tight" style={{ color: 'var(--t1)' }}>
-              How to Download TikTok Playlists
+              {H1}
             </h1>
             <p className="text-sm leading-relaxed max-w-lg mx-auto" style={{ color: 'var(--t3)' }}>
-              TikTok does not offer a single playlist download URL — each video must be downloaded individually. Here is the most efficient workflow, plus what bulk tools can and cannot do.
+              There is no single link that downloads a whole TikTok playlist or your Favorites. Here is the quickest way to save them one video at a time, and why bulk tools are not worth the risk.
             </p>
           </header>
 
           <section className="w-full max-w-2xl mb-10 faq-item" aria-labelledby="reality-h">
-            <h2 id="reality-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>The honest truth about playlist downloads</h2>
+            <h2 id="reality-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>Can you download a TikTok playlist?</h2>
             <p className="text-sm leading-relaxed mb-3" style={{ color: 'var(--t3)' }}>
-              TikTok playlists do not have a standalone URL that third-party tools can use to extract all videos at once. Each video in a playlist is an independent URL. This means <strong style={{ color: 'var(--t2)' }}>every downloader — paid or free — downloads TikTok videos one at a time</strong>.
+              Yes, but only video by video. Every video in a playlist or in your Favorites has its own link, and a downloader like TokDown saves one link at a time. A playlist link or a profile link on its own gives a downloader nothing to fetch.
             </p>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--t3)' }}>
-              Sites that claim &quot;playlist batch download&quot; either process one video at a time behind the scenes, require you to paste all links manually anyway, or use browser automation scripts that frequently break and violate TikTok&apos;s terms of service.
+              Sites that advertise a “playlist download” either take the links one by one behind the scenes, ask you to paste each link anyway, or run browser scripts that break when TikTok changes its pages. The ones that ask you to log in with your TikTok account are the ones to avoid.
             </p>
           </section>
 
@@ -98,7 +101,7 @@ export default async function DownloadTikTokPlaylist({ params }: Props) {
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-12" aria-labelledby="steps-h">
-            <h2 id="steps-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Most efficient workflow for downloading a playlist</h2>
+            <h2 id="steps-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>How to download a TikTok playlist or your Favorites</h2>
             <ol className="flex flex-col gap-4 list-none p-0 m-0">
               {STEPS.map(({ n, title, body }) => (
                 <li key={n} className="faq-item flex gap-4">
@@ -115,16 +118,16 @@ export default async function DownloadTikTokPlaylist({ params }: Props) {
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-12 text-center">
-            <p className="text-sm mb-4" style={{ color: 'var(--t3)' }}>No limit — download as many videos as you need, one at a time.</p>
+            <p className="text-sm mb-4" style={{ color: 'var(--t3)' }}>No account and no quota: save as many as you need, one link at a time.</p>
             <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm text-white transition-opacity hover:opacity-90" style={{ background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%)' }}>
-              Start downloading →
+              Open the TikTok downloader →
             </Link>
           </section>
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-12" aria-labelledby="tips-h">
-            <h2 id="tips-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Tips for bulk downloading</h2>
+            <h2 id="tips-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Tips for saving many TikToks</h2>
             <div className="flex flex-col gap-3">
               {TIPS.map(({ title, body }) => (
                 <div key={title} className="faq-item">
@@ -137,7 +140,7 @@ export default async function DownloadTikTokPlaylist({ params }: Props) {
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
-          <GuideFaq title="Frequently asked questions" faq={FAQ} />
+          <GuideFaq title="Playlist and Favorites FAQ" faq={FAQ} />
 
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
@@ -145,10 +148,10 @@ export default async function DownloadTikTokPlaylist({ params }: Props) {
             <h2 id="related-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>Related guides</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
-                { href: '/guide/download-tiktok-without-watermark', icon: '🚫', title: 'No Watermark Guide', desc: 'Full guide for downloading TikTok videos on every device.' },
-                { href: '/guide/tiktok-to-mp4', icon: '🎬', title: 'TikTok to MP4', desc: 'Download TikTok videos as MP4 files in HD quality.' },
-                { href: '/guide/download-tiktok-private-video', icon: '🔒', title: 'Private TikTok Videos', desc: 'What can and cannot be downloaded — honest explanation.' },
-                { href: '/guide/download-tiktok-on-iphone', icon: '📱', title: 'Download on iPhone', desc: 'Save TikTok videos directly to your iPhone Camera Roll.' },
+                { href: '/guide/download-tiktok-on-pc', icon: '💻', title: 'Download TikTok on PC and Mac', desc: 'The fastest routine for saving several videos on a computer.' },
+                { href: '/guide/download-tiktok-without-watermark', icon: '🚫', title: 'Download without watermark', desc: 'Step by step for every device.' },
+                { href: '/guide/download-tiktok-private-video', icon: '🔒', title: 'Private TikTok videos', desc: 'Which videos can be saved, and which cannot.' },
+                { href: '/guide/download-tiktok-on-iphone', icon: '📱', title: 'Save to iPhone Camera Roll', desc: 'Move downloads from Files into Photos.' },
               ].map(({ href, icon, title, desc }) => (
                 <Link key={href} href={href} className="feature-card no-underline" style={{ display: 'block' }}>
                   <span className="text-2xl mb-3 block" aria-hidden>{icon}</span>

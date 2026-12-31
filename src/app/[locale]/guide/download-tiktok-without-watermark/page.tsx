@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import { pageMetadata } from '@/lib/seo'
-import { article, breadcrumbs } from '@/lib/schema'
+import { article, breadcrumbs, faqPage } from '@/lib/schema'
 import { pageDates } from '@/lib/content-dates'
 import JsonLd from '@/components/JsonLd'
+import GuideFaq from '@/components/GuideFaq'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Link from 'next/link'
 import AdsterraBanner from '@/components/ads/AdsterraBanner'
@@ -30,10 +31,18 @@ export default async function DownloadGuide({ params }: Props) {
   const steps = t.raw('steps') as { title: string; body: string }[]
   const platforms = t.raw('platforms') as { platform: string; tip: string }[]
   const troubleshoot = t.raw('troubleshoot') as { problem: string; fix: string }[]
+  // Optional keys (added to en.json on 2026-12-31; other locales may not have them yet): hidden when absent.
+  const faq = t.has('faq') ? (t.raw('faq') as { q: string; a: string }[]) : []
+  const moreRelated = t.has('moreRelated') ? (t.raw('moreRelated') as { title: string; desc: string }[]) : []
+  const moreRelatedLinks = [
+    { href: `${localePath}/guide/save-tiktok-draft`, icon: '📝' },
+    { href: `${localePath}/guide/tiktok-no-save-video-option`, icon: '⛔' },
+  ]
 
   const dates = pageDates('/guide/download-tiktok-without-watermark')
   const jsonLd = [
     article({ locale, path: '/guide/download-tiktok-without-watermark', headline: t('h1'), description: t('metaDescription'), datePublished: dates.published, dateModified: dates.modified }),
+    ...(faq.length ? [faqPage(faq)] : []),
     breadcrumbs(locale, [{ name: tNav('guides'), path: '/guide' }, { name: t('h1'), path: '/guide/download-tiktok-without-watermark' }]),
   ]
 
@@ -52,7 +61,7 @@ export default async function DownloadGuide({ params }: Props) {
           </div>
 
           <header className="w-full max-w-2xl mb-10 text-center">
-            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>{tCommon('guideUpdated')}</p>
+            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>{t.has('eyebrow') ? t('eyebrow') : tCommon('guideUpdated')}</p>
             <h1 className="text-3xl sm:text-4xl font-black mb-4 leading-tight" style={{ color: 'var(--t1)' }}>{t('h1')}</h1>
             <p className="text-sm leading-relaxed max-w-lg mx-auto" style={{ color: 'var(--t3)' }}>{t('subtitle')}</p>
           </header>
@@ -135,6 +144,13 @@ export default async function DownloadGuide({ params }: Props) {
             </div>
           </section>
 
+          {faq.length > 0 && (
+            <>
+              <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
+              <GuideFaq title={t('faqTitle')} faq={faq} />
+            </>
+          )}
+
           <section className="w-full max-w-2xl mb-4" aria-labelledby="related-h">
             <h2 id="related-h" className="text-xl font-bold mb-6" style={{ color: 'var(--t1)' }}>{tCommon('relatedGuides')}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -148,6 +164,13 @@ export default async function DownloadGuide({ params }: Props) {
                 <h3 className="text-sm font-bold mb-1" style={{ color: 'var(--t1)' }}>{t('relatedGuide2Title')}</h3>
                 <p className="text-xs" style={{ color: 'var(--t4)' }}>{t('relatedGuide2Desc')}</p>
               </Link>
+              {moreRelatedLinks.map(({ href, icon }, i) => moreRelated[i] && (
+                <Link key={href} href={href} className="feature-card no-underline" style={{ display: 'block' }}>
+                  <span className="text-2xl mb-3 block" aria-hidden>{icon}</span>
+                  <h3 className="text-sm font-bold mb-1" style={{ color: 'var(--t1)' }}>{moreRelated[i].title}</h3>
+                  <p className="text-xs" style={{ color: 'var(--t4)' }}>{moreRelated[i].desc}</p>
+                </Link>
+              ))}
             </div>
           </section>
           <div className="w-full max-w-2xl px-4 pb-12">

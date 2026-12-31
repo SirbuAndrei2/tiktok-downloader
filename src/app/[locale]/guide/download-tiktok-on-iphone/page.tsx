@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import { pageMetadata } from '@/lib/seo'
-import { article, breadcrumbs } from '@/lib/schema'
+import { article, breadcrumbs, faqPage } from '@/lib/schema'
 import { pageDates } from '@/lib/content-dates'
 import JsonLd from '@/components/JsonLd'
+import GuideFaq from '@/components/GuideFaq'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Link from 'next/link'
 import AdsterraBanner from '@/components/ads/AdsterraBanner'
@@ -31,10 +32,13 @@ export default async function DownloadTikTokOnIphone({ params }: Props) {
   const tips = t.raw('tips') as { title: string; body: string }[]
   const troubleshoot = t.raw('troubleshoot') as { problem: string; fix: string }[]
   const related = t.raw('related') as { title: string; desc: string }[]
+  // Optional key (added to en.json on 2026-12-31; other locales may not have it yet): hidden when absent.
+  const faq = t.has('faq') ? (t.raw('faq') as { q: string; a: string }[]) : []
 
   const dates = pageDates('/guide/download-tiktok-on-iphone')
   const jsonLd = [
     article({ locale, path: '/guide/download-tiktok-on-iphone', headline: t('h1'), description: t('metaDescription'), datePublished: dates.published, dateModified: dates.modified }),
+    ...(faq.length ? [faqPage(faq)] : []),
     breadcrumbs(locale, [{ name: tNav('guides'), path: '/guide' }, { name: t('h1'), path: '/guide/download-tiktok-on-iphone' }]),
   ]
 
@@ -115,6 +119,13 @@ export default async function DownloadTikTokOnIphone({ params }: Props) {
             </div>
           </section>
 
+          {faq.length > 0 && (
+            <>
+              <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
+              <GuideFaq title={t('faqTitle')} faq={faq} />
+            </>
+          )}
+
           <Separator className="mb-10 max-w-2xl w-full" style={{ background: 'var(--line)' }} />
 
           <section className="w-full max-w-2xl mb-4" aria-labelledby="related-h">
@@ -128,7 +139,10 @@ export default async function DownloadTikTokOnIphone({ params }: Props) {
                 { href: `${localePath}/guide/tiktok-to-mp3`, icon: '🎵' },
                 // English-only guide: never locale-prefixed (/de/guide/tiktok-to-mp4 would 404)
                 { href: '/guide/tiktok-to-mp4', icon: '🎬', hrefLang: locale === 'en' ? undefined : 'en' },
-              ].map(({ href, icon, hrefLang }, i) => (
+                // Cards 5 and 6 only render when the locale's related[] has entries for them.
+                { href: `${localePath}/guide/tiktok-no-save-video-option`, icon: '⛔' },
+                { href: `${localePath}/guide/save-tiktok-draft`, icon: '📝' },
+              ].map(({ href, icon, hrefLang }, i) => related[i] && (
                 <Link key={href} href={href} hrefLang={hrefLang} className="feature-card no-underline" style={{ display: 'block' }}>
                   <span className="text-2xl mb-3 block" aria-hidden>{icon}</span>
                   <h3 className="text-sm font-bold mb-1" style={{ color: 'var(--t1)' }}>{related[i]?.title}</h3>

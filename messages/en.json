@@ -53,17 +53,17 @@
   },
   "Nav": {
     "about": "About",
-    "downloadGuide": "Download Guide",
+    "downloadGuide": "No-watermark guide",
     "mp3Guide": "TikTok to MP3",
     "privacy": "Privacy Policy",
     "terms": "Terms",
     "dmca": "DMCA",
     "disclaimer": "Disclaimer",
     "downloader": "Downloader",
-    "noWatermarkGuide": "No Watermark Guide",
+    "noWatermarkGuide": "No-watermark guide",
     "tools": "Tools",
     "guides": "Guides",
-    "photoDownloader": "TikTok Photo Downloader",
+    "photoDownloader": "TikTok Slideshow Downloader",
     "allGuides": "All guides",
     "articles": "Articles"
   },
@@ -79,8 +79,8 @@
   },
   "Common": {
     "backToDownloader": "Back to downloader",
-    "guideUpdated": "Guide · Updated May 2026",
-    "tryItNow": "Try it now — no login, no sign-up.",
+    "guideUpdated": "Guide · Updated December 2026",
+    "tryItNow": "Try it now. No login or sign-up needed.",
     "relatedGuides": "Related guides",
     "language": "Language",
     "runsLocally": "Runs in your browser · nothing is uploaded",
@@ -93,84 +93,84 @@
     "related": "Related tools & guides"
   },
   "Home": {
-    "metaTitle": "TikTok Downloader – No Watermark, HD, Free",
-    "metaDescription": "Download TikTok videos without watermark in HD or save the sound as MP3. Free, no login, works on iPhone, Android, PC and Mac. Paste a link and go.",
+    "metaTitle": "TikTok Downloader: HD Video & MP3, No Watermark",
+    "metaDescription": "Download TikTok videos with a link: HD MP4 without watermark when the source allows it, or the sound as MP3. Free, no login, on iPhone, Android and PC.",
     "metaKeywords": [
       "tiktok downloader",
-      "download tiktok without watermark",
-      "tiktok no watermark",
+      "tiktok downloader no watermark",
+      "download tiktok video with link",
+      "tiktok video downloader online",
+      "tiktok downloader mp4",
+      "tiktok downloader hd",
       "tiktok to mp3",
-      "tiktok to mp4",
       "save tiktok video",
-      "tiktok hd download",
       "free tiktok downloader",
-      "snaptik alternative",
-      "ssstiktok alternative"
+      "snaptik alternative"
     ],
-    "badge": "Free · No Watermark · HD Quality",
+    "badge": "Free · MP4 and MP3 · No login",
     "h1": "Download TikTok",
     "h1Accent": "Without Watermark",
-    "subtitle": "Free, HD quality, no login — works on iPhone, Android, PC and Mac. Also extract audio as MP3.",
-    "step1": "Copy TikTok link",
-    "step2": "Paste & Download",
-    "step3": "Save HD video",
-    "trust1": "✓ 100% Free",
-    "trust2": "✓ No registration",
-    "trust3": "✓ No watermark",
-    "trust4": "✓ All devices",
-    "featuresTitle": "Everything you need",
-    "featuresSubtitle": "Free tools, zero compromise",
+    "subtitle": "Paste a TikTok link to save the video as an MP4 or the sound as an MP3. You get the clean, watermark-free file whenever our source has it, and you never need to log in.",
+    "step1": "Copy the TikTok link",
+    "step2": "Paste it and press Download",
+    "step3": "Save the MP4 or MP3",
+    "trust1": "✓ Free",
+    "trust2": "✓ No sign-up",
+    "trust3": "✓ MP4 and MP3",
+    "trust4": "✓ Phone or computer",
+    "featuresTitle": "What you can save",
+    "featuresSubtitle": "The video, its sound, or both, from one public link.",
     "whyTitle": "Why TokDown?",
-    "whySubtitle": "Most TikTok downloaders stop at the video. TokDown also saves photo posts, X and Facebook clips, and runs a compressor and GIF maker in your browser.",
+    "whySubtitle": "Most TikTok downloaders stop at the video. TokDown also saves slideshow photos and YouTube thumbnails, and its video compressor and GIF maker run in your browser.",
     "whyTableFeature": "Feature",
     "whyTableTokDown": "TokDown",
     "whyTableOthers": "Others",
-    "guidesTitle": "Guides & How-Tos",
-    "guidesSubtitle": "Step-by-step instructions for every device",
+    "guidesTitle": "Guides",
+    "guidesSubtitle": "Step-by-step help for iPhone, Android and computers",
     "guide1Title": "How to Download TikTok Without Watermark",
-    "guide1Desc": "Step-by-step guide for iPhone, Android, PC and Mac — with tips for common issues.",
+    "guide1Desc": "Steps for iPhone, Android, PC and Mac, and what to do when only a watermarked copy is available.",
     "guide2Title": "How to Convert TikTok to MP3",
-    "guide2Desc": "Extract the audio from any TikTok video and save it as an MP3 file in seconds.",
-    "faqTitle": "Frequently Asked Questions",
-    "faqSubtitle": "Everything you need to know",
+    "guide2Desc": "Save the sound of any public TikTok as an MP3 file.",
+    "faqTitle": "Frequently asked questions",
+    "faqSubtitle": "Short answers here. The guides go through each device step by step.",
     "features": [
       {
         "icon": "🚫",
-        "title": "No Watermark",
-        "desc": "Clean video without the TikTok logo burned in."
+        "title": "No watermark, when available",
+        "desc": "When our TikTok source has capacity, you get the clean file without the logo. When it is busy, the button says “With watermark”, so you always know what you are saving."
       },
       {
         "icon": "🎬",
-        "title": "HD Quality",
-        "desc": "Highest resolution the creator uploaded."
+        "title": "HD when TikTok has it",
+        "desc": "You get the best copy TikTok stores for the video, often 720p or 1080p, and TokDown does not re-encode it."
       },
       {
         "icon": "🎵",
-        "title": "MP3 Audio",
-        "desc": "Extract and save just the audio track."
+        "title": "MP3 sound",
+        "desc": "Keep only the audio, whether it is a song, a voiceover or a trending sound."
       },
       {
         "icon": "⚡",
-        "title": "Instant",
-        "desc": "Processed in seconds, no queue."
+        "title": "Quick",
+        "desc": "Most links return a result in a few seconds, with no countdown timer in front of the download button."
       },
       {
         "icon": "🔓",
-        "title": "No Login",
-        "desc": "Zero accounts, zero registration."
+        "title": "No login",
+        "desc": "TokDown never asks for your TikTok password, and there is no TokDown account to create."
       },
       {
         "icon": "📱",
-        "title": "All Devices",
-        "desc": "iPhone, Android, PC and Mac."
+        "title": "Any device",
+        "desc": "Works in Safari, Chrome, Firefox or Edge on iPhone, Android, Windows, Mac and Chromebook."
       }
     ],
     "comparisons": [
       {
-        "label": "No watermark HD"
+        "label": "Watermark-free MP4 (when available)"
       },
       {
-        "label": "MP3 audio extraction"
+        "label": "Sound as MP3"
       },
       {
         "label": "No account or login"
@@ -179,100 +179,100 @@
         "label": "Compressor & GIF maker, no upload"
       },
       {
-        "label": "Works on all devices"
+        "label": "Works in any modern browser"
       },
       {
-        "label": "No file stored on servers"
+        "label": "Files not stored on our servers"
       }
     ],
     "faq": [
       {
         "q": "How do I download a TikTok video without watermark?",
-        "a": "Open TikTok, tap Share on any video, then Copy Link. Paste the link above and click Download. Choose \"HD · No Watermark\" to save a clean video without the TikTok logo burned in."
+        "a": "In TikTok, tap Share on the video, then Copy link. Paste the link above and press Download. If the result shows “HD · No Watermark”, that file is clean. When our watermark-free source is at capacity, the buttons read “With watermark” instead; wait a few minutes and try again for the clean copy. The no-watermark guide walks through each device."
       },
       {
-        "q": "Is TokDown free to use?",
-        "a": "Yes. There is no registration, no account and no premium plan. The site is paid for by ads. When the upstream TikTok service is busy you may be asked to retry in a few minutes."
+        "q": "Is TokDown free?",
+        "a": "Yes. There is no sign-up and no paid plan; ads pay for the site. When the TikTok service we rely on is busy, you may be asked to try again in a few minutes."
       },
       {
-        "q": "Can I download TikTok audio as MP3?",
-        "a": "Yes. After fetching the video you will see an \"Audio MP3\" button to save only the sound track. Useful for TikTok sounds, background music, and voiceovers."
+        "q": "Can I download a TikTok as MP3?",
+        "a": "Yes. After you paste the link, press “Audio MP3” to save only the sound. People use it for songs, voiceovers and ringtones."
       },
       {
-        "q": "Does it work on iPhone and Android?",
-        "a": "Yes. TokDown is a web app — open it in Safari (iPhone), Chrome (Android), or any modern browser. No app install needed."
+        "q": "Do I need a TikTok account?",
+        "a": "No. TokDown works with public videos and never asks you to log in, either to TikTok or to TokDown. Anyone can open a public TikTok link, and the link is all the tool needs."
       },
       {
-        "q": "How do I save a TikTok video to my iPhone camera roll?",
-        "a": "After downloading, the video saves to your Files app. Open Files, find the video, tap Share, then \"Save Video\" to move it to your Camera Roll."
+        "q": "Where do downloaded TikToks go?",
+        "a": "Wherever your browser saves files. On iPhone that is the Downloads folder in the Files app; open the video there, tap Share and choose Save Video to move it to Photos. On Android it lands in Downloads and shows up in your gallery. On a computer, look in the Downloads folder."
       },
       {
-        "q": "How do I save a TikTok video on Android?",
-        "a": "Tap the download button and the video saves directly to your Downloads folder. Open it in your Gallery app from there."
+        "q": "How do I copy the link of a TikTok video?",
+        "a": "In the TikTok app, tap the Share arrow on the right side of the video, then Copy link. On the website, copy the address from the browser bar. Short vm.tiktok.com links from the app work too."
       },
       {
         "q": "Why can't I download a private TikTok video?",
-        "a": "Private videos require login authentication that we cannot access. Only public TikTok videos are downloadable. If the video is public and still failing, the creator may have disabled downloads in their settings."
+        "a": "Private videos are only visible to approved followers who are logged in, and TokDown never logs in, so it cannot read them. Only public videos work. If a public video still fails, it may have been deleted, or our TikTok source may be busy for a few minutes."
       },
       {
-        "q": "What video quality is available?",
-        "a": "We offer HD (the highest resolution the creator uploaded) and SD versions, both without the watermark. HD is recommended for sharing or editing."
+        "q": "What video quality do I get?",
+        "a": "The best copy TikTok stores for that video, often 720p or 1080p. TokDown cannot raise the resolution above what TikTok serves, so there is no 4K option. Pick HD for the sharpest file and SD when you want a smaller one."
       },
       {
         "q": "What formats does TokDown support?",
-        "a": "Videos download as MP4 (HD or SD, no watermark). Audio downloads as MP3. MP4 plays on all devices; MP3 works in any music app."
+        "a": "Videos save as MP4 and sounds as MP3. Slideshow photos keep the format TikTok stores them in, usually JPG or WebP. Whether the MP4 is watermark-free depends on whether our source has capacity at that moment, and the button label always tells you."
       },
       {
-        "q": "Is it safe to use TokDown?",
-        "a": "Yes. TokDown never asks for your TikTok credentials and does not store any video files. The video is streamed through our server straight to your device and is never saved along the way."
+        "q": "Is TokDown safe?",
+        "a": "TokDown never asks for your TikTok login, never asks you to install anything and does not keep the files you download: each one streams from TikTok's servers through ours straight to your device. The site does show ads, including one pop-under after a result appears, but the download buttons are always the ones inside the result card."
       },
       {
-        "q": "Why does TikTok add a watermark in the first place?",
-        "a": "TikTok embeds a watermark on videos saved through their native app to encourage sharing back on the platform and to brand the content. TokDown fetches the original source file before the watermark is applied, so what you get is the clean version."
+        "q": "Why does TikTok add a watermark?",
+        "a": "TikTok stamps its logo and the creator's username on the copy its own Save video button makes, so a clip shared elsewhere still points back to TikTok. TokDown's main source returns the file without that stamp. When the source is at capacity, the only copy TokDown can reach is the watermarked one, and the result says so."
       },
       {
         "q": "Can I download TikTok slideshows or photo posts?",
-        "a": "Yes. Paste the link of a photo post or slideshow into the TikTok photo downloader (tokdown.org/photo-downloader) and save every image in full size, one by one or all at once, plus the sound as MP3."
+        "a": "Yes. Paste the photo post link into the TikTok slideshow downloader (tokdown.org/photo-downloader) to save every image in full size, one at a time or all at once, plus the sound as MP3."
       },
       {
-        "q": "Is it safe to download TikTok videos?",
-        "a": "Yes. TokDown never asks for your TikTok login and never stores videos on its servers. The file is fetched from TikTok's CDN and streamed to your device in a single pass — nothing is kept. We have no access to your TikTok account."
+        "q": "Is there a download limit?",
+        "a": "TokDown sets no limit of its own. The free service we use for watermark-free files has a shared daily quota, so at busy times you may see a retry message or only the watermarked copy. Trying again later is the fix."
       },
       {
-        "q": "How do I download TikTok without installing an app?",
-        "a": "Open tokdown.org in any browser on your phone or computer — Safari, Chrome, Firefox, or Edge. No app download or installation is required. Just paste the link and download."
+        "q": "Do I need an app or an extension?",
+        "a": "No. TokDown is a website. Open tokdown.org in Safari, Chrome, Firefox or Edge on your phone or computer, paste the link and download. There is nothing to install."
       },
       {
-        "q": "Can I download TikTok videos on a PC or laptop?",
-        "a": "Yes. Open tokdown.org in Chrome, Edge, or Firefox on Windows or Mac. Paste the TikTok link and click Download. The video saves to your Downloads folder as an MP4 file."
+        "q": "Why can't I save TikTok videos anymore?",
+        "a": "If TikTok's own Save video button is missing, the creator has turned downloads off, the account is private, or it belongs to someone under 16; the guide on the missing Save video option explains each case. If TokDown fails on a public video, the post may have been deleted or our source may be busy."
       },
       {
         "q": "Why is my downloaded TikTok video blurry?",
-        "a": "You most likely selected the SD option instead of HD. Go back and choose \"HD · No Watermark\" for the sharpest quality. Also make sure your internet connection was stable during the download — a slow connection can cause incomplete downloads."
+        "a": "You probably saved the SD file. Go back and pick the HD button. If HD looks blurry too, the creator uploaded at a low resolution, and no downloader can add detail that was never there."
       },
       {
         "q": "How long does a TikTok download take?",
-        "a": "Most downloads complete in 5–15 seconds. Longer videos (3–10 minutes) or slower internet connections may take up to 30 seconds. There are no queues or waiting times."
+        "a": "Fetching the link usually takes a few seconds. After that, the download speed depends on your connection and the length of the video."
       },
       {
         "q": "Is downloading TikTok videos legal?",
-        "a": "It depends on your country and on what you do with the file. Many countries allow a private copy for personal viewing, but TikTok's terms restrict downloading outside its own features, and re-uploading, redistributing or monetising someone else's video without permission is copyright infringement almost everywhere. Use TokDown for personal use and for your own content."
+        "a": "It depends on your country and on what you do with the file. Many countries allow a private copy for personal viewing, but TikTok's terms restrict downloading outside its own features, and re-uploading, redistributing or monetizing someone else's video without permission is copyright infringement almost everywhere. Use TokDown for personal use and for your own content."
       },
       {
         "q": "Can I download TikTok Live streams?",
-        "a": "No. TikTok Live streams are broadcast in real time and are not stored as downloadable video files. Only recorded (non-live) public TikTok videos can be downloaded with TokDown."
+        "a": "No. TikTok Live streams are broadcast in real time and are not saved as video files TokDown can fetch. Recorded public videos work."
       },
       {
-        "q": "Does TokDown work without a TikTok account?",
-        "a": "Yes. TokDown only works with publicly available TikTok videos and does not require any TikTok account — yours or anyone else's. Simply paste the public video link and download."
+        "q": "Does it work on iPhone, Android and PC?",
+        "a": "Yes. Use Safari on iPhone, Chrome on Android, or any browser on Windows, Mac and Chromebook. The iPhone Camera Roll, Android gallery and PC guides show where each device puts the file."
       }
     ],
-    "eyebrow": "Free · No watermark · HD",
-    "heroNote": "Paste a link, pick a format, done in seconds.",
+    "eyebrow": "Free TikTok downloader · MP4 & MP3",
+    "heroNote": "Paste a link from the TikTok app or website",
     "facts": [
       {
         "value": "3",
-        "label": "steps, start to finish"
+        "label": "steps from link to file"
       },
       {
         "value": "0",
@@ -280,575 +280,741 @@
       },
       {
         "value": "HD",
-        "label": "video without watermark"
+        "label": "when TikTok stores it"
       },
       {
         "value": "MP3",
-        "label": "audio in one tap"
+        "label": "sound in one tap"
       }
     ],
     "stepsTitle": "How it works",
-    "stepsSubtitle": "Three steps. No account, nothing to install.",
-    "step1Desc": "Open TikTok, tap Share on any public video, then Copy link.",
-    "step2Desc": "Paste the link into the field at the top and press Download.",
-    "step3Desc": "Choose HD, SD or MP3 and the file saves straight to your device.",
-    "toolsTitle": "Everything TokDown does",
-    "toolsSubtitle": "One tool, several ways to save what you love.",
+    "stepsSubtitle": "Three steps, with no account and nothing to install.",
+    "step1Desc": "Open TikTok, tap Share on a public video, then Copy link.",
+    "step2Desc": "Paste the link into the box at the top and press Download.",
+    "step3Desc": "Pick HD, SD or MP3. The file goes to your Downloads folder, or to Files on iPhone.",
+    "toolsTitle": "More free tools",
+    "toolsSubtitle": "Downloaders for other kinds of posts, plus a compressor and a GIF maker that run in your browser.",
     "toolsCta": "See all tools",
     "ctaTitle": "Ready to save a video?",
-    "ctaSubtitle": "No account. No watermark. No cost.",
+    "ctaSubtitle": "Paste a TikTok link. It's free, and you don't need an account.",
     "ctaButton": "Paste your link"
   },
   "About": {
-    "metaTitle": "About TokDown – Who Makes This Downloader",
-    "metaDescription": "How TokDown works: where downloads come from, what is never stored, how ads pay for the site and how to reach us. Free tools, no account needed.",
+    "metaTitle": "About TokDown: How It Works and How It's Paid",
+    "metaDescription": "How TokDown works: where the downloads come from, what we never store, how ads pay for the site, and how to reach us with a question or a bug report.",
     "h1": "About",
     "h1Accent": "TokDown",
-    "subtitle": "TokDown is a small set of free download and media tools. This page explains how it works, what it does not do, and how it is paid for.",
+    "subtitle": "TokDown is a small set of free download and media tools. This page explains how it works, what it cannot do and how it is paid for.",
     "storyTitle": "Our story",
-    "story1": "Most \"free\" TikTok downloaders have the same playbook: bury the real download button under three fake ones, redirect you through ad domains, make you solve captchas, and — some of them — even ask for your TikTok username and password. We think that is unacceptable.",
-    "story2": "TokDown was built to be the tool we wished existed: fast, clean, and honest. You paste a link. You get your video. That's it.",
-    "story3": "We do not store any video files on our servers. When you hit download, the file is streamed from TikTok's CDN through our server to your device without ever being saved. We keep no record of what you downloaded; standard server logs are deleted automatically after 30 days.",
+    "story1": "Many “free” TikTok downloaders work the same way: the real download button hides among fake ones, clicks bounce you through ad domains, you solve captchas, and a few sites even ask for your TikTok username and password. We wanted a downloader that did none of that.",
+    "story2": "So TokDown keeps it simple. You paste a link and get the file, or a clear message telling you why you can't.",
+    "story3": "We do not store any video files on our servers. When you press download, the file streams from the platform's servers through ours to your device without being saved. We keep no record of what you downloaded, and standard server logs are deleted automatically after 30 days.",
     "valuesTitle": "What we stand for",
     "howTitle": "How TokDown works",
-    "how1": "When you paste a link, TokDown detects the platform and asks a public source for the media: for TikTok a third-party API (TikWM), with TikTok's public video page as a fallback; for X the public data used for embedded tweets; for Facebook the public video embed. You get the file the platform serves, without re-encoding.",
-    "how2": "The \"no watermark\" version is the original file as uploaded by the creator before TikTok's app overlays the logo. Both versions exist on TikTok's CDN; TokDown simply surfaces the right one.",
-    "how3": "The file is streamed through our server to your device in a single pass, because platform CDNs refuse direct browser downloads; nothing is written to disk. The video compressor and the MP4 to GIF converter work differently: they run entirely in your browser and your file is never uploaded.",
+    "how1": "When you paste a link, TokDown works out which platform it comes from and asks a public source for the media: for TikTok a third-party API (TikWM), with TikTok's public video page as a fallback; for X the public data behind embedded tweets; for Facebook the public video embed. You get the file the platform serves, without re-encoding. Facebook often blocks our servers, so that tool fails more often than the others.",
+    "how2": "The watermark-free TikTok file comes from TikWM. Its free quota is shared and runs out at busy times. When that happens, the only copy TokDown can reach is the one on TikTok's own video page, which carries the watermark, and the result is labeled “With watermark”. Trying again later may get you the clean file.",
+    "how3": "Files stream through our server to your device in one pass, because the platforms' servers refuse direct downloads from a browser; nothing is written to disk. The video compressor and the MP4 to GIF converter work differently: they run in your browser, and your file is never uploaded.",
     "legalTitle": "Important legal note",
-    "legal": "TokDown is intended for personal, non-commercial use only. Always respect the rights of TikTok creators — downloading a video does not transfer copyright. Do not redistribute, re-upload, or monetise downloaded content without explicit permission from the original creator. TokDown is not affiliated with, endorsed by, or connected to TikTok or ByteDance in any way.",
+    "legal": "TokDown is meant for personal, non-commercial use. Downloading a video does not give you its copyright, so do not re-upload, redistribute or monetize someone else's video without the creator's permission. TokDown is not affiliated with, endorsed by or connected to TikTok or ByteDance.",
     "contactTitle": "Contact & support",
-    "contact": "Questions, bug reports or a copyright notice? Write to support@tokdown.org. Copyright notices follow the process described on our DMCA page.",
+    "contact": "Questions, bug reports or a copyright notice? Write to support@tokdown.org. Copyright notices follow the process on our DMCA page.",
     "values": [
       {
         "icon": "🔒",
         "title": "Privacy first",
-        "desc": "We never store the videos you download: files are streamed through our server without being saved, and we keep no database of your downloads."
+        "desc": "We never store the videos you download. Files pass through our server without being saved, and there is no database of downloads."
       },
       {
         "icon": "⚡",
-        "title": "Speed without compromise",
-        "desc": "Every download is processed in seconds. No queues, no \"please wait\" timers designed to show you more ads."
+        "title": "No waiting games",
+        "desc": "Results come back in seconds. There are no “please wait” timers built to show you more ads."
       },
       {
         "icon": "🚫",
         "title": "Honest about ads",
-        "desc": "No fake download buttons and no captchas. The site is paid for by ads: banners, a social bar and one pop-under that opens only after a download result is shown, never in place of the real button."
+        "desc": "No fake download buttons and no captchas. Ads pay for the site: banners, a social bar and one pop-under that opens only after a download result appears, never in place of the real button."
       },
       {
         "icon": "🆓",
-        "title": "Genuinely free",
-        "desc": "No premium tier and no hidden fees. Upstream services can limit busy periods; when that happens you get a clear message and a retry time instead of a fake button."
+        "title": "No paid tier",
+        "desc": "There is no premium plan and no hidden fee. Upstream services do get busy, and when they do you get a clear message asking you to try again later, not a fake button."
       }
     ]
   },
   "GuideNoWatermark": {
-    "metaTitle": "Download TikTok Without Watermark: Full Guide",
-    "metaDescription": "Step-by-step guide: download any TikTok video without watermark in HD on iPhone, Android, Windows or Mac, why the watermark exists and how to fix errors.",
+    "metaTitle": "How to Download TikTok Without Watermark",
+    "metaDescription": "How to download a TikTok without watermark on iPhone, Android or PC, why the logo is added, what to do when only a watermarked copy is available.",
     "h1": "How to Download TikTok Without Watermark",
-    "subtitle": "A complete, honest walkthrough for iPhone, Android, Windows and Mac — including fixes for the most common problems.",
-    "stepsTitle": "Step-by-step instructions",
-    "ctaText": "Ready? Try it now — no login, no sign-up.",
-    "ctaButton": "Download a TikTok video →",
-    "platformsTitle": "Saving to your device — by platform",
-    "troubleshootTitle": "Troubleshooting common problems",
+    "subtitle": "Step by step for iPhone, Android, Windows and Mac, plus what to do when TokDown can only offer the copy with the logo.",
+    "stepsTitle": "How to download a TikTok without watermark, step by step",
+    "ctaText": "Have a link? Paste it on the home page. No account needed.",
+    "ctaButton": "Open the TikTok downloader →",
+    "platformsTitle": "Where the file goes on each device",
+    "troubleshootTitle": "When it does not work",
     "whyTitle": "Why does TikTok add a watermark?",
-    "why1": "When you save a video using TikTok's built-in \"Save video\" button, TikTok overlays a watermark — your username and the TikTok logo — before saving it to your camera roll. This is intentional: it drives people who see the video elsewhere back to TikTok.",
-    "why2": "The original video file (without watermark) is still hosted on TikTok's CDN. TokDown fetches that original file directly, bypassing the watermark entirely. The process is the same technical mechanism that TikTok's own embedding feature uses.",
+    "why1": "When you save a video with TikTok’s own Save video button, TikTok burns its logo and the creator’s username into the copy. It does that on purpose: when the clip gets passed around on Instagram or WhatsApp, people can see where it came from and find the creator.",
+    "why2": "TikTok also keeps a version of the video without the logo, and TokDown fetches that one through a no-watermark service. That service has a daily limit. When it is at capacity, TokDown falls back to TikTok’s own watermarked file and labels the button “HD · With watermark”, so you always know which copy you are getting.",
     "legalTitle": "Is it legal?",
-    "legal": "Saving a public TikTok for private viewing is tolerated in many countries (for example as a private copy), but TikTok's terms restrict downloading outside its own features, and the rules differ by country. What is clearly not allowed is redistributing, re-uploading or monetising downloaded videos without the creator's explicit permission. Always credit the original creator and respect their copyright.",
+    "legal": "Keeping a public TikTok for private viewing is allowed or tolerated in many countries, but TikTok’s terms restrict downloading outside its own features and the rules differ from country to country. What is not OK anywhere is re-uploading, sharing or monetizing someone else’s video without their permission. Credit the creator, and ask before you reuse anything.",
     "problemLabel": "Problem:",
     "fixLabel": "Fix:",
-    "relatedGuide1Title": "How to Convert TikTok to MP3",
-    "relatedGuide1Desc": "Extract audio from any TikTok video in seconds.",
+    "relatedGuide1Title": "TikTok to MP3: save the sound",
+    "relatedGuide1Desc": "Download just the audio of any public TikTok.",
     "relatedGuide2Title": "About TokDown",
-    "relatedGuide2Desc": "How TokDown works and why we built it.",
+    "relatedGuide2Desc": "Who runs TokDown, how it works and how ads pay for it.",
     "steps": [
       {
-        "title": "Open TikTok and find the video",
-        "body": "Open the TikTok app on your phone, or go to tiktok.com in a browser. Scroll to — or search for — the video you want to save."
+        "title": "Find the video",
+        "body": "Open the TikTok app, or tiktok.com in a browser, and go to the video you want to keep."
       },
       {
-        "title": "Tap Share → Copy link",
-        "body": "Tap the arrow (Share) icon on the right side of the video. In the share sheet that appears, tap Copy link. The video's URL is now in your clipboard."
+        "title": "Copy the link",
+        "body": "Tap Share (the arrow on the right of the video), then Copy link. On a computer you can also copy the address from the browser bar."
       },
       {
-        "title": "Open TokDown in your browser",
-        "body": "Navigate to tokdown.org. The site works in any browser — Safari and Chrome on mobile, Edge or Firefox on desktop. No app download required."
+        "title": "Open TokDown",
+        "body": "Go to tokdown.org in Safari, Chrome, Edge or Firefox. There is nothing to install and no account to create."
       },
       {
-        "title": "Paste the link and press Download",
-        "body": "Tap the input field, paste your TikTok URL, and press the Download button. TokDown fetches the video details in a few seconds."
+        "title": "Paste the link and press Download Video",
+        "body": "Tap the box, paste the link (or tap Paste) and press Download Video. The download options appear after a few seconds."
       },
       {
-        "title": "Click \"HD · No Watermark\" and save",
-        "body": "Once the download options appear, select \"HD · No Watermark\" to save the clean, high-definition version. The file saves to your Downloads folder or Files app."
+        "title": "Tap “HD · No Watermark”",
+        "body": "That button saves the clean file in the best quality TikTok has. If it reads “HD · With watermark” instead, the no-watermark service is at capacity and you would get TikTok’s own file with the logo. Wait a few minutes and paste the link again for the clean copy."
       }
     ],
     "platforms": [
       {
         "platform": "iPhone (Safari)",
-        "tip": "After the file downloads, open the Files app → Downloads, long-press the video, tap Share → Save Video to move it to your Camera Roll."
+        "tip": "Safari saves the MP4 to Files → Downloads. Open it there, tap Share and choose Save Video to move it into Photos. The iPhone guide walks through every tap."
       },
       {
         "platform": "Android (Chrome)",
-        "tip": "The video saves directly to your Downloads folder. Open your Gallery or Files app to find it. Some Android phones need you to grant storage permission the first time."
+        "tip": "The MP4 goes to the Downloads folder and shows up in Gallery or Google Photos after a moment. On older Android versions, Chrome may ask for storage permission the first time."
       },
       {
         "platform": "Windows (Chrome / Edge)",
-        "tip": "The file downloads to your default Downloads folder (usually C:\\Users\\YourName\\Downloads). It plays in any media player."
+        "tip": "Look in your Downloads folder (C:\\Users\\YourName\\Downloads), or press Ctrl+J in Chrome or Edge for the list. Photos, Clipchamp and VLC all play it."
       },
       {
         "platform": "Mac (Safari / Chrome)",
-        "tip": "The video saves to ~/Downloads. Drag it to any folder or directly into a video editing app like iMovie or CapCut."
+        "tip": "The video lands in Downloads in Finder. Open it in QuickTime, or drag it straight into iMovie or CapCut."
       }
     ],
     "troubleshoot": [
       {
-        "problem": "Download fails immediately",
-        "fix": "Make sure the video is public. Private TikTok videos cannot be downloaded by any third-party tool. Also check that you copied the full link from the Share menu — not from the browser address bar, which may be a redirect URL."
+        "problem": "The download fails right away",
+        "fix": "Check that the video is public: private and friends-only videos cannot be fetched by any outside tool. Copy the link again from Share → Copy link, because a profile or search page link will not work."
       },
       {
-        "problem": "Video plays but has no audio",
-        "fix": "This is a rare browser compatibility issue. Try right-clicking the download button and selecting \"Save link as…\" or try a different browser."
+        "problem": "I only get “HD · With watermark”",
+        "fix": "The no-watermark service has a daily limit and is sometimes at capacity. Nothing is wrong on your side. Wait a few minutes and paste the link again."
       },
       {
-        "problem": "\"Download disabled by creator\"",
-        "fix": "The creator has turned off downloads in their TikTok account settings. TokDown cannot override this restriction, as it is enforced server-side by TikTok."
+        "problem": "The video opens in a tab instead of downloading",
+        "fix": "On a computer, right-click the download button and choose “Save link as…” (“Download Linked File” in Safari)."
       },
       {
-        "problem": "The file won't play after downloading",
-        "fix": "The download most likely stopped early. Check the file size (an HD TikTok is usually several MB, not a few KB) and download it again on a stable connection. TokDown always delivers MP4 (H.264), which plays in every current player."
+        "problem": "The file will not play",
+        "fix": "The download probably stopped early. Check the file size (a TikTok video is usually several MB, not a few KB) and download it again on a steady connection. Some HD files use H.265 video, which older Windows PCs only play in VLC or after installing HEVC Video Extensions."
+      }
+    ],
+    "eyebrow": "Guide · Updated December 2026",
+    "faqTitle": "No-watermark FAQ",
+    "faq": [
+      {
+        "q": "Can I remove the watermark from a TikTok I already saved?",
+        "a": "TokDown cannot clean a file that is already on your phone. Download the video again from its link instead: when the no-watermark service answers, that copy has no logo. Cropping or blurring the logo out of a saved copy costs quality and usually leaves the username visible."
+      },
+      {
+        "q": "How do I download a TikTok without watermark on iPhone?",
+        "a": "Copy the link in the TikTok app, open tokdown.org in Safari, paste it and tap “HD · No Watermark”. Then open the file in Files and use Share → Save Video to put it in Photos."
+      },
+      {
+        "q": "Can I save my own TikTok without the watermark?",
+        "a": "Yes, if it is posted publicly: copy its link and download it here like any other video. A draft has no link, so for drafts use the Only me method in our guide to saving TikTok drafts."
+      },
+      {
+        "q": "Why did I get a video with the watermark?",
+        "a": "Because the no-watermark service was at capacity when you pasted the link. TokDown then offers TikTok’s own file and says so on the button and in a note above it. Try again a few minutes later."
+      },
+      {
+        "q": "Is the no-watermark copy lower quality?",
+        "a": "No. You get the largest version TikTok serves for that video, usually 720p or 1080p. The missing logo is the only difference from what plays in the app."
+      },
+      {
+        "q": "Do I need the TikTok app or an account?",
+        "a": "No. A public video’s link is all TokDown needs. You can copy it from tiktok.com in a browser, and you never sign in anywhere."
+      }
+    ],
+    "moreRelated": [
+      {
+        "title": "Save TikTok drafts to Camera Roll",
+        "desc": "Export a draft without posting it publicly."
+      },
+      {
+        "title": "No Save video option?",
+        "desc": "Why the button disappears and what you can do."
       }
     ]
   },
   "GuideMp3": {
-    "metaTitle": "TikTok to MP3 Converter – Download Sounds Free",
-    "metaDescription": "Convert any TikTok video to MP3 and save the audio to your phone or PC. Free, instant, no account needed. Works on iPhone, Android, Windows and Mac.",
-    "h1": "TikTok to MP3 — Free Audio Downloader",
-    "subtitle": "Extract and save the audio from any TikTok video as an MP3 file in seconds — no login, no app, works on any device.",
-    "stepsTitle": "How to download TikTok audio as MP3",
-    "ctaText": "Try it now — paste any TikTok link and download the audio.",
-    "ctaButton": "Go to TokDown downloader →",
-    "useCasesTitle": "When would you want the audio only?",
-    "qualityTitle": "What audio quality can I expect?",
-    "quality1": "TikTok encodes audio at up to 128 kbps AAC. TokDown delivers the original audio stream and converts it to MP3 at the same bitrate — there is no re-encoding loss in the conversion.",
-    "quality2": "If the original video used music from TikTok's licensed sound library, the audio quality will be as good as the source. Voiceovers and user-recorded audio follow the same rule — quality matches what the creator recorded.",
+    "metaTitle": "TikTok to MP3: Download Any TikTok Sound Free",
+    "metaDescription": "Save the sound of any public TikTok as an MP3: copy the link, paste it, download. Use it for a ringtone, CapCut or offline listening. Free, no account.",
+    "h1": "TikTok to MP3: Download Any TikTok Sound",
+    "subtitle": "Save the music, voice-over or original sound of a public TikTok as an MP3 on your phone or computer, then use it as a ringtone, in CapCut or offline.",
+    "stepsTitle": "How to download a TikTok sound",
+    "ctaText": "Paste the TikTok link on the home page and tap Audio MP3.",
+    "ctaButton": "Open the TikTok downloader →",
+    "useCasesTitle": "What people save TikTok sounds for",
+    "qualityTitle": "What audio quality do you get?",
+    "quality1": "TokDown does not convert or re-encode anything. It downloads the sound file TikTok itself stores for the video and saves it as an MP3, so the quality is exactly what TikTok streams in the app.",
+    "quality2": "That is compressed streaming audio: fine for phone speakers, earbuds and edits, but not studio quality. A site that offers a TikTok sound in 320 kbps or WAV is only making a bigger file from the same audio. For a licensed song, the full track on a music service will sound better than any TikTok clip.",
     "copyrightTitle": "Copyright and legal use",
-    "copyright": "Music tracks embedded in TikTok videos are usually licensed for use within TikTok only. Downloading for personal listening is generally fine. However, using downloaded audio in your own videos, streams, or commercial projects without obtaining a license is copyright infringement.",
-    "copyright2": "Voiceovers, original compositions, and personal recordings shared by creators are their intellectual property. Always ask permission before reusing someone else's content publicly.",
+    "copyright": "Songs on TikTok are licensed for use inside TikTok. Saving one for private listening is low-risk, but putting it in your own videos, streams or anything commercial outside TikTok needs a license from the rights holders.",
+    "copyright2": "Voice-overs, original sounds and recordings belong to the creators who made them, so ask before you reuse someone’s voice or audio in public. Inside TikTok, the licensed way to build on a sound is to tap its name on a video and use it from its sound page.",
     "troubleshootTitle": "Troubleshooting",
     "problemLabel": "Problem:",
     "fixLabel": "Fix:",
-    "relatedGuide1Title": "Download TikTok Without Watermark",
-    "relatedGuide1Desc": "Full HD video guide for iPhone, Android, PC and Mac.",
+    "relatedGuide1Title": "Download TikTok without watermark",
+    "relatedGuide1Desc": "Save the whole video on iPhone, Android, PC or Mac.",
     "relatedGuide2Title": "About TokDown",
-    "relatedGuide2Desc": "How TokDown works and why we built it.",
+    "relatedGuide2Desc": "Who runs TokDown, how it works and how ads pay for it.",
     "steps": [
       {
-        "title": "Find the TikTok video with the audio you want",
-        "body": "Open the TikTok app or tiktok.com. Navigate to the video whose sound, music, or voiceover you want to save."
+        "title": "Find a video that uses the sound",
+        "body": "Open the TikTok app or tiktok.com and go to a public video that plays the music, voice-over or sound you want."
       },
       {
-        "title": "Tap Share → Copy link",
-        "body": "Tap the Share icon (arrow) on the right side of the video. In the share sheet, tap \"Copy link\". The video URL is now in your clipboard."
+        "title": "Copy the video link",
+        "body": "Tap Share (the arrow on the right of the video), then Copy link. On a computer, copy the address from the browser bar."
       },
       {
-        "title": "Open TokDown and paste the link",
-        "body": "Go to tokdown.org in any browser. Paste the TikTok URL into the input field and press Download. This works on mobile and desktop."
+        "title": "Paste it into TokDown",
+        "body": "Open tokdown.org in any browser, paste the link into the box and press Download Video. It works the same on a phone and a computer."
       },
       {
-        "title": "Click \"Audio MP3\"",
-        "body": "When the download options appear, click the \"Audio MP3\" button. The audio file will start downloading to your device immediately."
+        "title": "Tap Audio MP3",
+        "body": "When the download options appear, tap Audio MP3. The sound saves as an MP3 in your Downloads folder, or in Files → Downloads on an iPhone."
       }
     ],
     "useCases": [
       {
         "icon": "🎧",
         "title": "Offline listening",
-        "desc": "Save trending TikTok sounds to listen to on the go without needing mobile data."
+        "desc": "Keep a sound you have on repeat and play it without mobile data."
       },
       {
         "icon": "🎤",
-        "title": "Voiceovers & speech",
-        "desc": "Extract spoken content — tutorials, advice, or commentary — to reference later."
+        "title": "Voice-overs and talks",
+        "desc": "Save a tutorial, a piece of advice or a funny voice-over to listen to again later."
       },
       {
         "icon": "🎼",
-        "title": "Music discovery",
-        "desc": "Save a track you heard on TikTok before you know the artist name, then Shazam it offline."
+        "title": "Finding the song",
+        "desc": "Heard a track but the sound is only called “original sound”? Play the MP3 into Shazam or SoundHound later."
       },
       {
         "icon": "📚",
-        "title": "Language learning",
-        "desc": "Save native-speaker audio clips for pronunciation practice or vocabulary review."
+        "title": "Language practice",
+        "desc": "Keep short clips of native speakers for pronunciation and vocabulary."
       }
     ],
     "troubleshoot": [
       {
-        "problem": "No \"Audio MP3\" button appears",
-        "fix": "Make sure you copied the full TikTok share link, not a shortened or redirect URL. Try the Share → Copy link flow again."
+        "problem": "There is no Audio MP3 button",
+        "fix": "TikTok did not offer a separate sound file for that post. Copy the link again from Share → Copy link to rule out a bad link. If the button is still missing, that sound is not available."
       },
       {
-        "problem": "Downloaded file has no sound",
-        "fix": "Some TikTok videos are silent (original creator did not use audio). Confirm the video has audio before downloading. Also check your device volume."
+        "problem": "The MP3 is silent",
+        "fix": "Some videos simply have no sound. Play the TikTok with the sound on before you download, and check your device volume."
       },
       {
-        "problem": "The MP3 file won't open",
+        "problem": "The MP3 will not open",
         "fix": "Check that the download finished: a TikTok sound is usually a few hundred KB to a few MB, so a tiny file means the connection dropped. On iPhone, open it from Files → Downloads; the Music app cannot import files directly."
       },
       {
-        "problem": "Audio cuts off early",
-        "fix": "TikTok videos can be up to 10 minutes. If the video itself is very long, ensure your download completed fully. A slow connection can cause partial downloads."
+        "problem": "The audio is shorter than the song",
+        "fix": "That is normal. A TikTok sound is often a clip of a song, not the full track. If it stops before the video does, the download was cut off, so try again on Wi-Fi."
+      }
+    ],
+    "eyebrow": "Sound guide · Updated December 2026",
+    "sections": [
+      {
+        "title": "Save a TikTok sound as a ringtone (iPhone and Android)",
+        "paragraphs": [
+          "On iPhone, the MP3 becomes a ringtone through Apple’s free GarageBand app. Start a new audio recording in GarageBand, tap the Tracks button, open the Loops browser and pick the MP3 from the Files tab. Drag it to the very start of the track and trim it to 30 seconds or less, which is Apple’s limit for ringtones. Then go to My Songs, select the song, tap Share → Ringtone → Export, and choose Use sound as → Standard Ringtone.",
+          "On Android, keep the MP3 on the phone (Downloads is fine), then open Settings → Sound and vibration → Ringtone and look for a plus button or an option to add a ringtone from your files. Samsung, Pixel and other brands name these menus differently; if you cannot find it, search Settings for “ringtone”."
+        ]
+      },
+      {
+        "title": "Use a TikTok sound in CapCut",
+        "paragraphs": [
+          "CapCut treats a downloaded MP3 like any other audio file. Open your project, tap Audio and look for the option to add a sound from your device (the label changes between app versions), then pick the MP3 from Downloads. On a computer, drag the MP3 into CapCut’s media panel.",
+          "If you are going to post the edit on TikTok anyway, you may not need the file: tap the sound’s name on any video that uses it and create your video from its sound page, which keeps the song licensed for TikTok."
+        ]
+      }
+    ],
+    "faqTitle": "TikTok sound FAQ",
+    "faq": [
+      {
+        "q": "How do I download a TikTok sound?",
+        "a": "Copy the link of a video that uses the sound (Share → Copy link), paste it into TokDown, press Download Video and tap Audio MP3. The sound saves as an MP3 file."
+      },
+      {
+        "q": "Can I download a TikTok sound with a link?",
+        "a": "Yes. The link of a public video that plays the sound is all you need, with no account and no app."
+      },
+      {
+        "q": "How do I download TikTok audio on PC?",
+        "a": "The same way as on a phone: copy the video address from tiktok.com, paste it on tokdown.org and click Audio MP3. The file lands in your Downloads folder."
+      },
+      {
+        "q": "Can I make a TikTok sound my ringtone?",
+        "a": "Yes. Download the MP3, then turn it into a ringtone with GarageBand on iPhone (30 seconds at most) or pick it in your ringtone settings on Android. The steps are above."
+      },
+      {
+        "q": "Is the MP3 320 kbps?",
+        "a": "No. TokDown passes on the audio file TikTok stores, without re-encoding it. Converting that to 320 kbps would make the file bigger without making it sound any better."
+      },
+      {
+        "q": "Can I use a downloaded TikTok sound in my own videos?",
+        "a": "On TikTok, use the sound from its sound page, which TikTok licenses. Outside TikTok, a song needs a license from its rights holders, and an original sound needs the creator’s permission."
+      }
+    ],
+    "moreRelated": [
+      {
+        "title": "Download a TikTok slideshow",
+        "desc": "Save the photos, the sound or the whole slideshow as a video."
+      },
+      {
+        "title": "Save TikToks to iPhone Camera Roll",
+        "desc": "Move downloads from Files into Photos."
       }
     ]
   },
   "GuideIphone": {
-    "metaTitle": "Download TikTok on iPhone – Save to Camera Roll",
-    "metaDescription": "Save any TikTok video to your iPhone Camera Roll without watermark. Step-by-step guide for iOS Safari — no app install, no account, free.",
-    "h1": "How to Download TikTok on iPhone",
-    "subtitle": "Save any TikTok video to your Camera Roll in HD — without the watermark, without an app, without a TikTok account. Works in Safari on every iPhone.",
-    "stepsTitle": "Step-by-step: download TikTok to iPhone Camera Roll",
-    "tipsTitle": "iPhone-specific tips",
+    "metaTitle": "How to Save TikTok Videos to iPhone Camera Roll",
+    "metaDescription": "Save TikTok videos to your iPhone Camera Roll with Safari, even when there is no Save button: copy the link, download, move it from Files to Photos.",
+    "h1": "How to Save TikTok Videos to Your iPhone Camera Roll",
+    "subtitle": "Use Safari to put a TikTok in Photos on any iPhone, whether or not TikTok shows its own Save button. Nothing to install and no account.",
+    "stepsTitle": "Step by step: save a TikTok video to Camera Roll",
+    "tipsTitle": "iPhone tips",
     "troubleshootTitle": "Troubleshooting on iPhone",
-    "ctaText": "Ready to try? Paste any TikTok link below — no login needed.",
-    "ctaButton": "Download a TikTok video →",
+    "ctaText": "Link copied? Paste it on the home page in Safari.",
+    "ctaButton": "Open the TikTok downloader →",
     "steps": [
       {
-        "title": "Open TikTok and find the video",
-        "body": "Open the TikTok app on your iPhone and scroll to — or search for — the video you want to save."
+        "title": "Copy the video link",
+        "body": "In the TikTok app, open the video, tap Share (the arrow on the right) and then Copy link."
       },
       {
-        "title": "Tap Share → Copy Link",
-        "body": "Tap the Share icon (the arrow pointing right) on the right side of the video. In the share sheet, tap \"Copy link\". The video URL is now in your clipboard."
+        "title": "Open tokdown.org in Safari",
+        "body": "Switch to Safari and go to tokdown.org. Tap the box and paste the link, or tap Paste."
       },
       {
-        "title": "Open Safari and go to TokDown",
-        "body": "Open Safari on your iPhone. Type tokdown.org in the address bar. Tap the input field and paste the TikTok link (long-press → Paste)."
+        "title": "Tap Download Video, then the HD button",
+        "body": "“HD · No Watermark” is the clean file. If the button reads “HD · With watermark”, the no-watermark service is busy and you would get TikTok’s copy with the logo; try again in a few minutes for the clean one."
       },
       {
-        "title": "Tap Download and choose HD",
-        "body": "Tap the Download button. When the options appear, tap \"HD · No Watermark\" to download the clean, high-definition version."
+        "title": "Confirm the download",
+        "body": "Safari asks whether you want to download the file: tap Download. The downloads button in the address bar shows the progress."
       },
       {
-        "title": "Save to Camera Roll from Files",
-        "body": "On iPhone, downloaded files go to the Files app. Open Files → Downloads. Long-press the video file and tap Share → \"Save Video\". The video moves to your Photos Camera Roll."
+        "title": "Move it from Files to Photos",
+        "body": "Open the Files app → Downloads (in iCloud Drive or On My iPhone, depending on your settings) and tap the video. Tap Share and choose Save Video. It is now in your Camera Roll."
       }
     ],
     "tips": [
       {
-        "title": "Use Safari, not the TikTok in-app browser",
-        "body": "TikTok's built-in browser blocks downloads. Always open tokdown.org in Safari (the blue compass icon) — not inside TikTok itself."
+        "title": "Use Safari, not an in-app browser",
+        "body": "Links opened inside TikTok, Instagram or other apps load in a built-in browser that often blocks downloads. Open tokdown.org in Safari itself."
       },
       {
-        "title": "Safari has its own download manager",
-        "body": "Since iOS 13, Safari shows a downloads button (a circled arrow) in the address bar while a file is downloading. Tap it to open the file as soon as it finishes."
+        "title": "Watch the downloads button",
+        "body": "While a file downloads, Safari shows a downloads button in the address bar. Tap it, then tap the file to open it as soon as it finishes."
       },
       {
-        "title": "Set your default download location",
-        "body": "Go to Settings → Safari → Downloads and set it to \"On My iPhone\" so files are easy to find in the Files app."
+        "title": "Keep downloads on your iPhone",
+        "body": "Safari saves to iCloud Drive → Downloads by default. To keep files on the phone, go to Settings → Apps → Safari → Downloads (Settings → Safari on older iOS versions) and choose On My iPhone."
+      },
+      {
+        "title": "No Save button on TikTok?",
+        "body": "That is the creator’s download setting, not a problem with your iPhone. A public video’s link still works on TokDown. Our guide to the missing Save video option explains what the setting means."
       },
       {
         "title": "Saving several videos",
-        "body": "Open each TikTok link in a new Safari tab, download them one after another, then move them to Camera Roll in one go. If downloads start failing after a burst, wait a few minutes: the upstream TikTok service limits busy periods."
+        "body": "Download them one after another, then move them to Photos together: in Files, tap ⋯ → Select, pick the videos, tap Share and save them. If downloads start failing after a long run, wait a few minutes, because the no-watermark service limits busy periods."
       }
     ],
     "troubleshoot": [
       {
-        "problem": "\"Download failed\" or no options appear",
-        "fix": "Make sure the video is public. Also check that you copied the full link from Share → Copy Link — not from the browser address bar."
+        "problem": "No download options appear",
+        "fix": "Check that the video is public and that you copied the link from Share → Copy link, not a profile or search page."
       },
       {
-        "problem": "\"Save Video\" option not visible in the share sheet",
-        "fix": "Scroll down in the share sheet — the option may be below the fold. Also make sure the file is a valid .mp4 and that Photos access is granted in Settings → Privacy → Photos."
+        "problem": "Save Video is missing from the share sheet",
+        "fix": "Scroll down the share sheet; the option sits below the row of app icons. If it is still not there, the file probably did not finish downloading, so download it again."
       },
       {
-        "problem": "The video won't play or shows a blank preview",
-        "fix": "The download probably stopped early. Check the file size in the Files app (a full HD TikTok is usually several MB) and download it again on Wi-Fi."
+        "problem": "The video will not play or shows a blank preview",
+        "fix": "The download probably stopped early. Check the file size in Files (a TikTok video is usually several MB) and download it again on Wi-Fi."
       },
       {
-        "problem": "Download is very slow",
-        "fix": "HD TikTok files can be 20–80 MB. Switch to Wi-Fi for faster downloads."
+        "problem": "The download is slow",
+        "fix": "Longer HD TikToks can be large files. Switch to Wi-Fi and keep Safari open until the download finishes."
+      },
+      {
+        "problem": "Why can’t I download TikTok videos on my iPhone?",
+        "fix": "Usually one of three things: the link opened in an in-app browser instead of Safari, the video is private, or the no-watermark service was busy. Open Safari, paste the link again, and wait a few minutes if you see a busy message."
       }
     ],
-    "eyebrow": "iPhone Guide · June 2026",
+    "eyebrow": "iPhone guide · Updated December 2026",
     "related": [
       {
-        "title": "Download on Android",
-        "desc": "Save TikTok videos to your Android gallery."
+        "title": "Save to Android gallery",
+        "desc": "The same steps on an Android phone."
       },
       {
-        "title": "No Watermark Guide",
-        "desc": "Full guide for all devices."
+        "title": "Download without watermark",
+        "desc": "The full guide for every device."
       },
       {
         "title": "TikTok to MP3",
-        "desc": "Extract audio from any TikTok video."
+        "desc": "Save just the sound of a TikTok."
       },
       {
         "title": "TikTok to MP4",
-        "desc": "Download TikTok as an MP4 file."
+        "desc": "What resolution and format the file has."
+      },
+      {
+        "title": "No Save video option?",
+        "desc": "Why the button disappears on some videos."
+      },
+      {
+        "title": "Save TikTok drafts",
+        "desc": "Get a draft into your Camera Roll without posting it publicly."
+      }
+    ],
+    "faqTitle": "iPhone FAQ",
+    "faq": [
+      {
+        "q": "How do I save a TikTok video to my camera roll?",
+        "a": "If TikTok shows Save video in the Share menu, that saves a copy with the logo. For the clean file, or when Save video is missing, copy the link, download it on tokdown.org in Safari and move it from Files to Photos with Share → Save Video."
+      },
+      {
+        "q": "Where do downloaded TikToks go on iPhone?",
+        "a": "Safari puts them in the Files app, in the Downloads folder of iCloud Drive or On My iPhone. They only show up in Photos after you tap Share → Save Video."
+      },
+      {
+        "q": "Can I save a TikTok to my camera roll with just the link?",
+        "a": "Yes. The link is all TokDown needs, so you do not need the TikTok app or an account. You can also copy the link from tiktok.com in Safari."
+      },
+      {
+        "q": "Can I save a TikTok when there is no Save button?",
+        "a": "For public videos, yes: the link still works on TokDown when the creator has turned downloads off. Keep that copy to yourself and never repost it."
+      },
+      {
+        "q": "Does this work on iPad?",
+        "a": "Yes. Safari on iPad saves to Files the same way, and Share → Save Video puts the clip in Photos."
       }
     ]
   },
   "GuideAndroid": {
-    "metaTitle": "Download TikTok on Android – Save to Gallery",
-    "metaDescription": "Download any TikTok video to your Android phone gallery without watermark — Samsung, Xiaomi, Huawei and all Android brands. Free, HD, no app needed.",
-    "h1": "How to Download TikTok on Android",
-    "subtitle": "Save any TikTok video to your Android gallery in HD — no watermark, no app install, no account. Works on Samsung, Xiaomi, Huawei, and all Android brands.",
-    "stepsTitle": "Step-by-step: download TikTok to Android gallery",
-    "tipsTitle": "Android-specific tips",
+    "metaTitle": "How to Save TikTok Videos to Android Gallery",
+    "metaDescription": "Save TikTok videos to your Android gallery with Chrome: copy the link, download the MP4, find it in Gallery or Downloads. Samsung, Pixel, Xiaomi.",
+    "h1": "How to Save TikTok Videos to Your Android Gallery",
+    "subtitle": "Use Chrome to put a TikTok in your gallery on a Samsung, Pixel, Xiaomi or any other Android phone. Nothing to install and no account.",
+    "stepsTitle": "Step by step: save a TikTok video to your gallery",
+    "tipsTitle": "Android tips",
     "troubleshootTitle": "Troubleshooting on Android",
-    "ctaText": "Ready? Paste any TikTok link and save it to your gallery.",
-    "ctaButton": "Download a TikTok video →",
+    "ctaText": "Link copied? Paste it on the home page in Chrome.",
+    "ctaButton": "Open the TikTok downloader →",
     "steps": [
       {
-        "title": "Open TikTok and find the video",
-        "body": "Open the TikTok app and navigate to the video you want to save."
+        "title": "Copy the video link",
+        "body": "In the TikTok app, open the video, tap Share (the arrow on the right) and then Copy link."
       },
       {
-        "title": "Tap Share → Copy Link",
-        "body": "Tap the Share icon (the arrow) on the right side of the video. In the share sheet, tap \"Copy link\". The video URL is in your clipboard."
+        "title": "Open tokdown.org in Chrome",
+        "body": "Paste the link into the box, or tap Paste. Samsung Internet, Firefox and other browsers work the same way."
       },
       {
-        "title": "Open Chrome and go to TokDown",
-        "body": "Open Chrome on your Android phone. Go to tokdown.org and tap the input field. Paste the TikTok link (long-press → Paste)."
+        "title": "Tap Download Video, then the HD button",
+        "body": "“HD · No Watermark” is the clean file. If the button reads “HD · With watermark”, the no-watermark service is busy and you would get TikTok’s copy with the logo; try again in a few minutes for the clean one."
       },
       {
-        "title": "Tap Download and choose HD",
-        "body": "Tap the Download button. When options appear, tap \"HD · No Watermark\"."
+        "title": "Wait for the download to finish",
+        "body": "Chrome shows a notification or a bar at the bottom of the screen when the MP4 is saved. Tap Open to play it right away."
       },
       {
-        "title": "Find the video in your Gallery",
-        "body": "The video saves directly to your Downloads folder. Open your Gallery app or Files app to find and play it."
+        "title": "Find it in your gallery",
+        "body": "The video goes to the Downloads folder. Open Gallery or Google Photos and look for the Download or Downloads album; in the Files app it sits under Downloads."
       }
     ],
     "tips": [
       {
-        "title": "Grant storage permission the first time",
-        "body": "On Android 12 and below, Chrome may ask for storage permission on the first download. Tap \"Allow\" to enable saving files."
+        "title": "Allow storage access if asked",
+        "body": "On older Android versions, Chrome may ask for storage permission on the first download. Tap Allow, or the file cannot be saved."
       },
       {
-        "title": "Samsung Gallery picks it up automatically",
-        "body": "On Samsung devices, downloaded videos appear in the Gallery app under the Downloads album immediately after saving."
+        "title": "Samsung Gallery",
+        "body": "On Samsung phones, saved videos show up in the Gallery app’s Download album, usually within a few seconds."
       },
       {
-        "title": "Xiaomi / MIUI users",
-        "body": "On Xiaomi phones, use the built-in browser or Chrome. The video saves to Downloads and appears in the Photos app under Albums → Downloads."
+        "title": "Xiaomi and other brands",
+        "body": "Phones with their own gallery app put the video in a Downloads album, or under Albums in the Gallery or Photos app. If you cannot find it, open the Files app → Downloads."
       },
       {
-        "title": "Share directly from the download notification",
-        "body": "After the download completes, Android shows a notification with the file. Tap it to open the video, or long-press to share it directly to WhatsApp, Telegram, or other apps."
+        "title": "Share from the notification",
+        "body": "When the download finishes, Android shows a notification for the file. Tap it to play the video, or open it and share it to WhatsApp, Telegram or any other app."
       }
     ],
     "troubleshoot": [
       {
-        "problem": "Download starts but file is 0 bytes",
-        "fix": "This usually happens on slow connections. Try again on Wi-Fi. Also check that you have enough storage space on your device."
+        "problem": "The file is 0 bytes or will not play",
+        "fix": "The download was cut off, usually on a weak connection. Try again on Wi-Fi and check that the phone has free storage."
       },
       {
-        "problem": "Video doesn't appear in Gallery",
-        "fix": "Open the Files app and check the Downloads folder manually. Some Android versions require you to wait a moment for the media scanner to index the new file."
+        "problem": "The video is not in my gallery",
+        "fix": "Open the Files app and check the Downloads folder. Some Android versions need a moment before the gallery picks up a new file."
       },
       {
-        "problem": "Chrome asks to open with an external app",
-        "fix": "Tap \"Download\" instead of opening. If you see a prompt, select \"Download file\" to save it to your device rather than streaming it."
+        "problem": "Chrome plays the video instead of saving it",
+        "fix": "Go back, press and hold the download button and choose Download link."
       },
       {
-        "problem": "\"Download blocked\" warning in Chrome",
-        "fix": "This warning appears for some file types. Tap \"Download anyway\" — TokDown only serves standard MP4 and MP3 files."
+        "problem": "Chrome warns about the download",
+        "fix": "A TikTok download is always an MP4, MP3 or image file. If Chrome flags a file as dangerous, do not override the warning: delete it and download again from tokdown.org."
+      },
+      {
+        "problem": "Why can’t I download TikTok videos on Android?",
+        "fix": "Usually one of three things: the link opened in an in-app browser instead of Chrome, the video is private, or the no-watermark service was busy. Open Chrome, paste the link again, and wait a few minutes if you see a busy message."
       }
     ],
-    "eyebrow": "Android Guide · June 2026",
+    "eyebrow": "Android guide · Updated December 2026",
     "related": [
       {
-        "title": "Download on iPhone",
-        "desc": "Save TikTok videos to your iPhone Camera Roll."
+        "title": "Save to iPhone Camera Roll",
+        "desc": "The same steps on an iPhone, with Safari."
       },
       {
-        "title": "No Watermark Guide",
-        "desc": "Full guide for all devices."
+        "title": "Download without watermark",
+        "desc": "The full guide for every device."
       },
       {
         "title": "TikTok to MP3",
-        "desc": "Extract audio from any TikTok video."
+        "desc": "Save just the sound of a TikTok."
       },
       {
         "title": "TikTok to MP4",
-        "desc": "Download TikTok as an MP4 file."
+        "desc": "What resolution and format the file has."
+      },
+      {
+        "title": "No Save video option?",
+        "desc": "Why the button disappears on some videos."
+      },
+      {
+        "title": "Download a TikTok slideshow",
+        "desc": "Save the photos, the sound or a video version."
+      }
+    ],
+    "faqTitle": "Android FAQ",
+    "faq": [
+      {
+        "q": "How do I save a TikTok video to my gallery on Android?",
+        "a": "Copy the video link in TikTok, paste it on tokdown.org in Chrome, tap Download Video and then the HD button. The MP4 goes to Downloads and shows up in Gallery or Google Photos."
+      },
+      {
+        "q": "Where do downloaded TikToks go on Android?",
+        "a": "To the Downloads folder. Gallery apps and Google Photos list it in a Download or Downloads album, and the Files app shows it under Downloads."
+      },
+      {
+        "q": "Can I save TikTok videos on Android without the watermark?",
+        "a": "Usually. The “HD · No Watermark” button gives you the clean file. When the no-watermark service is at capacity, the button reads “HD · With watermark” instead, and trying again a few minutes later normally fixes it."
+      },
+      {
+        "q": "Do I need an app or an APK?",
+        "a": "No. Chrome is enough. Be careful with downloader APKs from outside the Play Store: they can ask for far more access to your phone than a website ever gets."
+      },
+      {
+        "q": "Can I save a TikTok when there is no Save button?",
+        "a": "For public videos, yes: the link still works on TokDown when the creator has turned downloads off. Keep that copy to yourself and never repost it."
       }
     ]
   },
   "Tools": {
     "metaTitle": "Free Video Downloaders & Converters",
-    "metaDescription": "All TokDown tools in one place: TikTok, Facebook and Twitter video downloaders, TikTok photo saver, YouTube thumbnails, video compressor and MP4 to GIF.",
+    "metaDescription": "Every TokDown tool on one page: TikTok video and slideshow downloaders, X and Facebook video savers, YouTube thumbnails, a video compressor and MP4 to GIF.",
     "eyebrow": "Tools & services",
-    "h1": "Everything you can do with TokDown",
-    "subtitle": "One free downloader, several ways to use it. Pick what you need below; every tool works without an account.",
+    "h1": "Free video downloaders and converters",
+    "subtitle": "Pick a tool below. None of them needs an account, and the converters never upload your file.",
     "useTool": "Use the tool",
     "readGuide": "Read the guide",
     "items": {
       "video": {
-        "title": "TikTok video without watermark",
-        "desc": "Paste any public TikTok link and save the clean MP4, HD or SD, in seconds."
+        "title": "TikTok video downloader",
+        "desc": "Paste a public TikTok link and save the MP4 in HD or SD, without the watermark when our source allows it."
       },
       "audio": {
-        "title": "TikTok to MP3",
-        "desc": "Extract the sound of any video as an MP3 file. Ideal for sounds, voice-overs and music."
+        "title": "Download TikTok sounds as MP3",
+        "desc": "Save the audio of any public TikTok as an MP3 for a ringtone, an edit or offline listening."
       },
       "hd": {
-        "title": "HD quality download",
-        "desc": "Get the highest resolution the creator uploaded, with no re-encoding."
+        "title": "Download TikTok without watermark",
+        "desc": "How to get the clean file on any device, and what to do when only a watermarked copy is available."
       },
       "iphone": {
-        "title": "Download on iPhone",
-        "desc": "How to save TikTok videos to your Camera Roll in Safari, step by step."
+        "title": "Save TikTok to iPhone Camera Roll",
+        "desc": "Download in Safari, then move the video from Files to Photos, even when TikTok shows no Save button."
       },
       "android": {
-        "title": "Download on Android",
-        "desc": "Save TikTok videos to your gallery on any Android phone, no app needed."
+        "title": "Save TikTok to Android gallery",
+        "desc": "Download in Chrome and find the MP4 in your gallery or Downloads folder, on any Android phone."
       },
       "mp4": {
-        "title": "TikTok to MP4",
-        "desc": "Everything about the MP4 format TokDown delivers and how to use it anywhere."
+        "title": "TikTok MP4 quality explained",
+        "desc": "Is TikTok MP4 or MOV, does it lower video quality, and can you get 1080p or 4K?"
       },
       "gif": {
-        "title": "TikTok video to GIF",
-        "desc": "Turn a downloaded TikTok into a GIF with the in-browser converter, step by step."
+        "title": "TikTok to GIF",
+        "desc": "Turn a TikTok into a GIF for Discord or a group chat with the in-browser converter."
       },
       "chrome": {
         "title": "TikTok downloader for Chrome",
-        "desc": "Use TokDown on desktop without extensions, plus the shortcuts that help."
+        "desc": "Download TikToks in Chrome or on a Chromebook without installing an extension."
       },
       "playlist": {
-        "title": "Download a TikTok playlist",
-        "desc": "The fastest way to save several videos from one creator or collection."
+        "title": "Download TikTok playlists & favorites",
+        "desc": "What works when you want many videos: one at a time, or your own TikTok data export."
       },
       "private": {
         "title": "Private TikTok videos",
-        "desc": "What can and cannot be downloaded, and how to handle your own private clips."
+        "desc": "What can and cannot be downloaded, and how to save your own private videos."
       },
       "photo": {
-        "title": "TikTok photo & slideshow",
-        "desc": "Save every image from a TikTok photo post in full resolution, one by one or all at once."
+        "title": "TikTok slideshow downloader",
+        "desc": "Save every photo from a TikTok slideshow in full size, one at a time or all at once."
       },
       "facebook": {
         "title": "Facebook video downloader",
-        "desc": "Save public Facebook videos and Reels as MP4, in HD when available."
+        "desc": "Save public Facebook videos and Reels as MP4. Facebook often blocks our servers, so it can fail."
       },
       "twitter": {
         "title": "Twitter / X video downloader",
-        "desc": "Download videos and GIFs from any public tweet in one paste."
+        "desc": "Save the video or GIF from a public tweet as an MP4, without an X account."
       },
       "youtubeThumbnail": {
         "title": "YouTube thumbnail downloader",
-        "desc": "Grab the full-size thumbnail of any YouTube video, up to 1280×720."
+        "desc": "Get the thumbnail of any YouTube video or Short in every public size, up to 1280×720."
       },
       "compressor": {
         "title": "Video compressor",
-        "desc": "Shrink MP4 and MOV files right in your browser. Nothing is uploaded."
+        "desc": "Shrink a video for Discord or email in your browser. Nothing is uploaded."
       },
       "mp4ToGif": {
-        "title": "MP4 to GIF",
-        "desc": "Turn any video clip into a sharp, looping GIF, offline in your browser."
+        "title": "MP4 to GIF converter",
+        "desc": "Turn an MP4, MOV or WebM clip into a looping GIF in your browser."
       },
       "legal": {
         "title": "Is it legal to download TikToks?",
-        "desc": "What copyright law and TikTok’s own terms say about saving videos, country by country, with sources."
+        "desc": "What copyright law and TikTok’s terms say about saving videos, country by country, with sources."
       },
       "snaptik": {
-        "title": "SnapTik alternative",
-        "desc": "What to check in any TikTok downloader, and exactly what TokDown does and does not do."
+        "title": "SnapTik alternative: is it safe?",
+        "desc": "A checklist for judging any TikTok downloader, and what TokDown does and does not do."
       },
       "pc": {
-        "title": "Download on PC & Mac",
-        "desc": "Save TikTok videos on Windows, MacBook or Chromebook in any browser, no app needed."
+        "title": "Download TikTok on PC & Mac",
+        "desc": "Save TikToks on Windows, Mac or Chromebook in any browser, with no app or extension."
       },
       "slideshow": {
-        "title": "Download a TikTok slideshow",
-        "desc": "Keep every photo, the sound, or the whole slideshow as a video."
+        "title": "Download a TikTok slideshow as video",
+        "desc": "Keep a slideshow as a video with sound, as separate photos, or only the audio."
       },
       "noSave": {
-        "title": "No “Save video” option?",
-        "desc": "Why the button disappears on some TikToks and what you can do about it."
+        "title": "No Save video option on TikTok?",
+        "desc": "Why the button is missing on some videos and what you can still do."
       },
       "draft": {
-        "title": "Save a TikTok draft",
+        "title": "Save TikTok drafts to camera roll",
         "desc": "Get a draft into your camera roll or gallery without posting it publicly."
       }
     },
     "intro": [
-      "Downloaders fetch a public post from its link: TikTok videos, sounds and photo slideshows, X (Twitter) videos and GIFs, and public Facebook videos. They only work for public content and depend on what each platform serves to visitors who are not logged in, so a private, deleted or age-restricted post returns a clear error instead of a file.",
-      "The converters work the other way round. The video compressor and the MP4 to GIF converter run entirely in your browser with WebAssembly, so the file you choose never leaves your device, and the YouTube thumbnail tool only reads the public image files YouTube publishes for every video. Use the guides when you need device-specific steps, such as saving to the iPhone Camera Roll."
+      "The downloaders fetch a public post from its link: TikTok videos, sounds and slideshows, X (Twitter) videos and GIFs, and Facebook videos. They can only reach what each platform shows to visitors who are not logged in, so a private, deleted or age-restricted post gets an error message instead of a file. Facebook in particular often blocks our servers.",
+      "The converters work the other way round. The video compressor and the MP4 to GIF converter run in your browser with WebAssembly, so your file stays on your device, and the YouTube thumbnail tool only reads the public images YouTube publishes for every video. For device-specific steps, such as getting a video into the iPhone Camera Roll, use the guides."
     ]
   },
   "PhotoDownloader": {
-    "metaTitle": "TikTok Slideshow & Photo Downloader, No Watermark",
-    "metaDescription": "Download TikTok slideshows and photo posts without watermark: every image in full HD, one by one or all at once, plus the sound as MP3. Free, no login.",
+    "metaTitle": "TikTok Slideshow Downloader: Photos, Video, MP3",
+    "metaDescription": "Download TikTok slideshows: every photo in full size without watermark, the sound as MP3, or the whole slideshow as a video. Free, with no app or login.",
     "metaKeywords": [
-      "tiktok photo downloader",
       "tiktok slideshow downloader",
-      "download tiktok photos",
+      "tiktok photo downloader",
+      "tiktok slideshow downloader as video",
+      "tiktok photo downloader no watermark",
       "tiktok image downloader",
-      "save tiktok slideshow",
-      "tiktok photo mode download",
-      "tiktok carousel downloader",
-      "tiktok pictures download"
+      "tiktok picture downloader",
+      "download tiktok photos",
+      "save tiktok slideshow"
     ],
-    "eyebrow": "Free · Full resolution · All slides",
-    "h1": "Download TikTok Photos",
-    "h1Accent": "& Slideshows",
-    "subtitle": "Paste a TikTok photo-mode link and save every slide as a full-size image, or grab the whole slideshow as a video with its sound.",
-    "heroNote": "Works with photo posts, carousels and slideshows. Videos work too.",
-    "trust1": "100% Free",
-    "trust2": "Original resolution",
-    "trust3": "No watermark",
+    "eyebrow": "Free · Full size · Every slide",
+    "h1": "TikTok Slideshow Downloader",
+    "h1Accent": "Photos, Sound & Video",
+    "subtitle": "Paste the link of a TikTok photo post to save every slide as a full-size image, keep the sound as an MP3, or get the whole slideshow as a video when TikTok has one.",
+    "heroNote": "Photo posts, carousels and slideshows. Video links work too.",
+    "trust1": "Free",
+    "trust2": "Full-size images",
+    "trust3": "No watermark on photos",
     "trust4": "No login",
-    "stepsTitle": "How to download a TikTok slideshow",
-    "stepsSubtitle": "Three steps, no app and no account.",
+    "stepsTitle": "Save a TikTok slideshow in three steps",
+    "stepsSubtitle": "No app and no account.",
     "step1": "Copy the photo post link",
-    "step1Desc": "Open the TikTok photo post, tap Share, then Copy link. Photo links contain /photo/ instead of /video/.",
+    "step1Desc": "Open the post in TikTok, tap Share, then Copy link. Photo post links contain /photo/ where video links have /video/.",
     "step2": "Paste it above",
-    "step2Desc": "Paste the link into the box and press Download Photos. We fetch every slide in its original size.",
+    "step2Desc": "Paste the link and press Download Photos. TokDown fetches every slide at the size TikTok stores it.",
     "step3": "Save the slides",
-    "step3Desc": "Tap one image to save it, or use Download all to save every slide. The sound is available as MP3 too.",
+    "step3Desc": "Tap one image to save it, or press Download all for every slide. The sound is there as an MP3 too.",
     "featuresTitle": "What you get",
-    "featuresSubtitle": "Everything in the post, nothing added",
+    "featuresSubtitle": "Everything in the post, with nothing added.",
     "features": [
       {
         "title": "Every slide, full size",
-        "desc": "Images come straight from TikTok's CDN at the resolution the creator uploaded. No compression, no watermark."
+        "desc": "Images come straight from TikTok's servers at the resolution the creator uploaded, without extra compression or a watermark."
       },
       {
         "title": "Download all at once",
         "desc": "One tap saves the whole carousel in order, numbered so it stays sorted in your gallery."
       },
       {
-        "title": "Slideshow as MP4",
-        "desc": "Prefer a video? Save the rendered slideshow with its music as a single MP4."
+        "title": "Slideshow as video",
+        "desc": "When TikTok has a rendered version, save the slideshow with its music as one MP4."
       },
       {
         "title": "Sound as MP3",
-        "desc": "Extract the audio track used in the photo post and save it as an MP3."
+        "desc": "Save the song or voiceover that plays under the photos as an MP3."
       }
     ],
-    "faqTitle": "Photo downloader FAQ",
+    "faqTitle": "Slideshow downloader FAQ",
     "faqSubtitle": "Common questions about TikTok photo posts",
     "faq": [
       {
         "q": "How do I tell a photo post from a video?",
-        "a": "Photo posts show small dots or a page counter at the bottom and swipe sideways. Their share link contains /photo/ instead of /video/. TokDown accepts both."
+        "a": "Photo posts have small dots or a page counter at the bottom, and you swipe sideways through them. Their share link contains /photo/ instead of /video/. TokDown accepts both."
       },
       {
         "q": "Are the images watermarked?",
-        "a": "No. TikTok only adds its watermark to rendered videos. The images in a photo post are stored as plain files, so what you download is the original slide."
+        "a": "No. TikTok adds its watermark to rendered videos, and the photos in a slideshow are stored as plain image files. What you download is the original slide."
       },
       {
         "q": "Why does Chrome ask to allow multiple downloads?",
-        "a": "Download all saves each slide as a separate file. Chrome asks once for permission to download several files from the same site. Choose Allow and the rest of the slides follow."
+        "a": "Download all saves each slide as a separate file, so Chrome asks once whether this site may download several files. Choose Allow and the rest of the slides follow."
       },
       {
-        "q": "Can I download the slideshow as a video?",
-        "a": "Yes. When TikTok provides a rendered version, you will see a Slideshow as video button. It contains every slide with the original sound as an MP4."
+        "q": "Can I download a TikTok slideshow as a video?",
+        "a": "Yes, when TikTok provides a rendered version. You will see a “Slideshow as video” button that saves every slide with the original sound as an MP4. The guide to downloading a TikTok slideshow as a video covers the other ways."
       },
       {
         "q": "Does it work on iPhone?",
@@ -856,92 +1022,92 @@
       },
       {
         "q": "Can I download private photo posts?",
-        "a": "No. Like every downloader, TokDown can only fetch public posts. If the account is private or the post is friends-only, the link will not resolve."
+        "a": "No. TokDown can only fetch public posts. If the account is private or the post is visible to friends only, the link will not load."
       }
     ],
     "ctaTitle": "Got a slideshow to save?",
-    "ctaSubtitle": "Every slide, full resolution, no account.",
+    "ctaSubtitle": "Every slide at full size, no account needed.",
     "ctaButton": "Paste your link",
     "videoLink": "Need a video instead? Use the TikTok video downloader",
     "detailsTitle": "How TikTok slideshows are stored",
     "detailsSubtitle": "Why the images carry no watermark, and what to do when a post will not load.",
     "details": [
-      "A TikTok photo post, also called a slideshow or carousel, is not a video. TikTok stores each slide as a separate image file plus one audio track that plays underneath. The watermark you see on saved TikToks is burned into rendered videos only, so the slide images themselves are clean: TokDown hands you those original files, numbered in the order the creator set, instead of screenshots or a re-encoded copy.",
-      "The usual reasons a slideshow fails are the same as for videos: the account is private, the post is friends-only or was deleted, or the TikTok service we rely on is busy and asks you to try again in a few minutes. If you want the slideshow as one clip for WhatsApp or Instagram, use the video version when TikTok offers it, then shrink it with the video compressor if the file is too large."
+      "A TikTok photo post, which people also call a slideshow or carousel, is not a video. TikTok stores each slide as a separate image plus one audio track that plays underneath. The watermark you see on saved TikToks is burned into rendered videos only, so the images themselves are clean. TokDown gives you those original picture files, numbered in the order the creator set, rather than screenshots or a re-encoded copy.",
+      "A slideshow usually fails for the same reasons a video does: the account is private, the post is for friends only or was deleted, or the TikTok service we rely on is busy and asks you to try again in a few minutes. If you want the slideshow as one clip for WhatsApp or Instagram, save the video version when TikTok offers it, then shrink it with the video compressor if the file is too big."
     ]
   },
   "FacebookDownloader": {
-    "metaTitle": "Facebook Video Downloader – HD, No Watermark",
-    "metaDescription": "Download public Facebook videos and Reels as MP4 in HD, without watermark. Paste a facebook.com or fb.watch link. Free, no login, works on any device.",
-    "eyebrow": "Facebook · Reels · HD",
+    "metaTitle": "Facebook Video Downloader: Public Videos & Reels",
+    "metaDescription": "Save public Facebook videos and Reels as MP4 from a facebook.com or fb.watch link. Facebook often blocks our servers, so some downloads may fail.",
+    "eyebrow": "Facebook · Reels · MP4",
     "h1": "Download Facebook videos",
-    "h1Accent": "in one paste",
-    "subtitle": "Public videos, Reels and Watch links saved as MP4, HD when Facebook offers it. No account, no extension.",
-    "heroNote": "Works with facebook.com, fb.watch and share links",
+    "h1Accent": "and Reels",
+    "subtitle": "Paste a public video, Reel or Watch link to save it as an MP4. Facebook often blocks requests from our servers, so this tool can fail; when it does, it tells you so.",
+    "heroNote": "facebook.com, fb.watch and share links · public videos only",
     "trust": [
-      "100% free",
+      "Free",
       "No login",
       "HD when available",
-      "All devices"
+      "Public videos only"
     ],
     "stepsTitle": "How it works",
     "stepsSubtitle": "Three steps, nothing to install.",
     "steps": [
       {
         "title": "Copy the video link",
-        "desc": "On Facebook tap Share, then Copy link. Watch, Reels and fb.watch links all work."
+        "desc": "On Facebook, tap Share, then Copy link. Watch, Reels and fb.watch links are all accepted."
       },
       {
         "title": "Paste it above",
-        "desc": "Drop the link into the field and press Download. We read the public video data."
+        "desc": "Paste the link and press Download. TokDown reads the public video data Facebook publishes."
       },
       {
         "title": "Save the MP4",
-        "desc": "Choose HD or SD and the file downloads straight to your device."
+        "desc": "Choose HD or SD and the file downloads to your device."
       }
     ],
-    "featuresTitle": "Why people use it",
-    "featuresSubtitle": "Built for the way Facebook actually serves video.",
+    "featuresTitle": "What to expect",
+    "featuresSubtitle": "How the tool handles Facebook video, and where it falls short.",
     "features": [
       {
         "title": "Reels and Watch",
-        "desc": "Standard posts, Reels, Watch pages and fb.watch short links are all supported."
+        "desc": "Regular posts, Reels, Watch pages and fb.watch short links are all accepted."
       },
       {
         "title": "HD when it exists",
-        "desc": "We pick the best rendition Facebook exposes, and fall back to SD gracefully."
+        "desc": "TokDown picks the best version Facebook exposes and falls back to SD when there is no HD file."
       },
       {
-        "title": "No login, ever",
-        "desc": "We never ask for your Facebook account. Only public videos can be downloaded."
+        "title": "No login",
+        "desc": "TokDown never asks for your Facebook account, which is also why only public videos work."
       },
       {
-        "title": "Phone friendly",
-        "desc": "Big buttons, direct save to your gallery on Android and Files on iPhone."
+        "title": "Plain error messages",
+        "desc": "When Facebook blocks the request, you get a message saying so instead of a broken file or a fake button."
       }
     ],
     "faqTitle": "Facebook download FAQ",
     "faqSubtitle": "Short answers to the usual questions.",
     "faq": [
       {
-        "q": "Why does a video fail to download?",
-        "a": "It is private, posted in a closed group, age-restricted, or a live stream. Only videos visible to everyone without logging in can be fetched."
+        "q": "Why does a Facebook video fail to download?",
+        "a": "Often Facebook is blocking our servers: it shows them a login page instead of the video, and nothing can be fetched until that stops. Otherwise the problem is the video itself. Private posts, closed groups, age-restricted videos and live streams need a login, so they fail too."
+      },
+      {
+        "q": "Why does it say Facebook is blocking our servers?",
+        "a": "Facebook often answers requests from data centers, where our servers run, with a login page. When that happens the tool cannot read the video. Your link is fine; try again later."
       },
       {
         "q": "Can I download Facebook Reels?",
-        "a": "Yes. Paste the Reel link exactly as Facebook gives it to you and you will get an MP4."
+        "a": "Yes, when the Reel is public and Facebook lets the request through. Paste the Reel link exactly as Facebook gives it to you."
       },
       {
         "q": "Is there a watermark?",
-        "a": "No. You receive the original file Facebook streams, without any added overlay."
+        "a": "No. Facebook does not add one to its videos, and TokDown adds nothing to the file."
       },
       {
-        "q": "Does it work on iPhone?",
-        "a": "Yes. Safari saves the MP4 to Files; from there you can move it to Photos."
-      },
-      {
-        "q": "Is this legal?",
-        "a": "Downloading for personal, offline viewing of content you have the right to use is fine. Re-uploading other people’s videos is not. Respect creators and Facebook’s terms."
+        "q": "Is it legal to download Facebook videos?",
+        "a": "Saving a video you have the right to use, for personal offline viewing, is generally fine. Re-uploading other people's videos without permission is not. Respect the creator and Facebook's terms."
       },
       {
         "q": "Does it work on Android and iPhone?",
@@ -949,30 +1115,30 @@
       },
       {
         "q": "Can I download just the audio from a Facebook video?",
-        "a": "Download the MP4 first, then use the video compressor or any audio extractor. A direct MP3 option is on the roadmap."
+        "a": "There is no MP3 option for Facebook. Save the MP4, then pull the sound out with an audio app or a video editor."
       }
     ],
     "ctaTitle": "Got a Facebook link?",
-    "ctaSubtitle": "Paste it and save the video in seconds.",
+    "ctaSubtitle": "Paste it above and press Download.",
     "ctaButton": "Paste your link",
     "details": [
-      "Facebook serves most public videos in two renditions, an HD file for fast connections and an SD file for mobile data. TokDown reads both from the same public embed Facebook uses for its own share buttons, which is why no login, cookie or browser extension is needed. You get the original MP4 as uploaded by the page, with the original aspect ratio and no added watermark or logo.",
-      "Reels, Watch episodes, videos posted on pages and public profile videos all work, including fb.watch short links and the long share URLs the mobile app produces. Videos inside closed groups, private profiles, stories and live broadcasts are not available to anyone who is not logged in, so they cannot be fetched here either. If a link fails, open it in a private browser window first: if Facebook asks you to log in, the video is not public."
+      "Facebook serves most public videos in two versions, an HD file for fast connections and an SD file for mobile data. TokDown reads both from the public embed Facebook uses for its own share buttons, which is why it needs no login, cookie or browser extension. When it works, you get the original MP4 as the page uploaded it, in its original aspect ratio and with no added watermark. The catch is that Facebook often shows a login wall to data-center servers like ours, and then the download fails with a message saying so.",
+      "Reels, Watch videos, page videos and public profile videos are all accepted, including fb.watch short links and the long share URLs from the mobile app. Videos in closed groups, private profiles, stories and live broadcasts are hidden from anyone who is not logged in, so they cannot be fetched here either. If a link fails, open it in a private browser window: if Facebook asks you to log in, the video is not public."
     ],
     "detailsTitle": "How Facebook serves video",
-    "detailsSubtitle": "Why no login is needed, and which videos are out of reach."
+    "detailsSubtitle": "Why no login is needed, why it sometimes fails, and which videos are out of reach."
   },
   "TwitterDownloader": {
-    "metaTitle": "Twitter Video Downloader – X Videos & GIFs in HD",
-    "metaDescription": "Download videos and GIFs from Twitter / X in HD up to 1080p. Paste a public tweet link and get the MP4: no login, no app. Works on iPhone, Android and PC.",
+    "metaTitle": "Twitter Video Downloader: X Videos & GIFs",
+    "metaDescription": "Download Twitter / X videos and GIFs as MP4 from a public tweet link, in the best quality the tweet has. No X account or Premium needed, and no app.",
     "eyebrow": "Twitter / X · Video · GIF",
     "h1": "Download Twitter videos",
-    "h1Accent": "& GIFs in HD",
-    "subtitle": "Paste a tweet link and save the video or GIF as MP4. Works with x.com, twitter.com and t.co links.",
-    "heroNote": "Public tweets only · best bitrate picked automatically",
+    "h1Accent": "and GIFs",
+    "subtitle": "Paste a tweet link to save its video or GIF as an MP4. x.com, twitter.com and t.co links are all accepted, and you don't need an X account.",
+    "heroNote": "Public tweets only · highest bitrate listed first",
     "trust": [
-      "100% free",
-      "No login",
+      "Free",
+      "No X account",
       "GIFs too",
       "All devices"
     ],
@@ -981,11 +1147,11 @@
     "steps": [
       {
         "title": "Copy the tweet link",
-        "desc": "Open the tweet, tap Share, then Copy link. x.com and twitter.com both work."
+        "desc": "Open the tweet, tap Share, then Copy link. Links from x.com and twitter.com both work."
       },
       {
         "title": "Paste it above",
-        "desc": "Press Download. We read the tweet’s public media and list the renditions."
+        "desc": "Press Download. TokDown reads the tweet’s public media and lists every version."
       },
       {
         "title": "Pick a quality",
@@ -993,15 +1159,15 @@
       }
     ],
     "featuresTitle": "What you get",
-    "featuresSubtitle": "Clean files, correct aspect ratio, no cropping.",
+    "featuresSubtitle": "The original files, in the aspect ratio they were uploaded in.",
     "features": [
       {
         "title": "Highest bitrate",
-        "desc": "Twitter stores several MP4 renditions. We always surface the best one first."
+        "desc": "X stores several MP4 versions of each video, and the highest-bitrate one is listed first."
       },
       {
         "title": "GIFs as MP4",
-        "desc": "Twitter GIFs are really silent videos; you get them as small, loopable MP4 files."
+        "desc": "GIFs on X are short silent videos, so you get them as small MP4 files that loop."
       },
       {
         "title": "Photo tweets",
@@ -1017,15 +1183,19 @@
     "faq": [
       {
         "q": "Do I need an X account?",
-        "a": "No. We read only what X publishes for embedded tweets, which does not require a login."
+        "a": "No. TokDown reads only what X publishes for embedded tweets, and that needs no login."
+      },
+      {
+        "q": "Can I download Twitter videos without Premium?",
+        "a": "TokDown needs no subscription and no account: it reads the public data X publishes for embedded tweets. X's own download option is a Premium feature, and it only appears on videos whose uploader allows downloads."
       },
       {
         "q": "Why does it say the tweet is unavailable?",
-        "a": "The account is protected, the tweet was deleted, or it is marked sensitive. Those cannot be read without logging in."
+        "a": "The account is protected, the tweet was deleted, or it is marked sensitive. Those cannot be read without logging in. If the message says Twitter did not answer, X is not responding to our server at that moment; try again later."
       },
       {
-        "q": "Can I download a video from a reply or a quote tweet?",
-        "a": "Yes, paste the link of the specific tweet that contains the video."
+        "q": "Can I download a video from a reply, a quote or a thread?",
+        "a": "Yes. Open the exact tweet that contains the video, copy its link from the Share menu and paste it. Every tweet in a thread has its own link."
       },
       {
         "q": "What about Spaces or live streams?",
@@ -1036,40 +1206,36 @@
         "a": "Paste the link of the tweet with the GIF. X stores GIFs as short silent MP4 files, so you get an MP4 that plays everywhere. If you need a real .gif file, open it in the MP4 to GIF converter (tokdown.org/mp4-to-gif)."
       },
       {
-        "q": "Is the quality reduced?",
-        "a": "No. You get the exact file X streams at the chosen bitrate, with no re-encoding."
+        "q": "Does TokDown lower the quality or add a watermark?",
+        "a": "Neither. You get the exact file X serves at the version you pick, passed through without re-encoding, so nothing is added or removed."
       },
       {
-        "q": "Does TokDown add a watermark to Twitter videos?",
-        "a": "No. The file is streamed from X’s own CDN through our proxy without any re-encoding, so nothing is added or removed."
-      },
-      {
-        "q": "Can I download a video from a tweet in a thread?",
-        "a": "Yes. Open the exact tweet that contains the video, copy its link from the Share menu and paste it. Each tweet in a thread has its own link."
+        "q": "Why does the video play instead of downloading?",
+        "a": "Some sites open the file in a new tab. TokDown sends it as a download, so your browser saves it to the Downloads folder, or to Files on iPhone. If a video still opens to play, long-press it on a phone or right-click it on a computer and choose to save or download it."
       }
     ],
     "ctaTitle": "Have a tweet to save?",
     "ctaSubtitle": "Paste the link and pick a quality.",
     "ctaButton": "Paste your link",
     "details": [
-      "Every video uploaded to Twitter / X is stored in several MP4 renditions, typically 320p, 480p, 720p and, for recent uploads, 1080p. TokDown lists them by bitrate and offers the best one first, so you always get the sharpest copy the author uploaded. Animated GIFs on X are actually short silent MP4 files; you receive them as MP4 as well, which is smaller and plays everywhere, and you can turn them back into a real GIF with our MP4 to GIF tool.",
-      "The tool reads the same public data X publishes for embedded tweets, so protected accounts, deleted tweets and posts marked as sensitive cannot be read without logging in and will return an error rather than a wrong file. Short t.co links are resolved automatically, and links copied from the X app, from twitter.com or from a message all work the same way."
+      "Every video uploaded to Twitter / X is stored in several MP4 versions, typically 320p, 480p and 720p, plus 1080p for many recent uploads. TokDown lists them by bitrate with the best one first, so you get the sharpest copy the author uploaded. Animated GIFs on X are short silent MP4 files. You get them as MP4 too, which is smaller and plays everywhere, and the MP4 to GIF converter turns one back into a real GIF.",
+      "The tool reads the same public data X publishes for embedded tweets. Protected accounts, deleted tweets and posts marked as sensitive need a login, so they return an error instead of a file. X can also stop answering our server for a while; if that happens, try again later. Short t.co links are resolved automatically, and links copied from the X app, from twitter.com or from a message all work the same way."
     ],
     "detailsTitle": "How X stores videos and GIFs",
-    "detailsSubtitle": "Renditions, bitrates, and what cannot be read without a login."
+    "detailsSubtitle": "Versions, bitrates, and what needs a login."
   },
   "YoutubeThumbnail": {
-    "metaTitle": "YouTube Thumbnail Downloader – HD, Shorts Too",
-    "metaDescription": "Download the thumbnail of any YouTube video or Short in every size, from 120×90 up to HD 1280×720. Paste a link or video ID. Free, instant, no login.",
+    "metaTitle": "YouTube Thumbnail Downloader: HD and Shorts",
+    "metaDescription": "Get the thumbnail of any YouTube video or Short from its link or video ID, in every size YouTube stores, up to HD 1280×720. Free, instant, no login.",
     "eyebrow": "YouTube · Thumbnails · HD",
-    "h1": "Download YouTube thumbnails",
-    "h1Accent": "in full HD",
-    "subtitle": "Paste a YouTube link or video ID and grab the cover image in every size YouTube provides, up to 1280×720.",
-    "heroNote": "Works with watch, youtu.be, Shorts and embed links",
+    "h1": "YouTube thumbnail downloader",
+    "h1Accent": "in HD, Shorts too",
+    "subtitle": "Paste a YouTube link or video ID to grab the cover image in every size YouTube makes, up to 1280×720. It works the same way for Shorts.",
+    "heroNote": "Watch, youtu.be, Shorts, live and embed links",
     "trust": [
-      "100% free",
+      "Free",
       "No login",
-      "All sizes",
+      "All five sizes",
       "Instant"
     ],
     "stepsTitle": "How it works",
@@ -1077,35 +1243,35 @@
     "steps": [
       {
         "title": "Copy the video link",
-        "desc": "Any YouTube URL works: watch?v=, youtu.be, Shorts, embed, or just the 11-character ID."
+        "desc": "Any YouTube URL works: watch?v=, youtu.be, Shorts, live, embed, or just the 11-character video ID."
       },
       {
         "title": "Paste it above",
-        "desc": "We list every thumbnail size YouTube has for that video, with a live preview."
+        "desc": "You see every thumbnail size YouTube has for that video, each with a preview."
       },
       {
         "title": "Download or copy",
-        "desc": "Save the JPG you need or copy its direct URL to use in your own designs."
+        "desc": "Save the JPG you need, or copy its direct URL for a design or a document."
       }
     ],
     "featuresTitle": "Why creators use it",
-    "featuresSubtitle": "The quickest way to get a clean cover image.",
+    "featuresSubtitle": "A fast way to get a clean cover image from a URL.",
     "features": [
       {
-        "title": "Full HD when available",
-        "desc": "The 1280×720 maxres image is shown first whenever the channel uploaded one."
+        "title": "HD when it exists",
+        "desc": "The 1280×720 maxresdefault image comes first whenever YouTube made one for the video."
       },
       {
         "title": "All five sizes",
         "desc": "HD, SD, HQ, MQ and default sizes, each with a preview and its own download button."
       },
       {
-        "title": "Direct URL copy",
-        "desc": "Need it in Figma or Canva? Copy the image link in one click."
+        "title": "Copy the image URL",
+        "desc": "Paste the direct link into Figma, Canva or a doc in one click."
       },
       {
         "title": "Shorts too",
-        "desc": "Shorts links and youtu.be short links are parsed just like normal videos."
+        "desc": "Shorts and youtu.be links are read the same way as regular video links."
       }
     ],
     "faqTitle": "Thumbnail FAQ",
@@ -1113,23 +1279,23 @@
     "faq": [
       {
         "q": "Why is there no 1280×720 image?",
-        "a": "YouTube only generates the maxres thumbnail when the uploaded video and custom thumbnail are high resolution. Older or low-res videos only have the smaller sizes."
+        "a": "YouTube only makes the maxres thumbnail when the uploaded video or custom thumbnail is high resolution. Older and low-resolution videos only have the smaller sizes."
       },
       {
-        "q": "Can I use the thumbnail in my own video?",
-        "a": "Thumbnails belong to the channel that made them. Use them for reference, previews and your own channel; ask before reusing someone else’s artwork."
+        "q": "Is it legal to download a YouTube thumbnail?",
+        "a": "Saving the public image for reference, previews or your own channel is generally fine. The artwork still belongs to the channel that made it, so ask before reusing someone else's thumbnail in your own video or ads."
       },
       {
         "q": "Does this download the video?",
-        "a": "No. This tool only fetches the cover image. It never touches the video stream."
+        "a": "No. It only fetches the cover image and never touches the video. Private videos usually have no public thumbnail, so they show nothing."
       },
       {
-        "q": "Does it work for private videos?",
-        "a": "Only if the thumbnail is publicly accessible. Private videos usually have none."
+        "q": "Can I get a 4K YouTube thumbnail?",
+        "a": "No. YouTube accepts thumbnail uploads as large as 3840×2160, but the biggest public copy it serves is 1280×720. A site offering a “4K” thumbnail has enlarged that file, which adds no detail."
       },
       {
         "q": "What is the YouTube thumbnail size?",
-        "a": "The recommended upload size is 1280×720 pixels (16:9), under 2 MB, as JPG, PNG or GIF. That is also the size of the maxresdefault image this tool returns."
+        "a": "YouTube's help page recommends 3840×2160 pixels (16:9) for video thumbnails and 2160×3840 (9:16) for Shorts, as JPG or PNG up to 50 MB. The largest copy YouTube shows publicly is 1280×720, which is the maxresdefault image this tool lists first."
       },
       {
         "q": "Can I download a thumbnail from a YouTube Short?",
@@ -1149,7 +1315,7 @@
       "copy": "Copy URL",
       "copied": "Copied",
       "sizes": {
-        "maxresdefault": "Full HD",
+        "maxresdefault": "HD",
         "sddefault": "Standard",
         "hqdefault": "High quality",
         "mqdefault": "Medium",
@@ -1157,60 +1323,60 @@
       }
     },
     "details": [
-      "YouTube generates up to five thumbnail sizes for every video: 120×90, 320×180, 480×360, 640×480 and the full HD 1280×720 version called maxresdefault. All of them are public JPG files served from YouTube’s image servers. TokDown builds the exact URLs from the video ID, checks which sizes exist and shows a preview of each, so you can pick the resolution you need without guessing.",
-      "Creators use this to recover a thumbnail they no longer have the source for, to build playlists and channel pages, or to compare how competitors design their covers. Designers paste the direct URL into Figma or Canva. Because only the image is fetched, the tool is fast, works for Shorts and regular videos alike, and never touches the video stream itself."
+      "YouTube makes up to five public thumbnail sizes for every video: 120×90, 320×180, 480×360, 640×480 and the 1280×720 HD version called maxresdefault. They are JPG files on YouTube’s image servers. TokDown builds the URLs from the video ID, checks which sizes exist and previews each one, so you can pick the resolution without guessing. Sites that promise a 4K thumbnail are enlarging the 1280×720 file.",
+      "Creators use it to recover a thumbnail they no longer have the source file for, to build playlists and channel pages, or to see how other channels design their covers. Designers paste the direct URL into Figma or Canva. Because only the image is fetched, the tool is quick, works for Shorts and regular videos alike, and never touches the video itself."
     ],
     "detailsTitle": "YouTube thumbnail sizes explained",
-    "detailsSubtitle": "Five public sizes per video, and when the HD one is missing."
+    "detailsSubtitle": "Five public sizes per video, and why the HD one is sometimes missing."
   },
   "VideoCompressor": {
-    "metaTitle": "Video Compressor Online – Free, No Upload",
-    "metaDescription": "Compress MP4, MOV and WebM videos free in your browser. Shrink files for Discord, WhatsApp or email without a visible quality drop. Nothing is uploaded.",
+    "metaTitle": "Video Compressor for Discord & Email, No Upload",
+    "metaDescription": "Compress MP4, MOV or WebM videos in your browser to fit Discord's 20 MB free limit or an email attachment. Nothing is uploaded, and it is free.",
     "eyebrow": "Compress · MP4 · Private",
-    "h1": "Video compressor",
-    "h1Accent": "without uploading",
-    "subtitle": "Shrink a video for WhatsApp, email or Discord. The whole job runs on your device with ffmpeg, so nothing ever leaves your browser.",
+    "h1": "Compress video for Discord",
+    "h1Accent": "without uploading it",
+    "subtitle": "Shrink a video to fit Discord, email or a chat app. The whole job runs on your device with ffmpeg, so the file never leaves your browser.",
     "heroNote": "Up to 500 MB per file · MP4 output · H.264 + AAC",
     "trust": [
-      "100% free",
+      "Free",
       "No upload",
       "No watermark",
       "Any device"
     ],
     "stepsTitle": "How it works",
-    "stepsSubtitle": "Three steps, zero servers.",
+    "stepsSubtitle": "Three steps, and your file stays on your device.",
     "steps": [
       {
         "title": "Choose a video",
-        "desc": "Drop an MP4, MOV, WebM or MKV, or pick one from your phone. It stays on your device."
+        "desc": "Drop an MP4, MOV, WebM or MKV, or pick one from your phone. It never leaves your device."
       },
       {
         "title": "Pick a preset",
-        "desc": "Small for chat apps, Balanced for social media, Quality to keep 1080p detail."
+        "desc": "Small for Discord, email and chat apps, Balanced for social media, Quality to keep more detail."
       },
       {
         "title": "Download the result",
-        "desc": "The compressed MP4 is ready in your browser. Compare sizes and save it."
+        "desc": "The compressed MP4 is ready in your browser. Check the new size and save it."
       }
     ],
-    "featuresTitle": "Why it is different",
-    "featuresSubtitle": "Most compressors upload your file. This one never does.",
+    "featuresTitle": "How it differs from upload sites",
+    "featuresSubtitle": "Most online compressors upload your file. This one runs in your browser tab.",
     "features": [
       {
-        "title": "Truly private",
-        "desc": "Video is processed by ffmpeg compiled to WebAssembly, inside your browser tab."
+        "title": "Private",
+        "desc": "ffmpeg, compiled to WebAssembly, processes the video inside your browser tab."
       },
       {
-        "title": "No limits on count",
-        "desc": "Compress as many files as you want, one after another, without queues or accounts."
+        "title": "No limit on count",
+        "desc": "Compress as many files as you like, one after another, with no queue and no account."
       },
       {
-        "title": "Smart presets",
-        "desc": "Resolution caps and CRF tuned for the typical 16 MB and 25 MB attachment limits."
+        "title": "Presets for common limits",
+        "desc": "Each preset caps the width and sets the compression level, so you can aim at chat and email limits without touching any settings."
       },
       {
         "title": "Plays everywhere",
-        "desc": "Output is H.264 MP4 with AAC audio and fast-start, the most compatible combination."
+        "desc": "Output is H.264 MP4 with AAC audio and fast start, which plays on every phone, browser and editor."
       }
     ],
     "faqTitle": "Compression FAQ",
@@ -1218,35 +1384,35 @@
     "faq": [
       {
         "q": "Is my video uploaded anywhere?",
-        "a": "No. The compressor runs entirely in your browser. You can even go offline after the page has loaded."
+        "a": "No. The first time you press Compress, the page downloads the ffmpeg engine. After that, the video is processed on your device and never sent to a server, and further runs in the same tab work even without a connection."
       },
       {
         "q": "Why is it slower than an online service?",
-        "a": "Because it uses your own device’s CPU instead of a server. A 1-minute 1080p clip typically takes one to three minutes on a laptop, longer on a phone."
+        "a": "It uses your own device’s processor instead of a server. A one-minute 1080p clip typically takes one to three minutes on a laptop, and longer on a phone."
       },
       {
         "q": "How much smaller will the file be?",
-        "a": "Usually 50 to 80% smaller with the Balanced preset. Already-compressed screen recordings shrink less."
+        "a": "Usually 50 to 80% smaller with the Balanced preset. Screen recordings and files that were already compressed shrink less."
       },
       {
         "q": "What is the maximum file size?",
-        "a": "500 MB per file. Larger files can exhaust the memory a browser tab is allowed to use."
+        "a": "500 MB per file. Larger files can use up the memory a browser tab is allowed to take."
       },
       {
         "q": "Does it work on iPhone?",
-        "a": "Yes, in Safari 16 or newer. Very long videos may be slow; try the Small preset first."
+        "a": "Yes, in Safari 16 or newer. Long videos can be slow on a phone, so start with the Small preset."
       },
       {
         "q": "How do I compress a video for Discord?",
-        "a": "Choose the Small preset. It brings most clips under the free Discord upload limit; for longer videos, trim them first or use a lower resolution screen recording."
+        "a": "Choose the Small preset and press Compress. Since August 2026 Discord lets free accounts send files up to 20 MB (Nitro Basic 50 MB, Nitro up to 1 GB), and Small brings most short clips under 20 MB. If the result is still too big, trim the video first or run Small again on the compressed file."
       },
       {
-        "q": "Can I compress a video to 10 MB?",
-        "a": "There is no exact target size setting yet, but the Small preset typically reduces a one-minute 1080p phone video to 5 to 12 MB. Re-run with the same preset on the result if you need it smaller."
+        "q": "Can I compress a video to 10 MB or 20 MB?",
+        "a": "There is no target-size setting, so you cannot type in a size. The Small preset typically turns a one-minute 1080p phone video into a file of 5 to 12 MB. If you need it smaller, run Small again on the result or trim the clip."
       }
     ],
     "ctaTitle": "File too big to send?",
-    "ctaSubtitle": "Compress it right here, privately.",
+    "ctaSubtitle": "Compress it here without uploading it.",
     "ctaButton": "Choose a video",
     "tool": {
       "drop": "Drop a video here or tap to choose",
@@ -1255,15 +1421,15 @@
       "presets": {
         "small": {
           "title": "Small",
-          "desc": "720p max · best for WhatsApp and email"
+          "desc": "Up to 854 px wide · Discord, chat and email"
         },
         "balanced": {
           "title": "Balanced",
-          "desc": "1080p max · good for social media"
+          "desc": "Up to 1280 px wide · social media"
         },
         "quality": {
           "title": "Quality",
-          "desc": "Up to 1080p · keeps fine detail"
+          "desc": "Up to 1920 px wide · keeps fine detail"
         }
       },
       "run": "Compress video",
@@ -1278,60 +1444,60 @@
       "previewAlt": "Preview"
     },
     "details": [
-      "Most online compressors upload your video to a server, process it there and let you download the result. TokDown does the opposite: the ffmpeg encoder is loaded as WebAssembly into your browser tab and the whole job runs on your own device. Your file never leaves your computer or phone, there is no queue, no size-based paywall and no watermark. The first run downloads the encoder once; after that it is cached.",
-      "The three presets map to the limits people actually hit. Small targets WhatsApp, Telegram and e-mail attachments by capping resolution at 720p with a higher compression ratio. Balanced keeps up to 1080p for Instagram, TikTok and YouTube uploads. Quality keeps the most detail for archiving or further editing. All presets output H.264 video with AAC audio in an MP4 container, which plays on every phone, browser and editing app."
+      "Most online compressors upload your video to a server, process it there and send back the result. TokDown loads the ffmpeg encoder into your browser tab as WebAssembly and does the whole job on your own device, so the file never leaves your computer or phone. You will not find a queue, a paywall for big files or a watermark. The encoder downloads the first time you press Compress, and later runs in the same tab work without a connection.",
+      "The presets are built around the limits people hit. Small caps the width at 854 pixels and compresses hardest, which suits Discord's 20 MB free limit, Gmail's 25 MB attachment limit and chat apps. Balanced keeps up to 1280 pixels for Instagram, TikTok and YouTube uploads. Quality keeps up to 1920 pixels and the most detail, for archiving, further editing, or when you want to compress a video without visibly losing quality. Every preset outputs H.264 video with AAC audio in an MP4, which plays on every phone, browser and editing app."
     ],
     "detailsTitle": "Why nothing is uploaded",
-    "detailsSubtitle": "The encoder runs in your tab; the presets match common upload limits."
+    "detailsSubtitle": "The encoder runs in your tab, and the presets match common upload limits."
   },
   "Mp4ToGif": {
-    "metaTitle": "MP4 to GIF Converter – Free, High Quality",
-    "metaDescription": "Convert MP4, MOV or WebM clips to high-quality GIFs for free. Pick start time, length, FPS and size. Runs in your browser, nothing is uploaded.",
-    "eyebrow": "GIF · Clips · Private",
+    "metaTitle": "MP4 to GIF Converter: High Quality, No Upload",
+    "metaDescription": "Convert MP4, MOV or WebM to a high-quality GIF in your browser. Set start, length, FPS and width, keep it under Discord limits. Nothing is uploaded.",
+    "eyebrow": "GIF · MP4, MOV, WebM · Private",
     "h1": "MP4 to GIF converter",
-    "h1Accent": "in your browser",
-    "subtitle": "Pick the exact moment, set the frame rate and size, and get a sharp looping GIF. Processing happens on your device.",
-    "heroNote": "Up to 15 seconds per GIF · palette-optimised colours",
+    "h1Accent": "high quality, no upload",
+    "subtitle": "Pick the moment, set the frame rate and width, and get a sharp looping GIF from an MP4, MOV or WebM. Everything runs on your device.",
+    "heroNote": "Up to 15 seconds per GIF · a color palette built for each clip",
     "trust": [
-      "100% free",
+      "Free",
       "No upload",
-      "Custom FPS & size",
+      "Custom FPS & width",
       "Any device"
     ],
-    "stepsTitle": "How it works",
+    "stepsTitle": "How to make a GIF from a video",
     "stepsSubtitle": "Clip, tune, download.",
     "steps": [
       {
         "title": "Choose a video",
-        "desc": "Drop any MP4, MOV or WebM. For TikToks, download the video first with TokDown."
+        "desc": "Drop an MP4, MOV or WebM. For a TikTok, download the video with TokDown first."
       },
       {
         "title": "Set the clip",
-        "desc": "Choose where the GIF starts, how long it runs, the frame rate and the width."
+        "desc": "Choose where the GIF starts, how long it runs (up to 15 seconds), the frame rate and the width."
       },
       {
         "title": "Download the GIF",
-        "desc": "Preview the loop and save it. Share it in chats, docs or social posts."
+        "desc": "Preview the loop and save it for Discord, a chat, a doc or a slide."
       }
     ],
     "featuresTitle": "Why the GIFs look good",
-    "featuresSubtitle": "Small details that most converters skip.",
+    "featuresSubtitle": "Details that quick converters skip.",
     "features": [
       {
-        "title": "Optimised palette",
-        "desc": "A two-pass palette per clip keeps colours clean instead of banded and noisy."
+        "title": "Palette per clip",
+        "desc": "A two-pass palette built for each clip keeps colors clean instead of banded and noisy."
       },
       {
         "title": "Sharp scaling",
         "desc": "Lanczos resampling keeps text and edges crisp at small sizes."
       },
       {
-        "title": "You control size",
-        "desc": "Width from 240 to 800 px and 10 to 24 fps, so you can hit any upload limit."
+        "title": "You control the size",
+        "desc": "Width from 240 to 800 px and 10 to 24 fps, so you can stay under an upload limit."
       },
       {
-        "title": "Private by design",
-        "desc": "The conversion runs in your browser with ffmpeg; the video never leaves your device."
+        "title": "Private",
+        "desc": "The conversion runs in your browser with ffmpeg, and the video never leaves your device."
       }
     ],
     "faqTitle": "GIF FAQ",
@@ -1339,27 +1505,27 @@
     "faq": [
       {
         "q": "How do I make a GIF from a TikTok?",
-        "a": "Download the TikTok as MP4 with TokDown first, then drop that file here."
+        "a": "Download the TikTok as an MP4 first, then drop the file here. The TikTok to GIF guide covers both steps and the settings that work well for Discord."
       },
       {
-        "q": "Why is the GIF large?",
-        "a": "GIF is an old format: every frame is a full image. Lower the width or the frame rate, or shorten the clip."
+        "q": "Why is my GIF so large?",
+        "a": "A GIF stores every frame as a full image, so the size grows fast. Lower the width or the frame rate, or shorten the clip. Clips stop at 15 seconds because longer GIFs reach tens of megabytes; for a long clip, compress it and share an MP4 instead."
       },
       {
-        "q": "Can I make a GIF longer than 15 seconds?",
-        "a": "Not here. Longer GIFs become tens of megabytes; for long clips, use the video compressor and share an MP4."
+        "q": "How do I make a GIF for Discord?",
+        "a": "Free Discord accounts can upload files up to 20 MB. Start at 480 px and 15 fps for a few seconds of video. If the GIF is still over the limit, lower the frame rate first, then the width."
       },
       {
-        "q": "Does it keep sound?",
-        "a": "No. GIFs cannot carry audio."
+        "q": "Does a GIF keep the sound?",
+        "a": "No. The GIF format has no audio track, so the sound is dropped. If you need the sound, share the clip as an MP4."
       },
       {
         "q": "How do I make a GIF from an iPhone video?",
-        "a": "Open this page in Safari, tap the drop zone, choose the video from Photos, set the clip and tap Create GIF. The GIF saves to Files and can be shared from there."
+        "a": "Open this page in Safari, tap the drop zone, choose the video from Photos, set the clip and tap Create GIF. The GIF saves to Files, and you can share it from there."
       },
       {
-        "q": "What is the best setting for a small GIF?",
-        "a": "Start with 320 px width, 12 fps and a clip under 5 seconds. Reduce the frame rate before reducing the width if it is still too large."
+        "q": "What are the best settings for a small GIF?",
+        "a": "Start with a width of 320 px, 12 fps and a clip under 5 seconds. If it is still too large, lower the frame rate before the width."
       }
     ],
     "ctaTitle": "Got a moment worth looping?",
@@ -1384,32 +1550,32 @@
       "previewAlt": "GIF preview"
     },
     "details": [
-      "GIF is a 30-year-old format with a 256-colour palette and no compression between frames, which is why naive converters produce huge, grainy files. TokDown runs a two-pass ffmpeg pipeline in your browser: the first pass analyses your clip and builds a custom palette, the second pass maps every frame to it with ordered dithering. The result keeps text readable and gradients smooth at a fraction of the size.",
-      "You control the three things that decide file size: the clip length (up to 15 seconds), the frame rate (10 to 24 fps) and the width (240 to 800 pixels). For chat apps, 480 px at 15 fps is a good default; for documentation or a README, 640 px at 12 fps looks crisp and stays small. Because everything runs locally, you can iterate as many times as you like without uploading anything."
+      "GIF is a format from 1987, limited to 256 colors and with no compression between frames, which is why quick converters turn out huge, grainy files. TokDown runs a two-pass ffmpeg process in your browser: the first pass studies your clip and builds a palette for it, the second maps every frame to that palette with ordered dithering. Text stays readable and gradients stay smooth at a fraction of the size.",
+      "Three settings decide the file size: clip length (up to 15 seconds), frame rate (10 to 24 fps) and width (240 to 800 pixels). For Discord and chat apps, 480 px at 15 fps is a good start; for documentation or a README, 640 px at 12 fps looks crisp and stays small. Everything runs locally, so you can try as many versions as you like without uploading anything."
     ],
-    "detailsTitle": "How to get a small, sharp GIF",
-    "detailsSubtitle": "A custom palette per clip, and the three settings that decide file size."
+    "detailsTitle": "How to get a small, sharp GIF for Discord",
+    "detailsSubtitle": "A palette built for each clip, and the three settings that decide file size."
   },
   "GuideHub": {
-    "metaTitle": "TikTok Download Guides – iPhone, Android, MP3",
-    "metaDescription": "Step-by-step guides to save TikTok videos, sounds and slideshows on iPhone, Android and PC, plus honest answers on watermarks, private videos and the law.",
+    "metaTitle": "How to Download TikTok Videos: All Guides",
+    "metaDescription": "How to download TikTok videos on iPhone, Android or PC, save sounds and slideshows, and fix a missing Save button. Plain steps and honest limits.",
     "eyebrow": "Guides",
-    "h1": "TikTok download guides",
-    "subtitle": "Step-by-step help for every device and format, written from how the tools actually work.",
+    "h1": "How to download TikTok videos",
+    "subtitle": "Step-by-step help for each device and format, based on how the tools work.",
     "intro": [
-      "Most TikTok questions come down to three things: which device you are on, which format you need, and whether the post is public. Start with the device guides if a download does not land where you expect, with the MP3 guide if you only want the sound, and with the watermark guide if you want to understand why in-app saves carry a logo.",
-      "Each guide lists the exact taps, the errors you may see and what they mean. Where something cannot be done, such as downloading a private video or a whole profile in one click, the guide says so plainly instead of sending you to a tool that asks for your password."
+      "Pick the guide for your situation. On a phone, start with the iPhone or Android guide; on a computer, the PC and Mac guide. If TikTok shows no Save video button, the guide on the missing Save option explains why. For only the sound, use the MP3 guide; for photo posts, the slideshow guide; and for videos you have not posted yet, the drafts guide.",
+      "Each guide lists the exact taps, the errors you may see and what they mean. When something cannot be done, such as downloading someone else's private video or a whole profile in one click, the guide says so plainly instead of pointing you to a tool that asks for your password."
     ],
     "translatedTitle": "Start here",
     "englishTitle": "More guides",
     "englishNote": ""
   },
   "GuidePc": {
-    "metaTitle": "How to Download TikTok Videos on PC and Mac",
-    "metaDescription": "Download TikTok videos on a Windows PC, laptop or Mac without an app or extension: copy the link, paste it into TokDown and save the MP4, no watermark.",
-    "eyebrow": "PC & Mac guide · October 2026",
-    "h1": "How to Download TikTok Videos on PC and Mac",
-    "subtitle": "Save TikTok videos to a Windows PC, laptop or MacBook from any browser: no app, no extension, no account and no watermark on the file.",
+    "metaTitle": "How to Download TikTok Videos on PC, Laptop, Mac",
+    "metaDescription": "Download TikTok videos on a Windows PC, laptop, Mac or Chromebook without an app or extension: copy the link, paste it and save the MP4 file.",
+    "eyebrow": "PC & Mac guide · December 2026",
+    "h1": "How to Download TikTok Videos on PC, Laptop and Mac",
+    "subtitle": "Save TikTok videos to a Windows PC, laptop, MacBook or Chromebook from any browser, without installing anything or making an account.",
     "answerTitle": "The short answer",
     "answer": "Open the video on tiktok.com, copy the address from the browser bar (or use Share → Copy link), paste it into TokDown and click Download. The MP4 lands in your Downloads folder. You do not need the TikTok app for Windows, an Android emulator such as BlueStacks, or a browser extension.",
     "stepsTitle": "Step by step: save a TikTok video on your computer",
@@ -1428,7 +1594,7 @@
       },
       {
         "title": "Pick a format",
-        "body": "Click HD · No Watermark for the best quality, SD for a smaller file, or Audio MP3 for just the sound. If the no-watermark service is busy, you may get the original TikTok file with its watermark instead, with a note saying so."
+        "body": "Click HD · No Watermark for the best quality, SD for a smaller file, or Audio MP3 for just the sound. If the no-watermark service is busy, the buttons read “With watermark” instead and give you TikTok’s own file with the logo, with a note saying so."
       },
       {
         "title": "Find the file",
@@ -1442,14 +1608,14 @@
         "title": "Do you need the TikTok app on your computer?",
         "paragraphs": [
           "No. Many “download TikTok on PC” results explain how to install the TikTok app from the Microsoft Store, or how to run the Android app on a Mac through an emulator such as BlueStacks. Neither is needed to save a video: the TikTok website plays every public video in the browser, and its link is all a downloader needs.",
-          "TikTok’s own download option, where the creator allows it, gives you a file with the TikTok logo and the creator’s username burned in. A web downloader gives you the file as it was uploaded, which is why it looks cleaner when you edit or crop it."
+          "TikTok’s own download option, where the creator allows it, gives you a file with the TikTok logo and the creator’s username burned in. A web downloader gives you TikTok’s version without that logo while its no-watermark service has capacity, which looks cleaner when you edit or crop it."
         ]
       },
       {
         "title": "Windows or Mac: what changes",
         "paragraphs": [
           "Only the shortcuts (Ctrl on Windows, Cmd on Mac) and where files go. The first time, Safari may ask whether to allow downloads from tokdown.org: click Allow. Chrome and Edge show finished files in a small downloads panel at the top right.",
-          "The MP4 uses H.264 video and AAC audio, which every current player and editor opens: Photos, Clipchamp and VLC on Windows, QuickTime and iMovie on Mac, and Premiere Pro, DaVinci Resolve or CapCut on both. No conversion is needed."
+          "The MP4 usually uses H.264 video and AAC audio, which every current player and editor opens: Photos, Clipchamp and VLC on Windows, QuickTime and iMovie on Mac, and Premiere Pro, DaVinci Resolve or CapCut on both. Some HD files use H.265 (HEVC); if an older Windows PC will not play one, open it in VLC or install Microsoft’s HEVC Video Extensions."
         ]
       }
     ],
@@ -1516,11 +1682,11 @@
     ]
   },
   "GuideSlideshow": {
-    "metaTitle": "How to Download a TikTok Slideshow with Sound",
-    "metaDescription": "Save a TikTok slideshow three ways: every photo in full size without watermark, the sound as MP3, or the whole slideshow as a video. No app, no login.",
-    "eyebrow": "Slideshow guide · October 2026",
-    "h1": "How to Download a TikTok Slideshow",
-    "subtitle": "TikTok photo posts are not videos, so saving them works differently. Here is how to keep the photos, the music, or the whole slideshow.",
+    "metaTitle": "How to Download a TikTok Slideshow as a Video",
+    "metaDescription": "Download a TikTok slideshow as a video with sound, as separate photos without watermark, or just the audio. Works on iPhone, Android and PC, no app.",
+    "eyebrow": "Slideshow guide · December 2026",
+    "h1": "How to Download a TikTok Slideshow as a Video",
+    "subtitle": "A TikTok photo post is a set of images with a sound on top, so saving one works a little differently from a normal video. You can keep it as one video, as separate photos, or as just the audio.",
     "answerTitle": "The short answer",
     "answer": "Copy the post’s link (Share → Copy link), paste it into TokDown’s photo downloader and press Download Photos. You get every slide as a full-size image without watermark, a Download all button and the sound as an MP3. When TikTok also provides a rendered version, a “Slideshow as video” button saves it as one MP4 with the music.",
     "stepsTitle": "Step by step: download a TikTok slideshow",
@@ -1549,6 +1715,13 @@
     "ctaText": "Have a slideshow link? Paste it into the photo downloader.",
     "ctaButton": "Open the photo downloader",
     "sections": [
+      {
+        "title": "How to save a TikTok slideshow as a video on iPhone",
+        "paragraphs": [
+          "Open the photo downloader in Safari, paste the link and tap Download Photos. If a “Slideshow as video” button shows up, tap it, then tap Download when Safari asks. The MP4 goes to the Downloads folder in the Files app. Open it there, tap Share and choose Save Video to put it in your Camera Roll.",
+          "No video button? Then TikTok has no rendered version for that post. Tap Download all to save the slides and Audio MP3 to save the sound, then put them together in CapCut or iMovie. The same steps work on Android in Chrome, where the files land in Downloads and show up in your Gallery."
+        ]
+      },
       {
         "title": "Photos, sound or video: which one do you need?",
         "paragraphs": [
@@ -1599,6 +1772,10 @@
       {
         "problem": "“Post not found”",
         "fix": "The account may be private, the post friends-only, or it was deleted. Only public posts can be fetched."
+      },
+      {
+        "problem": "“Our download service is very busy right now”",
+        "fix": "The free service TokDown uses for TikTok posts has a shared daily limit that is sometimes used up. Nothing is wrong on your side. Wait a few minutes and paste the link again."
       }
     ],
     "faqTitle": "Slideshow FAQ",
@@ -1608,7 +1785,7 @@
         "a": "Yes, when TikTok provides a rendered version: TokDown then shows a “Slideshow as video” button that saves one MP4 with the music. Otherwise save the photos and the MP3 and combine them in a video editor."
       },
       {
-        "q": "How do I download TikTok slideshow pictures without watermark?",
+        "q": "How do I download pictures from a TikTok slideshow without watermark?",
         "a": "Every slide downloads as the original image file. TikTok adds its watermark only to rendered videos, so the images are clean."
       },
       {
@@ -1630,22 +1807,22 @@
     ]
   },
   "GuideNoSave": {
-    "metaTitle": "TikTok Save Video Option Missing? Why & Fixes",
+    "metaTitle": "No Save Video Option on TikTok? Why & What to Do",
     "metaDescription": "No Save video button on TikTok? Why it disappears (creator settings, private or under-16 accounts), how to turn it on for your videos and what else to do.",
-    "eyebrow": "Help · October 2026",
-    "h1": "No “Save Video” Option on TikTok? Here’s Why",
+    "eyebrow": "Help · December 2026",
+    "h1": "No Save Video Option on TikTok? Why and What to Do",
     "subtitle": "The Save video button disappears for a few specific reasons. Find yours, fix it on your own videos, and see your options for someone else’s.",
     "answerTitle": "The short answer",
-    "answer": "TikTok hides or greys out Save video when the creator has turned video downloads off, when the account is private, or when the creator is under 16, whose downloads are always off. For your own videos, switch it on in Settings and privacy → Privacy → Downloads. For someone else’s video, ask the creator or keep it in your Favorites.",
+    "answer": "TikTok hides or grays out Save video when the creator has turned video downloads off, when the account is private, or when the creator is under 16, whose downloads are always off. For your own videos, go to Profile → menu (☰) → Settings and privacy → Downloads and turn on Video downloads. For someone else’s video, ask the creator or keep it in your Favorites.",
     "stepsTitle": "What to do when Save video is missing",
     "steps": [
       {
         "title": "Find out why",
-        "body": "Open the creator’s profile. A lock icon or “This account is private” means a private account. If the profile is public and Save video is missing or greyed out, the creator has turned downloads off or is under 16."
+        "body": "Open the creator’s profile. A lock icon or “This account is private” means a private account. If the profile is public and Save video is missing or grayed out, the creator has turned downloads off or is under 16."
       },
       {
         "title": "Your own video? Turn downloads on",
-        "body": "Go to Profile → menu (☰) → Settings and privacy → Privacy → Downloads and switch it on. It needs a public account and an age of 16 or over, and it applies to all your videos, past and future."
+        "body": "Go to Profile → menu (☰) → Settings and privacy → Downloads (you may need to scroll to find it) and turn on Video downloads. It needs a public account and an age of 16 or over, and it applies to all your videos, past and future."
       },
       {
         "title": "Keep it in Favorites",
@@ -1666,10 +1843,18 @@
       {
         "title": "The reasons the button disappears",
         "paragraphs": [
-          "The creator turned downloads off. Every creator aged 16 or over decides whether other people may download their videos. When the setting is off, TikTok hides or greys out Save video for everyone else, on old and new posts alike.",
+          "The creator turned downloads off. Every creator aged 16 or over decides whether other people may download their videos. When the setting is off, TikTok hides or grays out Save video for everyone else, on old and new posts alike.",
           "The account is private. Private accounts cannot turn downloads on at all, so their videos never show the option, not even to approved followers.",
-          "The creator is under 16. TikTok switches downloads off for these accounts and does not let them turn it on. For 16- and 17-year-olds the setting starts off and can be switched on.",
+          "The creator is under 16. TikTok switches downloads off for these accounts and does not let them turn it on.",
           "The problem is on your side. If Save video is missing on every video, including from large public accounts, update the TikTok app, restart it and check that you are logged in."
+        ]
+      },
+      {
+        "title": "Why can’t I save TikTok videos anymore?",
+        "paragraphs": [
+          "If you could save a creator’s videos last week and now you can’t, the creator most likely turned Video downloads off or made the account private. TikTok applies that change to every post, old ones included, so the button goes away on videos you saved before. Copies you already saved stay on your phone.",
+          "The same setting does more than hide Save video. When downloads are off, TikTok also stops other people from turning that creator’s posts into Live Photos or GIFs and from sharing them straight to some other apps. Copy link still works, so you can always send the video as a link.",
+          "If the download button is missing or does nothing on every video, the problem is probably the app. Update TikTok, close and reopen it, and check that you are signed in. If it still fails, sign out and back in, or reinstall the app, but save your drafts first, because reinstalling can delete them."
         ]
       },
       {
@@ -1687,19 +1872,23 @@
     "faq": [
       {
         "q": "Why can’t I save some TikTok videos?",
-        "a": "Because the creator has turned downloads off, the account is private, or the creator is under 16. In each case TikTok removes or greys out the Save video option for other users."
+        "a": "Because the creator has turned downloads off, the account is private, or the creator is under 16. In each case TikTok removes or grays out the Save video option for other users."
       },
       {
         "q": "How do I turn on downloads for my TikTok videos?",
-        "a": "Profile → menu (☰) → Settings and privacy → Privacy → Downloads. Your account must be public and you must be 16 or older; the setting applies to all your posts."
+        "a": "Go to Profile → menu (☰) → Settings and privacy → Downloads and turn on Video downloads. Your account must be public and you must be 16 or older. The setting applies to all your posts, old and new."
       },
       {
         "q": "Can I download a TikTok when the creator turned downloads off?",
-        "a": "Technically a web downloader can fetch any public video. The creator has signalled that they do not want copies passed around, so keep it strictly for private viewing, never repost it, and skip it entirely for young creators. TikTok’s terms also restrict outside download tools."
+        "a": "Technically a web downloader can fetch any public video. The creator has signaled that they do not want copies passed around, so keep it strictly for private viewing, never repost it, and skip it entirely for young creators. TikTok’s terms also restrict outside download tools."
       },
       {
         "q": "Does turning off downloads delete copies people already saved?",
         "a": "No. According to TikTok, copies saved while downloads were on stay on other people’s devices. Turning the setting off only stops new downloads."
+      },
+      {
+        "q": "Why can’t I save TikTok videos anymore when I used to?",
+        "a": "Usually the creator has turned Video downloads off or switched to a private account since then, and that removes the button from all their posts. If no video at all lets you save, update or restart the TikTok app."
       },
       {
         "q": "Can I save a video from a private account?",
@@ -1708,13 +1897,13 @@
     ]
   },
   "GuideDraft": {
-    "metaTitle": "How to Save a TikTok Draft to Your Camera Roll",
+    "metaTitle": "How to Save TikTok Drafts to Your Camera Roll",
     "metaDescription": "Save a TikTok draft to your camera roll or gallery without anyone seeing it: the Only me trick, the Save to device switch, and a backup before a new phone.",
-    "eyebrow": "Drafts guide · October 2026",
-    "h1": "How to Save a TikTok Draft to Your Camera Roll",
-    "subtitle": "Drafts live only inside the TikTok app on your phone. Here is how to get one into your camera roll or gallery without anyone else seeing it.",
+    "eyebrow": "Drafts guide · December 2026",
+    "h1": "How to Save TikTok Drafts to Your Camera Roll",
+    "subtitle": "TikTok drafts stay inside the app on the phone you made them on. Here is how to get them into your camera roll or gallery without anyone else seeing them, and before you switch phones.",
     "answerTitle": "The short answer",
-    "answer": "Most app versions have no “export draft” button. The dependable way: open the draft, tap Next, set Who can watch to Only me, switch on Save to device, and post. Nobody else sees the post, and a copy lands in your camera roll. You can delete the private post afterwards; the saved copy stays. Menu names vary a little between app versions.",
+    "answer": "Most app versions have no “export draft” button. The dependable way: open the draft, tap Next, set Who can watch to Only me, switch on Save to device, and post. Nobody else sees the post, and a copy lands in your camera roll. You can delete the private post afterward; the saved copy stays. Menu names vary a little between app versions.",
     "stepsTitle": "Step by step: save a draft without posting it publicly",
     "steps": [
       {
@@ -1744,13 +1933,20 @@
       {
         "title": "Why you should back up drafts",
         "paragraphs": [
-          "Drafts are stored on your phone inside the TikTok app, not in your TikTok account. Deleting the app, clearing its storage or switching to a new phone deletes them, and logging in again does not bring them back. If a draft matters, export it before any of those happen."
+          "Drafts show up in a Drafts folder on your profile, but they are tied to the phone. TikTok’s own help pages say drafts may be removed if you uninstall and reinstall the app, or if the account is moved to a different device, and that drafts can’t be moved from one account to another. Clearing the app’s storage can wipe them as well. If a draft matters, save it to your camera roll before any of that happens."
+        ]
+      },
+      {
+        "title": "Saving drafts before you switch phones",
+        "paragraphs": [
+          "Do this on the old phone, before you sign in on the new one. Go through your drafts and run each one you want to keep through the steps above, so it ends up in Photos or your Gallery as a normal video file. Signing in on the new phone will not bring the drafts along.",
+          "Then move the videos the way you move the rest of your photos: iCloud Photos between iPhones, Google Photos for Android or for switching between iPhone and Android, or a cable to a computer. On the new phone you can open TikTok, tap the plus button, pick a saved video with Upload, and keep editing it from there."
         ]
       },
       {
         "title": "Other ways, and their downsides",
         "paragraphs": [
-          "Screen recording keeps everything private and needs no posting, but the copy includes whatever is on screen and only reaches your screen’s resolution. Start the recording, play the draft full screen in the editor preview, and trim the start and end afterwards.",
+          "Screen recording keeps everything private and needs no posting, but the copy includes whatever is on screen and only reaches your screen’s resolution. Start the recording, play the draft full screen in the editor preview, and trim the start and end afterward.",
           "Some app versions offer a save option directly in the drafts screen or the editor. If you see one, use it: it is the quickest. It is not available on every version or in every region, which is why the Only me method above is the dependable one."
         ]
       }
@@ -1766,8 +1962,8 @@
         "body": "If you decide to publish the video after all, open the private post, tap ⋯ → Privacy settings and set it to Everyone instead of uploading the file again."
       },
       {
-        "title": "Getting a new phone",
-        "body": "Export every draft you want to keep with the steps above, then move the files with iCloud Photos, Google Photos or a cable. TikTok has no draft transfer."
+        "title": "Deleted the private post by mistake?",
+        "body": "TikTok keeps deleted posts for 30 days. Go to Settings and privacy → Activity center → Recently deleted to restore it."
       }
     ],
     "troubleshootTitle": "Troubleshooting",
@@ -1797,7 +1993,11 @@
       },
       {
         "q": "Do TikTok drafts transfer to a new phone?",
-        "a": "No. Drafts are stored on the device, not in your account, so export the ones you want to keep before you switch."
+        "a": "No. TikTok says drafts may be removed when the account moves to a different device, and they can’t be moved between accounts. Save the ones you want to keep to your camera roll before you switch."
+      },
+      {
+        "q": "How do I save TikTok drafts when getting a new phone?",
+        "a": "On the old phone, post each draft as Only me with Save to device on, so it lands in your camera roll or gallery. Move those videos with iCloud Photos, Google Photos or a cable, then upload them in TikTok on the new phone when you are ready."
       },
       {
         "q": "Does deleting the private post delete the saved video?",
@@ -1805,7 +2005,7 @@
       },
       {
         "q": "Are TikTok drafts saved in the cloud?",
-        "a": "No. They stay on the phone where you made them, which is why deleting the app removes them."
+        "a": "Not in a way you can count on. TikTok says drafts may be removed when you reinstall the app or move to another device, so treat them as stored on the phone where you made them."
       }
     ]
   },

@@ -98,7 +98,7 @@ export default async function Page({ params }: Props) {
   ]
 
   const schemas = [
-    webApplication({ locale, path: '/', name: t('metaTitle').split(/ [–—|] /)[0], description: t('metaDescription'), features: trust }),
+    webApplication({ locale, path: '/', name: t('metaTitle').split(/ [–—|] |: /)[0], description: t('metaDescription'), features: trust }),
     faqPage(faq),
   ]
 

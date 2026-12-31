@@ -15,7 +15,7 @@ type Props = { params: Promise<{ locale: string }> }
 const SLUG = '/guide/is-it-legal-to-download-tiktok-videos'
 const H1 = 'Is It Legal to Download TikTok Videos?'
 const SHORT_ANSWER =
-  'Usually yes for a private copy you keep to yourself, depending on your country; almost never for re-uploading, sharing or monetising someone else’s video without permission. TikTok’s own terms also restrict copying content with outside tools, so the platform can act even where the law does not.'
+  'Downloading a public TikTok for a private copy you keep to yourself is usually OK, depending on your country. Re-uploading, sharing or monetizing someone else’s video without permission almost never is. TikTok’s own terms also restrict copying content with outside tools, so the platform can act even where the law does not.'
 
 export const metadata: Metadata = pageMetadata({
   locale: 'en',
@@ -32,8 +32,9 @@ const FAQ = [
   { q: 'Is it against TikTok’s rules to use a downloader?', a: 'TikTok’s Terms of Service forbid extracting content from the platform with automated software unless TikTok approves it in writing. That is a contract rule, not a criminal law: the realistic consequence is action against an account, not a fine. The in-app Save video button, when the creator allows it, is always within the rules.' },
   { q: 'Can I repost a TikTok I downloaded?', a: 'Only with the creator’s permission, or if your use is covered by an exception such as fair use for commentary or criticism. Crediting the creator does not replace permission. Reposting without it can lead to a copyright takedown and strikes on your own account.' },
   { q: 'Is removing the TikTok watermark illegal?', a: 'Saving the original file without the logo for private use is generally treated like any other private copy. Republishing a video after removing the creator’s name can add liability under the rules that protect copyright-management information, such as 17 U.S.C. § 1202 in the US and § 95c UrhG in Germany.' },
-  { q: 'Can I use TikTok sounds or music I downloaded?', a: 'For private listening, usually yes. Music on TikTok is licensed for use inside TikTok, so using a downloaded track in your own videos, streams or ads needs a licence from the rights holders.' },
-  { q: 'Is downloading my own TikTok videos legal?', a: 'Yes. You own the content you post on TikTok, so you can keep copies of it. Downloading your own public videos with a web tool also avoids the watermark TikTok adds to in-app saves.' },
+  { q: 'Can I use TikTok sounds or music I downloaded?', a: 'For private listening, usually yes. Music on TikTok is licensed for use inside TikTok, so using a downloaded track in your own videos, streams or ads needs a license from the rights holders.' },
+  { q: 'Is downloading my own TikTok videos legal?', a: 'Yes. You own the content you post on TikTok, so you can keep copies of it. A web downloader can also save your public videos without the watermark TikTok adds to in-app saves, as long as its no-watermark service has capacity.' },
+  { q: 'Is it legal to download videos from X or Facebook?', a: 'The same two rule books apply. Copyright law in your country decides which private copies are allowed, and each platform’s terms decide which tools it accepts. A private copy of a public post is the low-risk case everywhere; reposting someone else’s video is not.' },
 ]
 
 const dates = pageDates(SLUG)
@@ -55,7 +56,7 @@ const SAFE = [
   { title: 'Use TikTok’s Save video button', body: 'If the creator has downloads turned on, the in-app option is the one route that is always within TikTok’s rules. The copy carries a watermark.' },
   { title: 'Keep downloads private', body: 'Watching later, offline or for your own reference is the use that private-copy rules and fair use protect best.' },
   { title: 'Ask before you reuse', body: 'A short message to the creator is usually enough. Keep the reply: it is your proof of permission if a takedown ever arrives.' },
-  { title: 'Download your own videos freely', body: 'You own what you post. Saving your own clips without the watermark for your portfolio or another platform is fine.' },
+  { title: 'Download your own videos freely', body: 'You own what you post. Keeping copies of your own clips for a portfolio or another platform is fine, with or without the watermark.' },
 ]
 
 const SOURCES = [
@@ -85,7 +86,7 @@ export default async function IsItLegal({ params }: Props) {
           </div>
 
           <header className="w-full max-w-2xl mb-10 text-center">
-            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Guide · Updated October 2026</p>
+            <p className="text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color: 'var(--brand)' }}>Guide · Updated December 2026</p>
             <h1 className="text-3xl sm:text-4xl font-black mb-4 leading-tight" style={{ color: 'var(--t1)' }}>{H1}</h1>
             <p className="text-sm leading-relaxed max-w-lg mx-auto" style={{ color: 'var(--t3)' }}>
               What copyright law and TikTok’s own rules say about saving TikTok videos, country by country, with the sources linked. This is general information, not legal advice.
@@ -103,13 +104,14 @@ export default async function IsItLegal({ params }: Props) {
             <h2 id="two-h" className="text-xl font-bold mb-4" style={{ color: 'var(--t1)' }}>Two different rule books</h2>
             <div className="flex flex-col gap-4 text-sm leading-relaxed" style={{ color: 'var(--t3)' }}>
               <p>
-                <strong style={{ color: 'var(--t1)' }}>Copyright law</strong> decides whether making a copy is lawful. The creator owns the video; the law of your country decides which copies you may make without asking, usually a private copy for your own use, and never the right to publish it again.
+                The first is copyright law, which decides whether making a copy is lawful. The creator owns the video, and the law of your country decides which copies you may make without asking. That is usually a private copy for your own use, and never the right to publish it again.
               </p>
               <p>
-                <strong style={{ color: 'var(--t1)' }}>TikTok’s Terms of Service</strong> are a contract between TikTok and its users. They forbid extracting content from the platform with automated software unless TikTok approves it, and they let creators switch downloads of their own videos on or off. Breaking the terms is not a crime, but TikTok can restrict accounts that do it.
+                The second is TikTok’s Terms of Service, a contract between TikTok and its users. They forbid extracting content from the platform with automated software unless TikTok approves it, and they let creators switch downloads of their own videos on or off. Breaking the terms is not a crime, but TikTok can restrict accounts that do it.
               </p>
               <p>
-                A downloader such as TokDown fetches the same public file your browser plays. Whether keeping that file is fine depends on the first rule book; whether TikTok approves of the method depends on the second.
+                A downloader such as TokDown fetches the same public file your browser plays. Whether keeping that file is OK depends on the first rule book; whether TikTok approves of the method depends on the second. Whether a given downloader is safe for your phone is another question again, covered in{' '}
+                <Link href="/guide/snaptik-alternative" className="underline" style={{ color: 'var(--t2)' }}>is SnapTik safe</Link>.
               </p>
             </div>
           </section>
